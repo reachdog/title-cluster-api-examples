@@ -136,6 +136,8 @@ Each workflow takes one Reach Dog catalog output, hands it to an AI model with y
 
 Every workflow also has a Grok version of the script (`*_grok.py`, xAI API) and a Gemini version (`*_gemini.py`, Gemini API), and the prompts work in the Grok and Gemini apps as is.
 
+Every workflow has a step-by-step tutorial for each model, with the video, the prompt and the full transcript: [reach.dog/developers/tutorials](https://reach.dog/developers/tutorials).
+
 Optional first step for any workflow: [audit the Reach Dog JSON](workflows/audit-prompt.md) against your catalog in a fresh chat.
 
 The [workflows/demo](workflows/demo) folder holds a made-up 20-product shop and its real Reach Dog results, so you can try a workflow before sending your own catalog.

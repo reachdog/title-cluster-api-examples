@@ -57,6 +57,14 @@ python summary_to_calendar_gemini.py --catalog my-catalog.csv --batch-id <your R
 
 It sends the same prompt to `gemini-4-neon` by default. Set `GEMINI_MODEL` to use another Gemini model.
 
+## Video walkthroughs
+
+A step-by-step tutorial for each model, with the video, the prompt, the chapters and the full transcript:
+
+- [Claude](https://reach.dog/developers/tutorials/catalog-summary-to-marketing-calendar-with-claude)
+- [Grok](https://reach.dog/developers/tutorials/catalog-summary-to-marketing-calendar-with-grok)
+- [Gemini](https://reach.dog/developers/tutorials/catalog-summary-to-marketing-calendar-with-gemini)
+
 ## What you get
 
 1. A check of the summary: for every audience, occasion and season, the products that back it up, with the weak ones flagged (too generic, only one product, or a guess). It also points out labels that go further than your product titles, and seasons the summary leaves out.
