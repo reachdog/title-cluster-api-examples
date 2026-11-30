@@ -59,6 +59,14 @@ python keywords_to_seo_plan_gemini.py --catalog my-catalog.csv --batch-id <your 
 
 It sends the same prompt to `gemini-4-neon` by default. Set `GEMINI_MODEL` to use another Gemini model.
 
+## Video walkthroughs
+
+A step-by-step tutorial for each model, with the video, the prompt, the chapters and the full transcript:
+
+- [Claude](https://reach.dog/developers/tutorials/keyword-opportunities-to-seo-plan-with-claude)
+- [Grok](https://reach.dog/developers/tutorials/keyword-opportunities-to-seo-plan-with-grok)
+- [Gemini](https://reach.dog/developers/tutorials/keyword-opportunities-to-seo-plan-with-gemini)
+
 ## What you get
 
 1. A screening table: the keywords Claude dropped, in groups (other brands, do-it-yourself, bulk and wholesale, things you don't sell), with a reason for each group. Duplicates are merged.

@@ -57,6 +57,14 @@ python groups_to_pages_gemini.py --catalog my-catalog.csv --batch-id <your Reach
 
 It sends the same prompt to `gemini-4-neon` by default. Set `GEMINI_MODEL` to use another Gemini model.
 
+## Video walkthroughs
+
+A step-by-step tutorial for each model, with the video, the prompt, the chapters and the full transcript:
+
+- [Claude](https://reach.dog/developers/tutorials/catalog-groups-to-collection-pages-with-claude)
+- [Grok](https://reach.dog/developers/tutorials/catalog-groups-to-collection-pages-with-grok)
+- [Gemini](https://reach.dog/developers/tutorials/catalog-groups-to-collection-pages-with-gemini)
+
 ## What you get
 
 1. A check table per group: every product marked keep or question, with a one-line reason, plus products that look like they belong but are missing.
