@@ -1,0 +1,41 @@
+# Recipe 05: Market whitespace memo
+
+Decide what to launch next, with Claude, Grok or Gemini. Reach Dog does the grunt work on your catalog: it maps demand across your range and finds the gaps, in one memo with sources. You hand those files to your AI model with this prompt. It checks the Reach Dog output against your own products first, then writes your launch brief.
+
+## What you need
+
+- Your catalog as a CSV
+- A Reach Dog account and API key: https://platform.reach.dog/keys
+- The Market whitespace memo recipe in the developer console: https://platform.reach.dog/recipes/05
+- The groups from [recipe 01](../01-demand-space-lenses/README.md) (the recipe loads them as input)
+- Claude, Grok or Gemini (the chat app is enough)
+
+## Get the Reach Dog files
+
+1. In the developer console, open Recipes and pick the market whitespace memo. Import your catalog, load the groups from recipe one, and add the categories and questions you care about.
+2. Build the request plan. The console shows every request before anything goes out, and it never calls the API itself.
+3. Send the plan to the Reach Dog API with your API key and save the results. In the videos they are saved as the files below; the demo folder has the same files for the demo shop.
+
+The files this recipe gives your model:
+
+- `memo.md`
+- `opportunities.csv`
+
+## Run the prompt
+
+1. Open a fresh chat in Claude, Grok or Gemini.
+2. Attach your catalog CSV and the files above.
+3. Paste the prompt from [prompt.md](prompt.md).
+4. Check the model's work against your catalog before you publish anything.
+
+Gemini tip: in our runs Gemini sometimes read an uploaded `.csv` as empty. Save the CSV files with a `.txt` extension before you upload them and it reads them reliably.
+
+Optional first step: [audit the Reach Dog output](../../workflows/audit-prompt.md) against your catalog in a fresh chat.
+
+## Try it on the demo
+
+The [demo](demo) folder has a made-up 20-product candle shop (`hearth-and-wick-catalog.csv`) and the real Reach Dog output this recipe returned for it. Attach all of them and paste the prompt to see what you get before you send your own catalog.
+
+## Video walkthroughs
+
+A step-by-step tutorial for each model, with the video, the prompt, the chapters and the full transcript: [Claude](https://reach.dog/developers/tutorials/decide-what-to-launch-next-with-claude), [Grok](https://reach.dog/developers/tutorials/decide-what-to-launch-next-with-grok), [Gemini](https://reach.dog/developers/tutorials/decide-what-to-launch-next-with-gemini).

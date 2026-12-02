@@ -1,0 +1,101 @@
+{
+  "attributesForFaceting": [
+    {
+      "attribute": "reachdog_probe_ids.facets.blend",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.capacity",
+      "products_examined": 20,
+      "products_with_facet": 2
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.color",
+      "products_examined": 20,
+      "products_with_facet": 3
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.container",
+      "products_examined": 20,
+      "products_with_facet": 5
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.count",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.finish",
+      "products_examined": 20,
+      "products_with_facet": 2
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.fragrance",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.included",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.jar color",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.material",
+      "products_examined": 20,
+      "products_with_facet": 6
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.quantity",
+      "products_examined": 20,
+      "products_with_facet": 3
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.scent",
+      "products_examined": 20,
+      "products_with_facet": 10
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.size",
+      "products_examined": 20,
+      "products_with_facet": 10
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.style",
+      "products_examined": 20,
+      "products_with_facet": 3
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.technology",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.volume",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.wax",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.wick count",
+      "products_examined": 20,
+      "products_with_facet": 1
+    },
+    {
+      "attribute": "reachdog_probe_ids.facets.wick type",
+      "products_examined": 20,
+      "products_with_facet": 1
+    }
+  ],
+  "label": "proposal, not an Algolia settings payload",
+  "products_examined": 20
+}
