@@ -13,8 +13,8 @@ Turn keyword data into search ads, with Claude, Grok or Gemini. Reach Dog does t
 ## Get the Reach Dog files
 
 1. In the developer console, open Recipes and pick the SEM ad campaign deck. Import your catalog, and load the groups from recipe one. Each group becomes a campaign.
-2. Build the request plan. The console shows every request before anything goes out, and it never calls the API itself.
-3. Send the plan to the Reach Dog API with your API key and save the results. In the videos they are saved as the files below; the demo folder has the same files for the demo shop.
+2. Build the request plan. The console shows every request before anything goes out, and nothing is sent until you approve it.
+3. Choose Review first API request, approve each request, then download the recipe's files. The [Recipe input files](https://platform.reach.dog/docs/recipe-inputs) page lists the optional files each recipe takes. The files this recipe returns are below; the demo folder has the same files for the demo shop.
 
 The files this recipe gives your model:
 
