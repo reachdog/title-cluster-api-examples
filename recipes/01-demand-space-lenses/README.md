@@ -5,7 +5,7 @@ Turn your catalog groups into a store menu, with Claude, Grok or Gemini. Reach D
 ## What you need
 
 - Your catalog as a CSV
-- A Reach Dog account and API key: https://platform.reach.dog/keys
+- A Reach Dog account, signed in to the developer console: https://platform.reach.dog
 - The Demand-space lenses recipe in the developer console: https://platform.reach.dog/recipes/01
 - Claude, Grok or Gemini (the chat app is enough)
 

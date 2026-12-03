@@ -5,7 +5,7 @@ Turn product pairs into bundles, with Claude, Grok or Gemini. Reach Dog does the
 ## What you need
 
 - Your catalog as a CSV
-- A Reach Dog account and API key: https://platform.reach.dog/keys
+- A Reach Dog account, signed in to the developer console: https://platform.reach.dog
 - The Cart bundles and cross-sell recipe in the developer console: https://platform.reach.dog/recipes/08
 - The groups from [recipe 01](../01-demand-space-lenses/README.md) (the recipe loads them as input)
 - Claude, Grok or Gemini (the chat app is enough)

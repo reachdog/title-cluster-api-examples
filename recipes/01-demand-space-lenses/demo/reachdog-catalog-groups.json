@@ -3,34 +3,34 @@
   "outputs": {
     "catalog_groups": [
       {
+        "count": 11,
+        "family": "seasonal",
         "id": "season-all-season",
-        "family": "seasonal",
-        "label": "All-season",
-        "count": 11
+        "label": "All-season"
       },
       {
+        "count": 8,
+        "family": "seasonal",
         "id": "season-winter",
-        "family": "seasonal",
-        "label": "Winter",
-        "count": 8
+        "label": "Winter"
       },
       {
+        "count": 5,
+        "family": "seasonal",
         "id": "season-fall",
-        "family": "seasonal",
-        "label": "Fall",
-        "count": 5
+        "label": "Fall"
       },
       {
-        "id": "occ-home-relaxation",
+        "count": 6,
         "family": "occasions",
-        "label": "Home relaxation",
-        "count": 6
+        "id": "occ-home-relaxation",
+        "label": "Home relaxation"
       },
       {
-        "id": "uses-aromatherapy",
+        "count": 8,
         "family": "uses",
-        "label": "Aromatherapy",
-        "count": 8
+        "id": "uses-aromatherapy",
+        "label": "Aromatherapy"
       }
     ],
     "group_members": [
@@ -38,70 +38,70 @@
         "id": "season-all-season",
         "members": [
           {
-            "client_product_id": "gen-5c0338d4",
             "canonical_product_id": "gen-5c0338d4",
-            "original_title": "Beeswax Taper Candles Set of 4 Natural",
-            "disposition": "retained"
+            "client_product_id": "gen-5c0338d4",
+            "disposition": "retained",
+            "original_title": "Beeswax Taper Candles Set of 4 Natural"
           },
           {
-            "client_product_id": "gen-d232a87f",
             "canonical_product_id": "gen-d232a87f",
-            "original_title": "Unscented Pillar Candle 3x6 Ivory",
-            "disposition": "retained"
+            "client_product_id": "gen-d232a87f",
+            "disposition": "retained",
+            "original_title": "Unscented Pillar Candle 3x6 Ivory"
           },
           {
-            "client_product_id": "gen-310dd0ea",
             "canonical_product_id": "gen-310dd0ea",
-            "original_title": "Reed Diffuser Fig and Black Tea 100 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-310dd0ea",
+            "disposition": "retained",
+            "original_title": "Reed Diffuser Fig and Black Tea 100 ml"
           },
           {
-            "client_product_id": "gen-0bd947d8",
             "canonical_product_id": "gen-0bd947d8",
-            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-0bd947d8",
+            "disposition": "retained",
+            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml"
           },
           {
-            "client_product_id": "gen-5a19f2ed",
             "canonical_product_id": "gen-5a19f2ed",
-            "original_title": "Ceramic Wax Melt Warmer Matte White",
-            "disposition": "retained"
+            "client_product_id": "gen-5a19f2ed",
+            "disposition": "retained",
+            "original_title": "Ceramic Wax Melt Warmer Matte White"
           },
           {
-            "client_product_id": "gen-b6c27dc2",
             "canonical_product_id": "gen-b6c27dc2",
-            "original_title": "Room Spray Lavender and Sage 4 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-b6c27dc2",
+            "disposition": "retained",
+            "original_title": "Room Spray Lavender and Sage 4 oz"
           },
           {
-            "client_product_id": "gen-f6b88b19",
             "canonical_product_id": "gen-f6b88b19",
-            "original_title": "Candle Wick Trimmer Brass",
-            "disposition": "retained"
+            "client_product_id": "gen-f6b88b19",
+            "disposition": "retained",
+            "original_title": "Candle Wick Trimmer Brass"
           },
           {
-            "client_product_id": "gen-88c2a39a",
             "canonical_product_id": "gen-88c2a39a",
-            "original_title": "Candle Snuffer Matte Black",
-            "disposition": "retained"
+            "client_product_id": "gen-88c2a39a",
+            "disposition": "retained",
+            "original_title": "Candle Snuffer Matte Black"
           },
           {
-            "client_product_id": "gen-3ca03327",
             "canonical_product_id": "gen-3ca03327",
-            "original_title": "Glass Hurricane Candle Holder 10 inch",
-            "disposition": "retained"
+            "client_product_id": "gen-3ca03327",
+            "disposition": "retained",
+            "original_title": "Glass Hurricane Candle Holder 10 inch"
           },
           {
-            "client_product_id": "gen-25ea74ce",
             "canonical_product_id": "gen-25ea74ce",
-            "original_title": "Essential Oil Blend Calm 10 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-25ea74ce",
+            "disposition": "retained",
+            "original_title": "Essential Oil Blend Calm 10 ml"
           },
           {
-            "client_product_id": "gen-475cbf53",
             "canonical_product_id": "gen-475cbf53",
-            "original_title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-475cbf53",
+            "disposition": "retained",
+            "original_title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
           }
         ]
       },
@@ -109,52 +109,52 @@
         "id": "season-winter",
         "members": [
           {
-            "client_product_id": "gen-d754f71f",
             "canonical_product_id": "gen-d754f71f",
-            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d754f71f",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-d557863b",
             "canonical_product_id": "gen-d557863b",
-            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d557863b",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-281429eb",
             "canonical_product_id": "gen-281429eb",
-            "original_title": "Three Wick Candle Pumpkin Chai 14 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-281429eb",
+            "disposition": "retained",
+            "original_title": "Three Wick Candle Pumpkin Chai 14 oz"
           },
           {
-            "client_product_id": "gen-5c0338d4",
             "canonical_product_id": "gen-5c0338d4",
-            "original_title": "Beeswax Taper Candles Set of 4 Natural",
-            "disposition": "retained"
+            "client_product_id": "gen-5c0338d4",
+            "disposition": "retained",
+            "original_title": "Beeswax Taper Candles Set of 4 Natural"
           },
           {
-            "client_product_id": "gen-ad40be41",
             "canonical_product_id": "gen-ad40be41",
-            "original_title": "Soy Wax Melts Vanilla Bean 6 Cubes",
-            "disposition": "retained"
+            "client_product_id": "gen-ad40be41",
+            "disposition": "retained",
+            "original_title": "Soy Wax Melts Vanilla Bean 6 Cubes"
           },
           {
-            "client_product_id": "gen-a87d09d5",
             "canonical_product_id": "gen-a87d09d5",
-            "original_title": "Wooden Wick Candle Sandalwood 10 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-a87d09d5",
+            "disposition": "retained",
+            "original_title": "Wooden Wick Candle Sandalwood 10 oz"
           },
           {
-            "client_product_id": "gen-38cb022d",
             "canonical_product_id": "gen-38cb022d",
-            "original_title": "Travel Tin Candle Orange Clove 4 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-38cb022d",
+            "disposition": "retained",
+            "original_title": "Travel Tin Candle Orange Clove 4 oz"
           },
           {
-            "client_product_id": "gen-e8ff33f9",
             "canonical_product_id": "gen-e8ff33f9",
-            "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins",
-            "disposition": "retained"
+            "client_product_id": "gen-e8ff33f9",
+            "disposition": "retained",
+            "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
           }
         ]
       },
@@ -162,34 +162,34 @@
         "id": "season-fall",
         "members": [
           {
-            "client_product_id": "gen-d754f71f",
             "canonical_product_id": "gen-d754f71f",
-            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d754f71f",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-d557863b",
             "canonical_product_id": "gen-d557863b",
-            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d557863b",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-281429eb",
             "canonical_product_id": "gen-281429eb",
-            "original_title": "Three Wick Candle Pumpkin Chai 14 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-281429eb",
+            "disposition": "retained",
+            "original_title": "Three Wick Candle Pumpkin Chai 14 oz"
           },
           {
-            "client_product_id": "gen-1b215703",
             "canonical_product_id": "gen-1b215703",
-            "original_title": "Linen Spray Cotton Blossom 8 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-1b215703",
+            "disposition": "retained",
+            "original_title": "Linen Spray Cotton Blossom 8 oz"
           },
           {
-            "client_product_id": "gen-a87d09d5",
             "canonical_product_id": "gen-a87d09d5",
-            "original_title": "Wooden Wick Candle Sandalwood 10 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-a87d09d5",
+            "disposition": "retained",
+            "original_title": "Wooden Wick Candle Sandalwood 10 oz"
           }
         ]
       },
@@ -197,40 +197,40 @@
         "id": "occ-home-relaxation",
         "members": [
           {
-            "client_product_id": "gen-d754f71f",
             "canonical_product_id": "gen-d754f71f",
-            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d754f71f",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-d557863b",
             "canonical_product_id": "gen-d557863b",
-            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d557863b",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-310dd0ea",
             "canonical_product_id": "gen-310dd0ea",
-            "original_title": "Reed Diffuser Fig and Black Tea 100 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-310dd0ea",
+            "disposition": "retained",
+            "original_title": "Reed Diffuser Fig and Black Tea 100 ml"
           },
           {
-            "client_product_id": "gen-0bd947d8",
             "canonical_product_id": "gen-0bd947d8",
-            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-0bd947d8",
+            "disposition": "retained",
+            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml"
           },
           {
-            "client_product_id": "gen-5a19f2ed",
             "canonical_product_id": "gen-5a19f2ed",
-            "original_title": "Ceramic Wax Melt Warmer Matte White",
-            "disposition": "retained"
+            "client_product_id": "gen-5a19f2ed",
+            "disposition": "retained",
+            "original_title": "Ceramic Wax Melt Warmer Matte White"
           },
           {
-            "client_product_id": "gen-a87d09d5",
             "canonical_product_id": "gen-a87d09d5",
-            "original_title": "Wooden Wick Candle Sandalwood 10 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-a87d09d5",
+            "disposition": "retained",
+            "original_title": "Wooden Wick Candle Sandalwood 10 oz"
           }
         ]
       },
@@ -238,65 +238,65 @@
         "id": "uses-aromatherapy",
         "members": [
           {
-            "client_product_id": "gen-d754f71f",
             "canonical_product_id": "gen-d754f71f",
-            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d754f71f",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-d557863b",
             "canonical_product_id": "gen-d557863b",
-            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
-            "disposition": "retained"
+            "client_product_id": "gen-d557863b",
+            "disposition": "retained",
+            "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
           },
           {
-            "client_product_id": "gen-0bd947d8",
             "canonical_product_id": "gen-0bd947d8",
-            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-0bd947d8",
+            "disposition": "retained",
+            "original_title": "Reed Diffuser Eucalyptus Mint 100 ml"
           },
           {
-            "client_product_id": "gen-a87d09d5",
             "canonical_product_id": "gen-a87d09d5",
-            "original_title": "Wooden Wick Candle Sandalwood 10 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-a87d09d5",
+            "disposition": "retained",
+            "original_title": "Wooden Wick Candle Sandalwood 10 oz"
           },
           {
-            "client_product_id": "gen-38cb022d",
             "canonical_product_id": "gen-38cb022d",
-            "original_title": "Travel Tin Candle Orange Clove 4 oz",
-            "disposition": "retained"
+            "client_product_id": "gen-38cb022d",
+            "disposition": "retained",
+            "original_title": "Travel Tin Candle Orange Clove 4 oz"
           },
           {
-            "client_product_id": "gen-25ea74ce",
             "canonical_product_id": "gen-25ea74ce",
-            "original_title": "Essential Oil Blend Calm 10 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-25ea74ce",
+            "disposition": "retained",
+            "original_title": "Essential Oil Blend Calm 10 ml"
           },
           {
-            "client_product_id": "gen-475cbf53",
             "canonical_product_id": "gen-475cbf53",
-            "original_title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
-            "disposition": "retained"
+            "client_product_id": "gen-475cbf53",
+            "disposition": "retained",
+            "original_title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
           },
           {
-            "client_product_id": "gen-e8ff33f9",
             "canonical_product_id": "gen-e8ff33f9",
-            "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins",
-            "disposition": "retained"
+            "client_product_id": "gen-e8ff33f9",
+            "disposition": "retained",
+            "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
           }
         ]
       }
     ],
     "ungrouped_items": [
       {
-        "client_product_id": "gen-5a230feb",
         "canonical_product_id": "gen-5a230feb",
+        "client_product_id": "gen-5a230feb",
         "disposition": "retained",
         "exclusion_reason": null,
         "group_ids": [],
-        "ungrouped_reason": "no_surviving_membership",
-        "title": "Matches in Glass Jar with Striker 100 Count"
+        "title": "Matches in Glass Jar with Striker 100 Count",
+        "ungrouped_reason": "no_surviving_membership"
       }
     ]
   }

@@ -2,69 +2,66 @@ collection_key,collection_label,source,client_product_id,shopify_product_id,evid
 lens:occ-home-relaxation,Home relaxation,lens,gen-0bd947d8,,accepted,occ-home-relaxation
 lens:season-all-season,All-season,lens,gen-0bd947d8,,accepted,season-all-season
 lens:uses-aromatherapy,Aromatherapy,lens,gen-0bd947d8,,accepted,uses-aromatherapy
-suggestion:eucalyptus home fragrance,Eucalyptus Home Fragrance,collection_suggestion,gen-0bd947d8,,suggested,Reed diffusers with eucalyptus scents
-suggestion:mint home fragrance,Mint Home Fragrance,collection_suggestion,gen-0bd947d8,,suggested,Reed diffusers with mint scents
+suggestion:100 ml reed diffusers,100 ml Reed Diffusers,collection_suggestion,gen-0bd947d8,,suggested,Reed diffuser|100 ml capacity
+suggestion:eucalyptus and mint home fragrance,Eucalyptus and Mint Home Fragrance,collection_suggestion,gen-0bd947d8,,suggested,Eucalyptus or mint fragrance
 lens:season-fall,Fall,lens,gen-1b215703,,accepted,season-fall
 suggestion:cotton blossom linen sprays,Cotton Blossom Linen Sprays,collection_suggestion,gen-1b215703,,suggested,Linen sprays|Cotton Blossom scent
 lens:season-all-season,All-season,lens,gen-25ea74ce,,accepted,season-all-season
 lens:uses-aromatherapy,Aromatherapy,lens,gen-25ea74ce,,accepted,uses-aromatherapy
-suggestion:calm essential oil blends,Calm Essential Oil Blends,collection_suggestion,gen-25ea74ce,,suggested,Essential oil blends labeled Calm
+suggestion:10 ml essential oil blends,10 ml Essential Oil Blends,collection_suggestion,gen-25ea74ce,,suggested,Size: 10 ml
+suggestion:calm essential oil blends,Calm Essential Oil Blends,collection_suggestion,gen-25ea74ce,,suggested,Blend: Calm
 lens:season-fall,Fall,lens,gen-281429eb,,accepted,season-fall
 lens:season-winter,Winter,lens,gen-281429eb,,accepted,season-winter
 suggestion:pumpkin chai candles,Pumpkin Chai Candles,collection_suggestion,gen-281429eb,,suggested,Pumpkin chai scent
-suggestion:three-wick candles,Three-Wick Candles,collection_suggestion,gen-281429eb,,suggested,Three-wick design
+suggestion:three-wick candles,Three-Wick Candles,collection_suggestion,gen-281429eb,,suggested,Three wicks
 lens:occ-home-relaxation,Home relaxation,lens,gen-310dd0ea,,accepted,occ-home-relaxation
 lens:season-all-season,All-season,lens,gen-310dd0ea,,accepted,season-all-season
-suggestion:fig and black tea reed diffusers,Fig and Black Tea Reed Diffusers,collection_suggestion,gen-310dd0ea,,suggested,Reed diffusers|Fig and black tea scent
+suggestion:fig and black tea fragrances,Fig and Black Tea Fragrances,collection_suggestion,gen-310dd0ea,,suggested,Fig fragrance|Black Tea fragrance
 lens:season-winter,Winter,lens,gen-38cb022d,,accepted,season-winter
 lens:uses-aromatherapy,Aromatherapy,lens,gen-38cb022d,,accepted,uses-aromatherapy
-suggestion:4 oz candles,4 oz Candles,collection_suggestion,gen-38cb022d,,suggested,4 oz size
-suggestion:orange clove candles,Orange Clove Candles,collection_suggestion,gen-38cb022d,,suggested,Orange clove scent
-suggestion:travel tin candles,Travel Tin Candles,collection_suggestion,gen-38cb022d,,suggested,Travel tin format
+suggestion:orange clove travel tin candles,Orange Clove Travel Tin Candles,collection_suggestion,gen-38cb022d,,suggested,Travel tin candle format|Orange clove scent
 lens:season-all-season,All-season,lens,gen-3ca03327,,accepted,season-all-season
-suggestion:10-inch candle holders,10-Inch Candle Holders,collection_suggestion,gen-3ca03327,,suggested,10 inch size
-suggestion:glass hurricane candle holders,Glass Hurricane Candle Holders,collection_suggestion,gen-3ca03327,,suggested,Glass construction|Hurricane-style candle holders
+suggestion:glass hurricane candle holders,Glass Hurricane Candle Holders,collection_suggestion,gen-3ca03327,,suggested,Glass material|Hurricane candle holder style|10 inch size
 lens:season-all-season,All-season,lens,gen-475cbf53,,accepted,season-all-season
 lens:uses-aromatherapy,Aromatherapy,lens,gen-475cbf53,,accepted,uses-aromatherapy
-suggestion:wood grain essential oil diffusers,Wood Grain Essential Oil Diffusers,collection_suggestion,gen-475cbf53,,suggested,Essential oil diffusers with a wood grain style
+suggestion:wood grain essential oil diffusers,Wood Grain Essential Oil Diffusers,collection_suggestion,gen-475cbf53,,suggested,Wood grain style|300 ml capacity
 lens:occ-home-relaxation,Home relaxation,lens,gen-5a19f2ed,,accepted,occ-home-relaxation
 lens:season-all-season,All-season,lens,gen-5a19f2ed,,accepted,season-all-season
-suggestion:matte white wax melt warmers,Matte White Wax Melt Warmers,collection_suggestion,gen-5a19f2ed,,suggested,Matte finish|White color
-suggestion:glass match jars with strikers,Glass Match Jars with Strikers,collection_suggestion,gen-5a230feb,,suggested,Matches stored in a glass jar|Includes a striker
+suggestion:ceramic wax melt warmers,Ceramic Wax Melt Warmers,collection_suggestion,gen-5a19f2ed,,suggested,Ceramic material
+suggestion:matte white home fragrance,Matte White Home Fragrance,collection_suggestion,gen-5a19f2ed,,suggested,Matte finish|White color
+suggestion:jarred match sets,Jarred Match Sets,collection_suggestion,gen-5a230feb,,suggested,Glass Jar|Striker|100 Count
 lens:season-all-season,All-season,lens,gen-5c0338d4,,accepted,season-all-season
 lens:season-winter,Winter,lens,gen-5c0338d4,,accepted,season-winter
 suggestion:natural beeswax taper candles,Natural Beeswax Taper Candles,collection_suggestion,gen-5c0338d4,,suggested,Beeswax taper candles|Natural style
 lens:season-all-season,All-season,lens,gen-88c2a39a,,accepted,season-all-season
-suggestion:matte black candle accessories,Matte Black Candle Accessories,collection_suggestion,gen-88c2a39a,,suggested,Candle accessories with a matte black finish
+suggestion:matte black candle tools,Matte Black Candle Tools,collection_suggestion,gen-88c2a39a,,suggested,Candle care tools with a matte black finish
 lens:occ-home-relaxation,Home relaxation,lens,gen-a87d09d5,,accepted,occ-home-relaxation
 lens:season-fall,Fall,lens,gen-a87d09d5,,accepted,season-fall
 lens:season-winter,Winter,lens,gen-a87d09d5,,accepted,season-winter
 lens:uses-aromatherapy,Aromatherapy,lens,gen-a87d09d5,,accepted,uses-aromatherapy
-suggestion:sandalwood-scented candles,Sandalwood-Scented Candles,collection_suggestion,gen-a87d09d5,,suggested,Candles scented with sandalwood
-suggestion:wooden wick candles,Wooden Wick Candles,collection_suggestion,gen-a87d09d5,,suggested,Candles with wooden wicks
+suggestion:10 oz candles,10 oz Candles,collection_suggestion,gen-a87d09d5,,suggested,10 oz capacity
+suggestion:sandalwood wooden wick candles,Sandalwood Wooden Wick Candles,collection_suggestion,gen-a87d09d5,,suggested,Sandalwood scent|Wooden wick
 lens:season-winter,Winter,lens,gen-ad40be41,,accepted,season-winter
-suggestion:vanilla bean soy wax melts,Vanilla Bean Soy Wax Melts,collection_suggestion,gen-ad40be41,,suggested,Soy wax melts|Vanilla Bean scent
+suggestion:vanilla bean wax melts,Vanilla Bean Wax Melts,collection_suggestion,gen-ad40be41,,suggested,Vanilla Bean scent
 lens:season-all-season,All-season,lens,gen-b6c27dc2,,accepted,season-all-season
-suggestion:lavender and sage room sprays,Lavender and Sage Room Sprays,collection_suggestion,gen-b6c27dc2,,suggested,Room spray|Lavender and sage scent
+suggestion:lavender and sage room sprays,Lavender and Sage Room Sprays,collection_suggestion,gen-b6c27dc2,,suggested,Lavender and sage scent
 lens:season-all-season,All-season,lens,gen-d232a87f,,accepted,season-all-season
-suggestion:ivory unscented pillar candles,Ivory Unscented Pillar Candles,collection_suggestion,gen-d232a87f,,suggested,Pillar candle|Ivory color|Unscented
+suggestion:ivory pillar candles,Ivory Pillar Candles,collection_suggestion,gen-d232a87f,,suggested,Ivory color|Pillar candle style
 lens:occ-home-relaxation,Home relaxation,lens,gen-d557863b,,accepted,occ-home-relaxation
 lens:season-fall,Fall,lens,gen-d557863b,,accepted,season-fall
 lens:season-winter,Winter,lens,gen-d557863b,,accepted,season-winter
 lens:uses-aromatherapy,Aromatherapy,lens,gen-d557863b,,accepted,uses-aromatherapy
 suggestion:8 oz candles,8 oz Candles,collection_suggestion,gen-d557863b,,suggested,8 oz size
-suggestion:amber jar soy wax candles,Amber Jar Soy Wax Candles,collection_suggestion,gen-d557863b,,suggested,Soy wax|Amber jar
-suggestion:fresh linen candles,Fresh Linen Candles,collection_suggestion,gen-d557863b,,suggested,Fresh Linen scent
+suggestion:amber jar candles,Amber Jar Candles,collection_suggestion,gen-d557863b,,suggested,amber jar|candle
+suggestion:fresh linen soy wax candles,Fresh Linen Soy Wax Candles,collection_suggestion,gen-d557863b,,suggested,Fresh Linen scent|soy wax
 lens:occ-home-relaxation,Home relaxation,lens,gen-d754f71f,,accepted,occ-home-relaxation
 lens:season-fall,Fall,lens,gen-d754f71f,,accepted,season-fall
 lens:season-winter,Winter,lens,gen-d754f71f,,accepted,season-winter
 lens:uses-aromatherapy,Aromatherapy,lens,gen-d754f71f,,accepted,uses-aromatherapy
-suggestion:8 oz soy wax candles,8 oz Soy Wax Candles,collection_suggestion,gen-d754f71f,,suggested,Material: Soy Wax|Size: 8 oz
-suggestion:amber jar candles,Amber Jar Candles,collection_suggestion,gen-d754f71f,,suggested,Container: Amber Jar
 suggestion:cedar and smoke candles,Cedar and Smoke Candles,collection_suggestion,gen-d754f71f,,suggested,Scent: Cedar and Smoke
 lens:season-winter,Winter,lens,gen-e8ff33f9,,accepted,season-winter
 lens:uses-aromatherapy,Aromatherapy,lens,gen-e8ff33f9,,accepted,uses-aromatherapy
-suggestion:holiday candle gift sets,Holiday Candle Gift Sets,collection_suggestion,gen-e8ff33f9,,suggested,Candle gift sets|Holiday style
+suggestion:holiday candle gift sets,Holiday Candle Gift Sets,collection_suggestion,gen-e8ff33f9,,suggested,Candle gift sets|Holiday
+suggestion:tin candle trios,Tin Candle Trios,collection_suggestion,gen-e8ff33f9,,suggested,Trio|Tins
 lens:season-all-season,All-season,lens,gen-f6b88b19,,accepted,season-all-season
-suggestion:brass candle care tools,Brass Candle Care Tools,collection_suggestion,gen-f6b88b19,,suggested,Brass candle care tools
-suggestion:wick trimming essentials,Wick Trimming Essentials,collection_suggestion,gen-f6b88b19,,suggested,Candle wick trimmers
+suggestion:brass candle care tools,Brass Candle Care Tools,collection_suggestion,gen-f6b88b19,,suggested,Brass candle care tools|Candle wick trimmers

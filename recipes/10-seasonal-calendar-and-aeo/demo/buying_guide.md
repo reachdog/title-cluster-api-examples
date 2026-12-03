@@ -6,11 +6,12 @@ Facts carry their source; anything not stated by a listing is written as 'not st
 
 ## Reed Diffuser Eucalyptus Mint 100 ml (gen-0bd947d8)
 
-- product_type: Reed Diffuser (source fe88c947eef10d286f12e757520f890bb611b0a81e8ae12bf4173a5b0833b822)
-- brand: not stated (source fe88c947eef10d286f12e757520f890bb611b0a81e8ae12bf4173a5b0833b822)
-- Capacity: 100 ml
+- product_type: Reed Diffuser (source 3478481195f1681abe75e2dd108e67d8074c2cbd2dcd6028a0538c243e44aca6)
+- brand: not stated (source 3478481195f1681abe75e2dd108e67d8074c2cbd2dcd6028a0538c243e44aca6)
+- Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -19,69 +20,41 @@ Facts carry their source; anything not stated by a listing is written as 'not st
 - Occasion: not stated
 - Quantity: not stated
 - Scent: Eucalyptus Mint
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
-- Volume: not stated
-- Wax description: not stated
+- Style: not stated
+- Technology: not stated
+- Volume: 100 ml
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [buyer_question] what freshens up the living space nicely
+- [buyer_question] longer-lasting than candles for steady diffusion
 - [buyer_question] what's better than sprays for lasting freshness
 - [buyer_question] recommend freshener for bath areas
 - [buyer_question] i need a natural way to scent the air
-- [evaluation] How should I decide whether a 100 ml reed diffuser suits the room and fragrance preferences I have in mind?
-- [discovery] Could an Eucalyptus Mint reed diffuser suit the room I want to scent?
+- [buyer_question] if sticks dry out, what liquid boost for freshness
+- [discovery] How does a reed diffuser scent a room without a flame?
+- [evaluation] What should I consider when choosing between a reed diffuser, a candle, and a room spray?
+- [friction] Where should I place a reed diffuser, and what should I check about its care instructions before using it?
+- [discovery] Would an Eucalyptus Mint reed diffuser suit the kind of room fragrance I want?
 
 ## Linen Spray Cotton Blossom 8 oz (gen-1b215703)
 
-- title answer not retrieved (our call failed: {"code": "invalid_model_output", "message": "Discovery review returned invalid buyer question wording.", "request_id": "4c08bf1a858649d2bbddcdc3f9e0a54a", "status": 503}); no field of this product is shown or compared
+- title answer not retrieved (our call failed: {"code": "invalid_model_output", "message": "Discovery review returned invalid buyer question wording.", "request_id": "", "status": 503}); no field of this product is shown or compared
 
 ## Essential Oil Blend Calm 10 ml (gen-25ea74ce)
 
-- product_type: Essential Oil Blend (source 2536389196135efba5d9df8ff540cd82fce73ef9c41c25128e2fa8545cf7a6ac)
-- brand: not stated (source 2536389196135efba5d9df8ff540cd82fce73ef9c41c25128e2fa8545cf7a6ac)
-- Capacity: not stated
-- Color: not stated
-- Container: not stated
-- Feature: not stated
-- Finish: not stated
-- Fragrance: not stated
-- Jar: not stated
-- Material: not stated
-- Occasion: not stated
-- Quantity: not stated
-- Scent: not stated
-- Scent or purpose: Calm
-- Set format: not stated
-- Size: not stated
-- Volume: 10 ml
-- Wax description: not stated
-- Wick Count: not stated
-- Wick Type: not stated
-
-Questions tied to this product:
-- [buyer_question] best ways to use essential oils safely
-- [buyer_question] essential oils for sleep
-- [buyer_question] relaxation essential oils
-- [buyer_question] gentle ways to use essential oils
-- [buyer_question] essential oils for stress relief
-- [buyer_question] how do i choose calming oils
-- [buyer_question] top calming essential oils
-- [discovery] What should I look for in a calming essential oil blend for a home relaxation routine?
-- [evaluation] How can I compare essential oil blends by ingredients, intended use, and label directions?
-- [friction] What should I check on the label before using an essential oil blend, especially for dilution or application method?
-- [evaluation] Does this 10 ml essential oil blend match my preferred ingredients and intended use?
+- title answer not retrieved (our call failed: {"code": "request_in_progress", "message": "This idempotent request is still running.", "request_id": "", "status": 409}); no field of this product is shown or compared
 
 ## Three Wick Candle Pumpkin Chai 14 oz (gen-281429eb)
 
-- product_type: Three Wick Candle (source bba6ad10d7ae81d9c26c19b30b39881361f0ca0ff0dcd48badb85457d0eb4fd2)
-- brand: not stated (source bba6ad10d7ae81d9c26c19b30b39881361f0ca0ff0dcd48badb85457d0eb4fd2)
-- Capacity: 14 oz
+- product_type: Three Wick Candle (source 70a332df5bce7ae1b463c22c680852a377a3460a4e450dd5ec695d35c207ce59)
+- brand: not stated (source 70a332df5bce7ae1b463c22c680852a377a3460a4e450dd5ec695d35c207ce59)
+- Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -90,53 +63,25 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: Pumpkin Chai
-- Scent or purpose: not stated
 - Set format: not stated
-- Size: not stated
+- Size: 14 oz
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
-- Wick Count: Three
-- Wick Type: not stated
-
-## Reed Diffuser Fig and Black Tea 100 ml (gen-310dd0ea)
-
-- product_type: Reed Diffuser (source 813d8130b7c88c4e5f18c68cc9cb42dbbb935287993f75ca100b19ebcda9d580)
-- brand: not stated (source 813d8130b7c88c4e5f18c68cc9cb42dbbb935287993f75ca100b19ebcda9d580)
-- Capacity: 100 ml
-- Color: not stated
-- Container: not stated
-- Feature: not stated
-- Finish: not stated
-- Fragrance: Fig and Black Tea
-- Jar: not stated
-- Material: not stated
-- Occasion: not stated
-- Quantity: not stated
-- Scent: not stated
-- Scent or purpose: not stated
-- Set format: not stated
-- Size: not stated
-- Volume: not stated
-- Wax description: not stated
-- Wick Count: not stated
+- Wick Count: Three Wick
 - Wick Type: not stated
 
 Questions tied to this product:
-- [buyer_question] what freshens home for guests
-- [buyer_question] what do lovers use to scent homes through cooler months
-- [buyer_question] subtle scent for cozy rooms
-- [buyer_question] if candles overpower, what's better for subtle room vibes
-- [evaluation] How should I compare a reed diffuser with a candle if I prefer not to light a candle?
-- [discovery] Could a Fig and Black Tea reed diffuser suit the kind of fragrance I want in an indoor space?
-- [evaluation] Is a 100 ml capacity suitable for how I plan to use a reed diffuser?
+- [buyer_question] better than single wick for even melt
 
-## Travel Tin Candle Orange Clove 4 oz (gen-38cb022d)
+## Reed Diffuser Fig and Black Tea 100 ml (gen-310dd0ea)
 
-- product_type: Travel Tin Candle (source 200f9b881abb28e7b440b3eb8578cc0dadde9f847c0f7358e6efb158bcd45d1f)
-- brand: not stated (source 200f9b881abb28e7b440b3eb8578cc0dadde9f847c0f7358e6efb158bcd45d1f)
-- Capacity: not stated
+- product_type: Reed Diffuser (source 028af1a50bb1a8ffa654174a32dc7dd392b9adc77e2212e0d94e6905565213fe)
+- brand: not stated (source 028af1a50bb1a8ffa654174a32dc7dd392b9adc77e2212e0d94e6905565213fe)
+- Capacity: 100 ml
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -144,26 +89,58 @@ Questions tied to this product:
 - Material: not stated
 - Occasion: not stated
 - Quantity: not stated
-- Scent: Orange Clove
-- Scent or purpose: not stated
+- Scent: Fig and Black Tea
 - Set format: not stated
-- Size: 4 oz
+- Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [discovery] What makes an orange clove travel tin candle worth considering for a trip or cozy evening at home?
-- [friction] What should I check before packing or lighting a travel tin candle?
+- [buyer_question] what freshens home for guests
+- [buyer_question] what's better than quick sprays for ambiance
+- [buyer_question] what do lovers use to scent homes through cooler months
+- [buyer_question] i need diffusers for fall evenings that linger nicely
+- [evaluation] How does a reed diffuser differ from a room spray for everyday home fragrance?
+- [discovery] Would a Fig and Black Tea reed diffuser suit the room I want to scent?
 
-## Glass Hurricane Candle Holder 10 inch (gen-3ca03327)
+## Travel Tin Candle Orange Clove 4 oz (gen-38cb022d)
 
-- product_type: Glass Hurricane Candle Holder (source 5954387df4d302e92923c1db468dff64185de6f23775d7b78de0cad08e156770)
-- brand: not stated (source 5954387df4d302e92923c1db468dff64185de6f23775d7b78de0cad08e156770)
+- product_type: Travel Tin Candle (source 1421bdc98973b12e40c457bcf8e7a42924fb4eeed8a313e7eccee1a6584af777)
+- brand: not stated (source 1421bdc98973b12e40c457bcf8e7a42924fb4eeed8a313e7eccee1a6584af777)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
+- Feature: not stated
+- Finish: not stated
+- Fragrance: Orange Clove
+- Jar: not stated
+- Material: not stated
+- Occasion: not stated
+- Quantity: not stated
+- Scent: not stated
+- Set format: not stated
+- Size: 4 oz
+- Style: not stated
+- Technology: not stated
+- Volume: not stated
+- Wick Count: not stated
+- Wick Type: not stated
+
+Questions tied to this product:
+- [evaluation] How should I decide whether a 4 oz travel tin candle suits my room or travel plans?
+
+## Glass Hurricane Candle Holder 10 inch (gen-3ca03327)
+
+- product_type: Glass Hurricane Candle Holder (source f099fa96ba68c0a017dd6be206ecd950e4f077b53041b5ad41337b4de8e4c052)
+- brand: not stated (source f099fa96ba68c0a017dd6be206ecd950e4f077b53041b5ad41337b4de8e4c052)
+- Capacity: not stated
+- Color: not stated
+- Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -172,37 +149,33 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: 10 inch
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [buyer_question] decorative candle holders
-- [buyer_question] outdoor candle holders
-- [buyer_question] large hurricane candle holder
-- [buyer_question] glass candle holders for weddings
 - [buyer_question] affordable hurricane holders
 - [buyer_question] what décor goes well with hurricane holders
-- [buyer_question] glass candle holders for living room
-- [buyer_question] what's the best candle holder style
 - [buyer_question] most durable hurricane candle holders
 - [buyer_question] are glass candle holders safe near flames
 - [buyer_question] are hurricane holders good for candles
-- [discovery] How can a glass hurricane candle holder work as a table or mantel accent?
-- [friction] How should I clean a glass hurricane candle holder after it has cooled?
-- [discovery] Would a 10 inch glass hurricane candle holder suit the table or mantel where I plan to display a candle?
+- [buyer_question] are hurricane holders suitable for outdoor use
+- [discovery] How could a 10-inch glass hurricane candle holder work in a table centerpiece or on a mantel?
+- [friction] How should I place and clean a glass hurricane candle holder when using it with a candle?
+- [discovery] Would a 10-inch glass hurricane candle holder suit my table, mantel, or shelf?
 
 ## Ultrasonic Essential Oil Diffuser Wood Grain 300 ml (gen-475cbf53)
 
-- product_type: Ultrasonic Essential Oil Diffuser (source da7adf0a0bf3b8b670b03d6eb2258f1b43fe77476e4f8142f214ece9a42824c0)
-- brand: not stated (source da7adf0a0bf3b8b670b03d6eb2258f1b43fe77476e4f8142f214ece9a42824c0)
+- product_type: Ultrasonic Essential Oil Diffuser (source 863607002683fa1bab510c2654536e331d67c48711f81b40581e494fb05392b5)
+- brand: not stated (source 863607002683fa1bab510c2654536e331d67c48711f81b40581e494fb05392b5)
 - Capacity: 300 ml
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: Wood Grain
 - Fragrance: not stated
@@ -211,37 +184,37 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: Ultrasonic
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [buyer_question] recommend scent spreaders for unwind time
+- [buyer_question] essential oil diffusers for home
+- [buyer_question] best way to freshen air
 - [buyer_question] large essential oil diffuser
 - [buyer_question] best-rated aromatherapy diffuser
-- [buyer_question] diffusers for aromatherapy
 - [buyer_question] best wood grain diffuser for bedroom
-- [buyer_question] humidifier and diffuser combo
 - [buyer_question] if candles irritate, what misting scent alternative
-- [buyer_question] best wood grain scent diffuser
-- [buyer_question] diffusers for large rooms
 - [buyer_question] is a lightweight diffuser better for frequent relocation
 - [buyer_question] cool mist diffuser
+- [buyer_question] is a bigger diffuser better for large spaces
 - [buyer_question] is there a wood grain diffuser that blends well with home decor
 - [buyer_question] oil diffuser for sleep
+- [buyer_question] is a bigger diffuser more effective
 - [buyer_question] is a bigger tank better for aroma spread
 
 ## Ceramic Wax Melt Warmer Matte White (gen-5a19f2ed)
 
-- product_type: Ceramic Wax Melt Warmer (source 1d883e93da9ca74a30d65d7a4503b1438756624ff2e1d6c52f6a68288d2fd542)
-- brand: not stated (source 1d883e93da9ca74a30d65d7a4503b1438756624ff2e1d6c52f6a68288d2fd542)
+- product_type: Wax Melt Warmer (source fb1ee7b677e8da817a4e855887a32455514dd32ddfd5d637e1f1d32a788ad2a9)
+- brand: not stated (source fb1ee7b677e8da817a4e855887a32455514dd32ddfd5d637e1f1d32a788ad2a9)
 - Capacity: not stated
 - Color: White
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: Matte
 - Fragrance: not stated
@@ -250,17 +223,17 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
 - [buyer_question] best warmer to make room smell nice
-- [buyer_question] can i use any candles with warmers
+- [buyer_question] best way to diffuse fragrance quickly
 - [buyer_question] top rated wax warmers online
 - [buyer_question] what’s the safest way to melt wax
 - [buyer_question] how to clean a wax warmer
@@ -268,42 +241,48 @@ Questions tied to this product:
 - [buyer_question] do wax warmers work on smell
 - [buyer_question] which wax warmer lasts longest
 - [buyer_question] what size wax melts fit best
+- [discovery] How does a wax melt warmer release fragrance in a room?
+- [friction] How should I use and clean the Ceramic Wax Melt Warmer Matte White?
 
 ## Matches in Glass Jar with Striker 100 Count (gen-5a230feb)
 
-- product_type: Matches (source 7c051a38b2dfafb76499ed5134416bb2527a2b3f3eb0febea786559d07cb3534)
-- brand: not stated (source 7c051a38b2dfafb76499ed5134416bb2527a2b3f3eb0febea786559d07cb3534)
+- product_type: Matches (source e7e2290b449837aea9e8ac05737bd2efb1a88b4cc37244a8daa8c38e92413219)
+- brand: not stated (source e7e2290b449837aea9e8ac05737bd2efb1a88b4cc37244a8daa8c38e92413219)
 - Capacity: not stated
 - Color: not stated
 - Container: Glass Jar
+- Count: 100 Count
 - Feature: Striker
 - Finish: not stated
 - Fragrance: not stated
 - Jar: not stated
 - Material: not stated
 - Occasion: not stated
-- Quantity: 100 Count
+- Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [discovery] What should I consider when choosing a place to keep matches for lighting candles at home?
-- [evaluation] How does a jar of 100 matches with a striker compare with keeping loose matchboxes together?
-- [discovery] Would a jar of matches with a striker suit the way I light candles at home?
+- [discovery] What should I consider when keeping matches on hand for candles at home or a campsite?
+- [friction] What should I check about the jar and outdoor conditions before choosing these matches for a campsite?
+- [discovery] Would a jar of matches be useful for my candle-lighting or general fire-starting needs?
+- [evaluation] Does the 100-count supply, glass jar, and striker suit how and where I plan to store and use matches?
+- [friction] Are the jar dimensions and closure, and the matches’ suitability for my intended conditions, right for my needs?
 
 ## Beeswax Taper Candles Set of 4 Natural (gen-5c0338d4)
 
-- product_type: Beeswax Taper Candles (source cad09e7519fe836728bb2c4db862522344988313ee053db4556f73a70d417aa8)
-- brand: not stated (source cad09e7519fe836728bb2c4db862522344988313ee053db4556f73a70d417aa8)
+- product_type: Beeswax Taper Candles (source bcef1e16d89ffed8be0f7d776b9f489b511cb38f25caa8e0a6e275313803bfcf)
+- brand: not stated (source bcef1e16d89ffed8be0f7d776b9f489b511cb38f25caa8e0a6e275313803bfcf)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -312,35 +291,43 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: Set of 4
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: Natural
+- Technology: not stated
 - Volume: not stated
-- Wax description: Natural
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
+- [buyer_question] pure beeswax candles
+- [buyer_question] scented beeswax candle
+- [buyer_question] handmade beeswax candle
 - [buyer_question] long-lasting beeswax candle
 - [buyer_question] are beeswax candles better
 - [buyer_question] most popular beeswax candles
+- [buyer_question] natural way to light a room
 - [buyer_question] safe candle for children
 - [buyer_question] organic candle for relaxation
 - [buyer_question] top beeswax candle brands
 - [buyer_question] candle for meditation
+- [buyer_question] how long do beeswax candles last
 - [buyer_question] how to choose a natural candle
 - [buyer_question] best beeswax candles for gifts
 - [buyer_question] which beeswax candle scent is best
+- [buyer_question] do beeswax candles burn cleaner
 - [buyer_question] what makes beeswax candles healthier
-- [evaluation] What should shoppers compare when choosing natural beeswax taper candles, including set size and fit with their candle holders?
+- [discovery] How can a set of four beeswax taper candles be used to create a candlelit dining-table arrangement?
+- [evaluation] What should I compare when choosing natural beeswax taper candles, including holder fit, scent preference, and set quantity?
 
 ## Candle Snuffer Matte Black (gen-88c2a39a)
 
-- product_type: Candle Snuffer (source 29915d1aedc1baee7fb2eb08eaaf03b1cec70e445242164972b301fa03119867)
-- brand: not stated (source 29915d1aedc1baee7fb2eb08eaaf03b1cec70e445242164972b301fa03119867)
+- product_type: Candle Snuffer (source d009785711369be67830d43a5d027e93380ebbaea4093892dfc1efbdea3164e4)
+- brand: not stated (source d009785711369be67830d43a5d027e93380ebbaea4093892dfc1efbdea3164e4)
 - Capacity: not stated
 - Color: Black
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: Matte
 - Fragrance: not stated
@@ -349,28 +336,28 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [discovery] What does a candle snuffer do, and when might it be useful at home?
-- [evaluation] How do I use a candle snuffer to extinguish a candle flame?
-- [evaluation] How should I decide whether a matte black candle snuffer suits my candle setup and decor?
-- [friction] What dimensions and handle design should I check before choosing a candle snuffer?
-- [discovery] Would a candle snuffer be useful for my at-home candle routine?
+- [discovery] How can a candle snuffer help when you want to extinguish a candle without blowing on the flame?
+- [evaluation] What should I compare between a candle snuffer and my candle and holder when choosing one?
+- [friction] How should I use a candle snuffer and handle it before storing it?
+- [discovery] What is a candle snuffer used for?
 
 ## Wooden Wick Candle Sandalwood 10 oz (gen-a87d09d5)
 
-- product_type: Wooden Wick Candle (source 41804fa6a8bb958637558c46167f19086a96575f78631a3d5610ac0275ac4e11)
-- brand: not stated (source 41804fa6a8bb958637558c46167f19086a96575f78631a3d5610ac0275ac4e11)
+- product_type: Wooden Wick Candle (source 02fddf53d5cb41f526cc11fd39014f35884af211ee69a53ac61ebab3a63fecb1)
+- brand: not stated (source 02fddf53d5cb41f526cc11fd39014f35884af211ee69a53ac61ebab3a63fecb1)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -379,13 +366,13 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: Sandalwood
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: 10 oz
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
-- Wick Type: Wooden
+- Wick Type: Wooden Wick
 
 Questions tied to this product:
 - [buyer_question] long-lasting candle fragrances
@@ -397,21 +384,23 @@ Questions tied to this product:
 - [buyer_question] top smelling candles now
 - [buyer_question] how to choose a good candle
 - [buyer_question] what’s the warmest candle scent
+- [buyer_question] best candles for home
 - [buyer_question] best candles for meditation
 - [buyer_question] best candles for stress relief
 - [buyer_question] how to get even burn from a candle
-- [buyer_question] which candle scents are calming
 - [buyer_question] which candles are safest for kids
+- [buyer_question] which candles last the longest
 - [buyer_question] do candles improve mood
 - [buyer_question] what candle scent makes my house smell good
 
 ## Soy Wax Melts Vanilla Bean 6 Cubes (gen-ad40be41)
 
-- product_type: Soy Wax Melts (source 7d1a4847a4f32cb028c271889312546e1c3e86e2bebe491665fd3a4ae7e708d3)
-- brand: not stated (source 7d1a4847a4f32cb028c271889312546e1c3e86e2bebe491665fd3a4ae7e708d3)
+- product_type: Soy Wax Melts (source 31beb7dbe24767a0e94405ff74779daac090b7eeeb752e6182d96fb077ce3e2a)
+- brand: not stated (source 31beb7dbe24767a0e94405ff74779daac090b7eeeb752e6182d96fb077ce3e2a)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -420,26 +409,25 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: 6 Cubes
 - Scent: Vanilla Bean
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [buyer_question] what's better than candles for holiday aromas
-- [discovery] Could soy wax melts with vanilla bean scent suit the kind of holiday or everyday room fragrance I want?
-- [friction] What should I check about my wax warmer before using Soy Wax Melts Vanilla Bean 6 Cubes?
+- [buyer_question] if basic smells bore, what's exotic melt for rooms
 
 ## Room Spray Lavender and Sage 4 oz (gen-b6c27dc2)
 
-- product_type: Room Spray (source 8ea552cc2be45ca267205f65b10374764c91efefa7fb761690dca04fce985270)
-- brand: not stated (source 8ea552cc2be45ca267205f65b10374764c91efefa7fb761690dca04fce985270)
+- product_type: Room Spray (source 2d8a3d514e32271071b2a209e17da23c5883209c0bd348c1ded83668a78a856c)
+- brand: not stated (source 2d8a3d514e32271071b2a209e17da23c5883209c0bd348c1ded83668a78a856c)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -448,11 +436,11 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: Lavender and Sage
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: 4 oz
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
@@ -464,122 +452,130 @@ Questions tied to this product:
 - [buyer_question] recommend soothing mists for spaces
 - [buyer_question] what's better than candles for no-flame diffusion
 - [buyer_question] what's better than plugs for instant aroma boosts
-- [buyer_question] recommend easy ways to scent my rooms
-- [evaluation] How does a lavender and sage room spray compare with candles or plug-in fresheners for adding fragrance?
-- [discovery] Would a lavender and sage room spray suit the kind of fragrance I want in my room?
-- [evaluation] Is a 4 oz room spray the right size for how I plan to use it?
+- [discovery] What should I consider when choosing a lavender-and-sage room spray for home freshening?
+- [evaluation] How does a room spray compare with candles or plug-in fragrance for adding scent to a room?
+- [discovery] Could a lavender-and-sage room spray suit the rooms I want to freshen?
 
 ## Unscented Pillar Candle 3x6 Ivory (gen-d232a87f)
 
-- product_type: Pillar Candle (source 81934ba86448b1498d74024227e9db756d322ebded53bf636f99a70503b71b60)
-- brand: not stated (source 81934ba86448b1498d74024227e9db756d322ebded53bf636f99a70503b71b60)
+- product_type: Pillar Candle (source a138deba4c077a984ce5cfdc5d9ddb74e90a9eebabf6045c75779a6cea8fc953)
+- brand: not stated (source a138deba4c077a984ce5cfdc5d9ddb74e90a9eebabf6045c75779a6cea8fc953)
 - Capacity: not stated
 - Color: Ivory
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
-- Fragrance: not stated
+- Fragrance: Unscented
 - Jar: not stated
 - Material: not stated
 - Occasion: not stated
 - Quantity: not stated
-- Scent: Unscented
-- Scent or purpose: not stated
+- Scent: not stated
 - Set format: not stated
 - Size: 3x6
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
-- [discovery] How can an unscented pillar candle add candlelight to a dining table without adding fragrance?
-- [evaluation] What should I consider when choosing a 3x6 pillar candle for a table centerpiece?
-- [friction] What surface and basic wick preparation should I plan for before lighting a pillar candle?
-- [discovery] Would an unscented ivory pillar candle suit a dining-table display or living space?
+- [discovery] What does an unscented pillar candle offer when you want candlelight without added fragrance?
+- [friction] What should I check before placing and burning a pillar candle on my dining table?
+- [discovery] Is this an unscented pillar candle, and what color is it?
 
 ## Soy Wax Candle Fresh Linen 8 oz Amber Jar (gen-d557863b)
 
-- product_type: Soy Wax Candle (source acac61c673fe98e3ce8eeadae717fc29545511ce54964d20acfed9f98771c36f)
-- brand: not stated (source acac61c673fe98e3ce8eeadae717fc29545511ce54964d20acfed9f98771c36f)
-- Capacity: not stated
-- Color: Amber
-- Container: Amber Jar
+- product_type: Soy Wax Candle (source 9888cffd4c108cf4e90ccbf22b3160301f1f865ca9cff2d3174ca794f717278e)
+- brand: not stated (source 9888cffd4c108cf4e90ccbf22b3160301f1f865ca9cff2d3174ca794f717278e)
+- Capacity: 8 oz
+- Color: not stated
+- Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: Fresh Linen
-- Jar: not stated
+- Jar: Amber Jar
 - Material: Soy Wax
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
-- Size: 8 oz
+- Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
+- [buyer_question] what's better than chemical smells for air freshening
 - [buyer_question] what's good for keeping small spaces smelling nice
 
 ## Soy Wax Candle Cedar and Smoke 8 oz Amber Jar (gen-d754f71f)
 
-- product_type: Soy Wax Candle (source 26126b7e9210a9b1a10cc062033ca3cbc82f56efeb9046945ae2ab5153e3ed48)
-- brand: not stated (source 26126b7e9210a9b1a10cc062033ca3cbc82f56efeb9046945ae2ab5153e3ed48)
+- product_type: Soy Wax Candle (source 3307d961839258749072b5f3c6581f0363f0faaeb32b24362f9224b83a2238dc)
+- brand: not stated (source 3307d961839258749072b5f3c6581f0363f0faaeb32b24362f9224b83a2238dc)
 - Capacity: not stated
 - Color: not stated
-- Container: not stated
+- Container: Amber Jar
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
-- Jar: Amber
+- Jar: not stated
 - Material: Soy Wax
 - Occasion: not stated
 - Quantity: not stated
 - Scent: Cedar and Smoke
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: 8 oz
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
+Questions tied to this product:
+- [evaluation] How should I decide whether an 8 oz soy wax candle suits the room where I plan to use it?
+
 ## Candle Gift Set Holiday Trio 3 x 4 oz Tins (gen-e8ff33f9)
 
-- product_type: Candle Gift Set (source 3b78db67fd187023ab20a8d6eecbbc72d0b4b5e07276b2e8122b4641ffcaf8ca)
-- brand: not stated (source 3b78db67fd187023ab20a8d6eecbbc72d0b4b5e07276b2e8122b4641ffcaf8ca)
+- product_type: Candle Gift Set (source a01fc17fda5eb60340a5a0bbd08c1e83472aa3e4e50647ab0f32df45e996ec9e)
+- brand: not stated (source a01fc17fda5eb60340a5a0bbd08c1e83472aa3e4e50647ab0f32df45e996ec9e)
 - Capacity: not stated
 - Color: not stated
 - Container: Tins
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
 - Jar: not stated
 - Material: not stated
 - Occasion: Holiday
-- Quantity: 3
+- Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: Trio
-- Size: 4 oz
+- Size: 3 x 4 oz
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
 - [buyer_question] what's better than single candles for gifting
+- [evaluation] What should I consider about the recipient’s scent preferences when choosing a candle gift set?
 
 ## Candle Wick Trimmer Brass (gen-f6b88b19)
 
-- product_type: Candle Wick Trimmer (source 3c44f7f3b6fb3d305234df7468251aa906573b362b5129e45a4bd4ee26d5210b)
-- brand: not stated (source 3c44f7f3b6fb3d305234df7468251aa906573b362b5129e45a4bd4ee26d5210b)
+- product_type: Candle Wick Trimmer (source a0143099e4df0540f89354ac90c3e23332c054944c0b073a5e10fdde22fe2e71)
+- brand: not stated (source a0143099e4df0540f89354ac90c3e23332c054944c0b073a5e10fdde22fe2e71)
 - Capacity: not stated
 - Color: not stated
 - Container: not stated
+- Count: not stated
 - Feature: not stated
 - Finish: not stated
 - Fragrance: not stated
@@ -588,101 +584,94 @@ Questions tied to this product:
 - Occasion: not stated
 - Quantity: not stated
 - Scent: not stated
-- Scent or purpose: not stated
 - Set format: not stated
 - Size: not stated
+- Style: not stated
+- Technology: not stated
 - Volume: not stated
-- Wax description: not stated
 - Wick Count: not stated
 - Wick Type: not stated
 
 Questions tied to this product:
 - [buyer_question] best wick trimmers available
 - [discovery] What does a candle wick trimmer do as part of routine candle care?
-- [friction] Is a candle wick trimmer necessary, or can I maintain my routine without one?
-- [discovery] Would a dedicated candle wick trimmer be useful for my at-home candle-care routine?
+- [discovery] How does a candle wick trimmer fit into a regular candle-care routine?
 
 ## General guidance questions (not tied to one product)
 
-- [discovery] What kind of home fragrance might suit a room where I want a fresh Eucalyptus Mint scent? (suggested from gen-0bd947d8)
-- [friction] What should I check about fragrance duration and room coverage before choosing this diffuser? (suggested from gen-0bd947d8)
-- [evaluation] Does the stated 100 ml capacity fit my needs, and how does the scent fit my preferences? (suggested from gen-0bd947d8)
-- [friction] Are fragrance duration and room coverage stated so I can compare this diffuser with other options? (suggested from gen-0bd947d8)
-- [discovery] Could a blend labeled Calm fit into my aromatherapy routine? (suggested from gen-25ea74ce)
-- [friction] What do the label directions say about dilution and how to use this blend? (suggested from gen-25ea74ce)
-- [discovery] What kind of seasonal atmosphere might a Pumpkin Chai candle suit at home? (suggested from gen-281429eb)
-- [evaluation] How should I weigh a three-wick format and 14 oz capacity when choosing a candle for a room or gathering? (suggested from gen-281429eb)
-- [friction] What should I check about burn time, dimensions, and care before buying or gifting this candle? (suggested from gen-281429eb)
-- [discovery] Would a Pumpkin Chai scent suit the seasonal fragrance I want for my home? (suggested from gen-281429eb)
-- [evaluation] Does a 14 oz, three-wick candle fit the use and placement I have in mind? (suggested from gen-281429eb)
-- [friction] Do I need the candle's burn time or dimensions before choosing it as a gift? (suggested from gen-281429eb)
-- [discovery] What room-fragrance options might suit a home being prepared for guests? (suggested from gen-310dd0ea)
-- [friction] What should I check about scent strength and expected duration before choosing a diffuser for a cozy room? (suggested from gen-310dd0ea)
-- [friction] Do I know the scent intensity and expected duration before deciding whether this diffuser suits my room? (suggested from gen-310dd0ea)
-- [evaluation] How should I decide whether a 4 oz candle tin suits the space and packing needs I have in mind? (suggested from gen-38cb022d)
-- [discovery] Would an orange clove scent suit the mood or setting I want? (suggested from gen-38cb022d)
-- [evaluation] Is the 4 oz travel tin size appropriate for where I plan to use or pack it? (suggested from gen-38cb022d)
-- [friction] What use and travel details should I confirm before choosing this candle? (suggested from gen-38cb022d)
-- [evaluation] What should I compare between a candle’s dimensions and a 10 inch glass holder before choosing it? (suggested from gen-3ca03327)
-- [evaluation] Do my candle’s dimensions fit the holder’s opening and interior? (suggested from gen-3ca03327)
-- [friction] How do I clean the glass safely after it has cooled? (suggested from gen-3ca03327)
+- [evaluation] How might an Eucalyptus Mint scent fit the atmosphere I want in a room? (suggested from gen-0bd947d8)
+- [evaluation] Is a 100 ml diffuser an appropriate choice for my room and preferred scent strength? (suggested from gen-0bd947d8)
+- [friction] What are the diffuser's expected duration, included reeds, and care instructions? (suggested from gen-0bd947d8)
+- [discovery] What does a three-wick candle add to a seasonal home-fragrance setup? (suggested from gen-281429eb)
+- [evaluation] How might three wicks compare with one wick when considering melt coverage, and what other candle details matter? (suggested from gen-281429eb)
+- [friction] What should I check about candle size and placement before choosing a Pumpkin Chai candle for my room? (suggested from gen-281429eb)
+- [discovery] Would a Pumpkin Chai scented candle suit the room or occasion I have in mind? (suggested from gen-281429eb)
+- [evaluation] How does a three-wick configuration factor into my choice compared with a single-wick candle? (suggested from gen-281429eb)
+- [friction] Will the 14 oz size suit my intended placement, and what size details should I confirm? (suggested from gen-281429eb)
+- [discovery] What are some ways to add room fragrance before guests arrive? (suggested from gen-310dd0ea)
+- [friction] What should I check about diffuser size and scent strength before choosing a spot for it? (suggested from gen-310dd0ea)
+- [evaluation] Is a 100 ml capacity appropriate for the space and use I have in mind? (suggested from gen-310dd0ea)
+- [friction] What are the diffuser’s scent strength and expected duration? (suggested from gen-310dd0ea)
+- [discovery] What might an Orange Clove candle add to a cozy evening at home? (suggested from gen-38cb022d)
+- [friction] What should I check before packing a candle, and how should I prepare its wick before lighting? (suggested from gen-38cb022d)
+- [discovery] Is Orange Clove the fragrance I want for a cozy evening or room fragrance? (suggested from gen-38cb022d)
+- [evaluation] Does the stated 4 oz size and travel tin form suit where I plan to use or pack the candle? (suggested from gen-38cb022d)
+- [friction] Do I know the tin dimensions and burn time I need before choosing? (suggested from gen-38cb022d)
+- [evaluation] What should I check about candle size and holder dimensions before choosing this glass hurricane holder? (suggested from gen-3ca03327)
+- [evaluation] Will my candle fit inside this holder? Check its opening and interior dimensions before choosing. (suggested from gen-3ca03327)
+- [friction] What surface should I use, and when can I clean the glass after candle use? (suggested from gen-3ca03327)
 - [discovery] What should I compare when choosing an ultrasonic diffuser for a bedroom or home office? (suggested from gen-475cbf53)
-- [evaluation] How does a 300 ml capacity fit my intended room and typical use compared with other diffuser sizes? (suggested from gen-475cbf53)
-- [friction] How do I fill and clean an ultrasonic diffuser, and which operating details should I confirm before buying? (suggested from gen-475cbf53)
-- [discovery] Would a wood-grain-finish diffuser suit the room where I plan to use essential oils? (suggested from gen-475cbf53)
-- [evaluation] Is this 300 ml capacity appropriate for my routine, given that runtime and room coverage are not stated? (suggested from gen-475cbf53)
-- [friction] Does it have the timer, auto shutoff, lighting, or noise characteristics I need? (suggested from gen-475cbf53)
-- [discovery] How does a wax melt warmer release fragrance in a room? (suggested from gen-5a19f2ed)
-- [evaluation] What should I compare between the warmer’s dish size and the wax melts I plan to use? (suggested from gen-5a19f2ed)
-- [evaluation] How might a white ceramic warmer with a matte finish fit the decor in my room? (suggested from gen-5a19f2ed)
-- [friction] How do I check whether a warmer is designed for candles as well as wax melts? (suggested from gen-5a19f2ed)
-- [friction] What care instructions should I follow when cleaning a wax melt warmer? (suggested from gen-5a19f2ed)
-- [discovery] Would a matte white ceramic warmer suit the decor where I plan to use wax melts? (suggested from gen-5a19f2ed)
-- [evaluation] What warmer dimensions and dish size should I check against my wax melts? (suggested from gen-5a19f2ed)
-- [friction] What heat source and operating instructions should I confirm before choosing this warmer? (suggested from gen-5a19f2ed)
-- [friction] What jar dimensions and closure details should I check before choosing a storage spot? (suggested from gen-5a230feb)
-- [evaluation] Does the 100-count quantity and glass-jar format fit my intended storage space? (suggested from gen-5a230feb)
-- [friction] What are the jar dimensions and closure details? (suggested from gen-5a230feb)
-- [discovery] How can a set of four beeswax tapers be used to add candlelight to a dining table or decorative display? (suggested from gen-5c0338d4)
-- [friction] What candle dimensions should I check against my holders before choosing this set? (suggested from gen-5c0338d4)
-- [discovery] Would four natural beeswax tapers suit the table or home display I have in mind? (suggested from gen-5c0338d4)
-- [evaluation] Do the taper dimensions fit the candle holders I plan to use? (suggested from gen-5c0338d4)
-- [friction] Are burn time and wick-care details available for deciding how these candles will suit my occasion? (suggested from gen-5c0338d4)
-- [evaluation] Does the matte black appearance suit the candle accessories and decor I already use? (suggested from gen-88c2a39a)
-- [friction] Are the snuffer's dimensions and handle design suitable for my candles? (suggested from gen-88c2a39a)
-- [discovery] What kind of home atmosphere might a sandalwood-scented candle suit? (suggested from gen-a87d09d5)
-- [evaluation] How should I compare a wooden wick and a 10 oz size with my room and candle-use preferences? (suggested from gen-a87d09d5)
-- [friction] What should I check about burn time and candle-care instructions before choosing this candle? (suggested from gen-a87d09d5)
-- [discovery] Would a sandalwood-scented candle fit the atmosphere I want at home? (suggested from gen-a87d09d5)
-- [evaluation] Does a wooden wick and 10 oz size fit my candle preferences and intended space? (suggested from gen-a87d09d5)
-- [friction] Do I know the burn time and care instructions I need before buying? (suggested from gen-a87d09d5)
-- [evaluation] What practical differences should I weigh when choosing wax melts instead of candles for seasonal aromas? (suggested from gen-ad40be41)
-- [discovery] Would vanilla bean wax melts suit the room or home-fragrance mood I have in mind? (suggested from gen-ad40be41)
-- [evaluation] Is a six-cube soy wax melt pack the format and quantity I want? (suggested from gen-ad40be41)
-- [friction] How can I verify that my wax warmer is compatible before use? (suggested from gen-ad40be41)
-- [discovery] What are simple ways to add fragrance to an indoor room before guests arrive? (suggested from gen-b6c27dc2)
-- [friction] What should I check in the directions before spraying near furnishings or other surfaces? (suggested from gen-b6c27dc2)
-- [friction] What do the product directions say about where and how to spray? (suggested from gen-b6c27dc2)
-- [evaluation] Does the 3x6 size suit the space I have planned for a centerpiece? (suggested from gen-d232a87f)
-- [friction] What are the candle’s burn time and exact dimensions if I need to plan around them? (suggested from gen-d232a87f)
-- [discovery] What kinds of candle scents might suit a small room?  (suggested from gen-d557863b)
-- [evaluation] How should I decide whether a Fresh Linen fragrance and an 8 oz jar suit the space I have in mind? (suggested from gen-d557863b)
-- [friction] What care steps should I follow when lighting this candle at home? (suggested from gen-d557863b)
-- [discovery] Would a Fresh Linen candle suit the room or occasion I have in mind? (suggested from gen-d557863b)
-- [evaluation] Does the 8 oz size and amber jar fit my preferences for a home-fragrance candle or gift? (suggested from gen-d557863b)
-- [friction] What should I know about burn time and scent strength before choosing this candle? (suggested from gen-d557863b)
-- [discovery] What kind of room or occasion might suit a Cedar and Smoke scented soy candle? (suggested from gen-d754f71f)
-- [evaluation] What do the 8 oz size and amber jar tell me when choosing this candle for home use or as a gift? (suggested from gen-d754f71f)
-- [friction] What practical candle-care steps should I follow before lighting it? (suggested from gen-d754f71f)
-- [discovery] Would a Cedar and Smoke scent suit the room ambiance I want? (suggested from gen-d754f71f)
-- [evaluation] Is an 8 oz candle the size I want for my space or gift? (suggested from gen-d754f71f)
-- [friction] What burn time should I expect, and is that detail available before I choose? (suggested from gen-d754f71f)
-- [discovery] What makes a candle trio a useful option for a holiday gift exchange? (suggested from gen-e8ff33f9)
-- [evaluation] How does a set of three 4 oz tin candles compare with giving one candle? (suggested from gen-e8ff33f9)
-- [friction] What should I check about the scents and gift presentation before choosing this set? (suggested from gen-e8ff33f9)
-- [discovery] Could a three-candle holiday set suit the person or occasion I have in mind? (suggested from gen-e8ff33f9)
-- [evaluation] Do the quantity, 4 oz size, and tin containers fit what I want to give? (suggested from gen-e8ff33f9)
-- [friction] Are the scent choices and gift packaging right for my recipient? (suggested from gen-e8ff33f9)
-- [evaluation] How should I compare a dedicated wick trimmer with another tool for trimming candle wicks? (suggested from gen-f6b88b19)
-- [evaluation] Will this trimmer’s dimensions and design work with the candles I own? (suggested from gen-f6b88b19)
-- [friction] Can I tell how to clean or care for this brass trimmer before buying? (suggested from gen-f6b88b19)
+- [evaluation] How does a 300 ml capacity factor into a diffuser choice, and what else determines how often it needs attention? (suggested from gen-475cbf53)
+- [friction] What operating time and controls does this diffuser offer, and are they suitable for my routine? (suggested from gen-475cbf53)
+- [discovery] Would a 300 ml ultrasonic diffuser suit the way I use essential oils at home? (suggested from gen-475cbf53)
+- [evaluation] Does the wood-grain finish suit the room where I plan to place the diffuser? (suggested from gen-475cbf53)
+- [friction] What runtime and controls should I confirm before choosing it for a particular routine? (suggested from gen-475cbf53)
+- [evaluation] What should I compare when choosing wax melts for a warmer? (suggested from gen-5a19f2ed)
+- [discovery] Would a matte white ceramic warmer suit the space where I use home fragrance? (suggested from gen-5a19f2ed)
+- [evaluation] Are the warmer’s dimensions and wax-melt dish suitable for my setup and preferred melts? (suggested from gen-5a19f2ed)
+- [friction] What operating instructions should I follow, and how should I let the warmer cool before cleaning? (suggested from gen-5a19f2ed)
+- [evaluation] How does a 100-count supply in a glass jar with a striker fit my storage space and intended use? (suggested from gen-5a230feb)
+- [friction] How can I check whether these tapers will work with the holders I already own? (suggested from gen-5c0338d4)
+- [discovery] Would a set of four natural-style beeswax tapers suit my table or decorative display? (suggested from gen-5c0338d4)
+- [evaluation] Do the candle dimensions match the taper holders I plan to use? (suggested from gen-5c0338d4)
+- [friction] Are scent and burn-time details available to help me decide? (suggested from gen-5c0338d4)
+- [evaluation] Will its size and reach suit my candles and holders? (suggested from gen-88c2a39a)
+- [friction] How do I use it and let it cool before storing? (suggested from gen-88c2a39a)
+- [discovery] What does a sandalwood-scented candle offer shoppers looking for home fragrance? (suggested from gen-a87d09d5)
+- [evaluation] How should I compare a wooden-wick candle with other candle styles for my preferred room and scent experience? (suggested from gen-a87d09d5)
+- [friction] What care steps should I follow before lighting a candle, and what should I check if scent strength or burn time is important? (suggested from gen-a87d09d5)
+- [discovery] Would a sandalwood candle suit the kind of fragrance I want in my home? (suggested from gen-a87d09d5)
+- [evaluation] Do I prefer a wooden wick, and is the 10 oz size appropriate for my intended use? (suggested from gen-a87d09d5)
+- [friction] Can I confirm the scent strength and burn time before deciding whether this candle meets my needs? (suggested from gen-a87d09d5)
+- [discovery] What scent styles do shoppers consider when choosing wax melts for a living room or bedroom? (suggested from gen-ad40be41)
+- [evaluation] How does a familiar Vanilla Bean scent compare with a more adventurous scent preference? (suggested from gen-ad40be41)
+- [friction] Will these six soy wax melt cubes work with my wax warmer, and how much should I use at a time? (suggested from gen-ad40be41)
+- [discovery] Would Vanilla Bean be a good scent direction for the room I want to freshen? (suggested from gen-ad40be41)
+- [evaluation] Is a familiar vanilla scent what I want, or am I specifically looking for a more unusual fragrance? (suggested from gen-ad40be41)
+- [friction] Is my wax warmer compatible with these melts? (suggested from gen-ad40be41)
+- [friction] Where should I check the directions before using this spray, especially if I am considering rugs or fabrics? (suggested from gen-b6c27dc2)
+- [evaluation] Is a 4 oz spray format the right size for the way I plan to use room fragrance? (suggested from gen-b6c27dc2)
+- [friction] What do the product directions say about use and any surfaces I have in mind? (suggested from gen-b6c27dc2)
+- [evaluation] How should I compare a candle labeled 3x6 with the space or holder where I plan to display it? (suggested from gen-d232a87f)
+- [evaluation] Does the stated 3x6 size suit the space or holder I have in mind? (suggested from gen-d232a87f)
+- [friction] What placement and safety instructions should I follow when burning it? (suggested from gen-d232a87f)
+- [discovery] What are some ways to add a pleasant fragrance to a small room at home? (suggested from gen-d557863b)
+- [evaluation] What should I compare when choosing a scented candle for a small space, such as fragrance, size, and placement? (suggested from gen-d557863b)
+- [friction] Can a scented candle remove unwanted odors or chemical scents, or does it mainly add fragrance? (suggested from gen-d557863b)
+- [discovery] Would a fresh-linen candle suit the room or occasion I have in mind? (suggested from gen-d557863b)
+- [evaluation] Does the 8 oz capacity and amber jar suit the space where I plan to use or display this candle? (suggested from gen-d557863b)
+- [friction] What are the candle's burn time and dimensions for planning how it will fit my routine? (suggested from gen-d557863b)
+- [discovery] What kind of home fragrance is a cedar-and-smoke candle suited to? (suggested from gen-d754f71f)
+- [friction] What should I check about burn time and fragrance strength before choosing this candle as a gift? (suggested from gen-d754f71f)
+- [discovery] Would a cedar-and-smoke scent suit the mood I want at home? (suggested from gen-d754f71f)
+- [evaluation] Does the 8 oz size and amber jar suit my intended space or gift? (suggested from gen-d754f71f)
+- [friction] Can I confirm the candle's burn time and fragrance strength before buying? (suggested from gen-d754f71f)
+- [discovery] When might a candle trio make a more suitable holiday gift than a single candle? (suggested from gen-e8ff33f9)
+- [friction] What fragrance options and gift packaging come with this trio? (suggested from gen-e8ff33f9)
+- [discovery] Would a holiday candle trio suit someone who enjoys having candles at home? (suggested from gen-e8ff33f9)
+- [evaluation] How do the 3 x 4 oz size and tin containers compare with what I want to give? (suggested from gen-e8ff33f9)
+- [friction] Which fragrances are included, and is the set packaged for gifting? (suggested from gen-e8ff33f9)
+- [evaluation] What should I compare when choosing a wick trimmer for my candles? (suggested from gen-f6b88b19)
+- [friction] Are wick trimmers necessary, or can I follow my candle maker’s guidance with another suitable tool? (suggested from gen-f6b88b19)
+- [evaluation] Would this brass wick trimmer’s dimensions and shape work for the candles I own? (suggested from gen-f6b88b19)
+- [friction] What care or cleaning does this trimmer require? (suggested from gen-f6b88b19)

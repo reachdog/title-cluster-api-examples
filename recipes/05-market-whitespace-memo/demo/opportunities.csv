@@ -1,129 +1,79 @@
 subject,keyword_id,keyword,search_volume,competition_index,score,score_is_upper_bound,supply_observed_listings,supply_observed_merchants,supply_capped,basis,selection_reviewed,selection_retained
+Candle Gift Set,12989367,What candles make the house smell nice?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,12989370,Candles for relaxing night?,0,0.0,0.0,False,1,1,False,,41,15
+Candle Gift Set,12989371,Best scented candle gift set?,10,0.0,5.0,False,1,1,False,,41,15
+Candle Gift Set,12989372,How to choose a good candle set?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,12989373,Best smelling candle sets?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,12989508,Do scented candles make rooms smell good?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,12989510,How do I pick a candle gift?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,12989512,Best scented candles for gifting?,0,0.0,0.0,False,34,10,False,,41,15
+Candle Gift Set,12989515,Which scented candles are the best?,10,57.0,0.172414,False,0,0,False,,41,15
+Candle Gift Set,20185034,Best way to pick a candle gift?,0,0.0,0.0,False,0,0,False,,41,15
+Candle Gift Set,2212218,scented candle sets,480,100.0,0.015789,False,300,162,False,,41,15
+Candle Gift Set,2212231,scented candles gift set,0,59.0,0.0,False,123,73,False,,41,15
+Candle Gift Set,2212239,scented candles set,0,100.0,0.0,False,300,162,False,,41,15
+Candle Gift Set,64819819,Pandemic Candles Gift Set,0,0.0,0.0,False,2,1,False,,41,15
+Candle Gift Set,64827308,Cereal Candle Gift Set,0,0.0,0.0,False,0,0,False,,41,15
 Candle Snuffer,63410893,Reclaimed Candle Snuffer,0,0.0,0.0,False,0,0,False,,2,2
 Candle Snuffer,63586091,Sterling Candle Snuffer,50,95.0,0.130208,False,3,2,False,,2,2
-Candle Wick Trimmer,15447920,are wick trimmers necessary?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447921,which candle trimming tool is best?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447922,what’s the easiest wick cutter?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447927,how to trim candle wicks?,20,9.0,2.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447987,which gadgets help candles last longer?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447990,which candle tool is easiest to use?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447993,best tools to fix candle flames?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447994,which tool improves candle burning?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15447997,what's the top candle tool?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,15448002,how do I prevent soot on candles?,0,0.0,0.0,False,0,0,False,,46,13
-Candle Wick Trimmer,517108,candle wick trimmer,12100,100.0,0.471661,False,253,215,False,,46,13
-Candle Wick Trimmer,6538900,How to prevent candle tunneling?,260,15.0,16.25,False,0,0,False,,46,13
-Candle Wick Trimmer,6538901,How to make a candle burn evenly?,590,20.0,28.095238,False,0,0,False,,46,13
-Candle gift set,12989367,What candles make the house smell nice?,0,0.0,0.0,False,0,0,False,,41,14
-Candle gift set,12989370,Candles for relaxing night?,0,0.0,0.0,False,1,1,False,,41,14
-Candle gift set,12989371,Best scented candle gift set?,10,0.0,5.0,False,1,1,False,,41,14
-Candle gift set,12989372,How to choose a good candle set?,0,0.0,0.0,False,0,0,False,,41,14
-Candle gift set,12989373,Best smelling candle sets?,0,0.0,0.0,False,0,0,False,,41,14
-Candle gift set,12989508,Do scented candles make rooms smell good?,0,0.0,0.0,False,0,0,False,,41,14
-Candle gift set,12989510,How do I pick a candle gift?,0,0.0,0.0,False,0,0,False,,41,14
-Candle gift set,12989512,Best scented candles for gifting?,0,0.0,0.0,False,34,10,False,,41,14
-Candle gift set,12989515,Which scented candles are the best?,10,57.0,0.172414,False,0,0,False,,41,14
-Candle gift set,2212218,scented candle sets,480,100.0,0.015789,False,300,162,False,,41,14
-Candle gift set,2212231,scented candles gift set,0,59.0,0.0,False,123,73,False,,41,14
-Candle gift set,2212239,scented candles set,0,100.0,0.0,False,300,162,False,,41,14
-Candle gift set,64819819,Pandemic Candles Gift Set,0,0.0,0.0,False,2,1,False,,41,14
-Candle gift set,64827308,Cereal Candle Gift Set,0,0.0,0.0,False,0,0,False,,41,14
-Ceramic Wax Melt Warmer,1023072,fragrance wax warmer,0,100.0,0.0,False,104,33,False,,41,29
-Ceramic Wax Melt Warmer,20988481,Best warmer to make room smell nice?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988482,What decor matches tealight warmers?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988483,Can warmers be used for candles too?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988484,How do I set up a tealight warmer?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988486,Do wax warmers work on smell?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988487,How often should I replace the tealight?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988488,What size wax melts fit best?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988489,Are tealight warmers energy efficient?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,20988490,Best way to diffuse fragrance quickly?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681087,Best way to switch scents?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681090,What are the best fragrance mixes?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681092,Which wax cubes last longest?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681094,Best wax melts for warmers?,0,100.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681095,Are scented cubes safe to use?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681096,Do wax melts stain warmers?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,21681098,Candle warmer scents?,1900,100.0,0.990099,False,18,14,False,,41,29
-Ceramic Wax Melt Warmer,2212171,scent wax warmer,1900,100.0,0.097471,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,2212444,scented wax warmers,1900,100.0,0.097471,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,2725722,wax warmer for scented wax,110,99.0,0.005699,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,2725754,wax warmer scents,1900,100.0,0.097471,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,2725766,wax warmers for scented wax,90,100.0,0.004617,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,2725768,wax warmers for scents,10,100.0,0.000513,False,192,31,False,,41,29
-Ceramic Wax Melt Warmer,3912567,Which warmer melts scents evenly?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,3912572,Best wax warmers for candles?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,3912573,Can warmers change room atmosphere?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,3912574,Why use a wax melt warmer?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,3912576,How to choose the right scent warmer?,0,0.0,0.0,False,0,0,False,,41,29
-Ceramic Wax Melt Warmer,3912578,Do wax warmers use a lot of energy?,0,0.0,0.0,False,0,0,False,,41,29
-Essential Oil Blend,15742520,what are the benefits of citrus blends?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,15742521,do citrus oils improve focus?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,15742522,which citrus oil is strongest?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,15742523,which essential oils lift spirits?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,15742525,are all citrus oils similar?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,1810714,now essential oil blend,70,100.0,0.031503,False,21,7,False,,45,23
-Essential Oil Blend,1810742,now essential oils blends,10,100.0,0.0045,False,21,7,False,,45,23
-Essential Oil Blend,3807592,Are diffusers safe for children?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,3807594,Do diffusers really work for headaches?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,3807595,Which oils are best for stress relief?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,3807598,How to use oil diffusers?,1000,19.0,25.0,False,1,1,False,,45,23
-Essential Oil Blend,3807602,Can diffusers improve your mood?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,3807603,What is the best way to diffuse oils?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,395106,blend essential oil,2400,100.0,0.047525,True,499,205,True,,45,23
-Essential Oil Blend,618234,citrus blend essential oil,210,95.0,0.024579,False,88,59,False,,45,23
-Essential Oil Blend,6805480,Essential oil mix for stress relief,10,71.0,0.138889,False,0,0,False,,45,23
-Essential Oil Blend,8341872,Soothing oils for sleep,10,0.0,0.769231,False,12,11,False,,45,23
-Essential Oil Blend,8341874,Stress relief scents,210,97.0,0.044643,False,47,33,False,,45,23
-Essential Oil Blend,8341875,Are calming oils safe for kids?,0,0.0,0.0,False,0,0,False,,45,23
-Essential Oil Blend,914955,essential oil blend,1600,100.0,0.031683,True,499,205,True,,45,23
-Essential Oil Blend,914958,essential oil blends,1600,100.0,0.031683,True,499,205,True,,45,23
-Essential Oil Blend,915516,essential oil mixes,880,73.0,0.371622,False,31,24,False,,45,23
-Essential Oil Blend,915893,essential oils blends,0,100.0,0.0,True,499,205,True,,45,23
-Essential Oil Diffuser,223438,aromatherapy diffuser oils,720,100.0,0.014257,True,499,225,True,,43,17
-Essential Oil Diffuser,223466,aromatherapy essential oils diffuser,2400,100.0,0.04762,True,498,205,True,,43,17
-Essential Oil Diffuser,6257713,What’s the best diffuser for small spaces?,0,0.0,0.0,False,0,0,False,,43,17
-Essential Oil Diffuser,6257715,Why is my diffuser not working well?,0,0.0,0.0,False,0,0,False,,43,17
-Essential Oil Diffuser,6257716,Which diffuser helps with sleep better?,0,0.0,0.0,False,0,0,False,,43,17
-Essential Oil Diffuser,6257717,Can diffusers trigger allergies?,0,0.0,0.0,False,0,0,False,,43,17
-Essential Oil Diffuser,790627,diffuser essential oils aromatherapy,2400,100.0,0.04762,True,498,205,True,,43,17
-Essential Oil Diffuser,790671,diffuser kits,0,100.0,0.0,True,499,228,True,,43,17
-Essential Oil Diffuser,790804,diffusers essential oils aromatherapy,2400,71.0,0.0668,True,498,205,True,,43,17
-Essential Oil Diffuser,914930,essential oil aromatherapy diffuser,0,39.0,0.0,True,498,205,True,,43,17
-Essential Oil Diffuser,915180,essential oil diffuser for aromatherapy,2400,71.0,0.0668,True,498,205,True,,43,17
-Essential Oil Diffuser,915202,essential oil diffuser kit,70,100.0,0.034653,False,19,16,False,,43,17
-Essential Oil Diffuser,915203,essential oil diffuser kits,0,100.0,0.0,False,19,16,False,,43,17
-Essential Oil Diffuser,915223,essential oil diffuser now,140,100.0,0.346535,False,3,2,False,,43,17
-Essential Oil Diffuser,915244,essential oil diffuser starter kit,20,29.0,0.166667,False,3,3,False,,43,17
-Essential Oil Diffuser,916179,essential oils kit with diffuser,110,100.0,0.054455,False,19,16,False,,43,17
-Essential Oil Diffuser,916336,essential oils starter kit with diffuser,0,100.0,0.0,False,3,3,False,,43,17
-Glass Hurricane Candle Holder,1103429,glass hurricane candle holder,9900,100.0,1.139765,False,85,49,False,,39,27
-Glass Hurricane Candle Holder,1103430,glass hurricane candle holders,9900,100.0,1.139765,False,85,49,False,,39,27
-Glass Hurricane Candle Holder,1276668,hurricane candle holder glass,8100,100.0,0.932535,False,85,49,False,,39,27
-Glass Hurricane Candle Holder,1276702,hurricane glass candle holder,1900,100.0,0.218743,False,85,49,False,,39,27
-Glass Hurricane Candle Holder,1276716,hurricane lamp candle holder,90,100.0,0.178218,False,4,3,False,,39,27
-Glass Hurricane Candle Holder,6100098,can you put fairy lights in candle holders?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100100,how to choose glass candle holders?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100102,are hurricane holders good for candles?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100103,do hurricane glass holders break easily?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100104,how do you clean glass candle holders?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100105,how tall should a hurricane candle be?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100106,large hurricane candle holders,720,100.0,0.648065,False,10,8,False,,39,27
-Glass Hurricane Candle Holder,6100107,are clear glass candle holders popular?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100108,can you reuse hurricane candle holders?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100109,glass candle holders for weddings,50,100.0,0.009341,False,52,20,False,,39,27
-Glass Hurricane Candle Holder,6100110,what décor goes well with hurricane holders?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100111,which candle holder is safest for outdoor?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100135,Are hurricane lanterns suitable for outdoors?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100136,What’s the difference between candle holders and vases?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100137,Are hurricane holders safe for candles?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100138,Best hurricane glass for centerpieces?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100142,Which candle holders look best on tables?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,6100143,Best hurricane glasses for candles?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,7114904,Which candle holder looks best on a table?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,7114907,Best glass candle holders for centerpieces?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,7114983,what’s the best glass candle holder?,0,0.0,0.0,False,0,0,False,,39,27
-Glass Hurricane Candle Holder,7114984,are glass candle holders safe near flames?,0,0.0,0.0,False,0,0,False,,39,27
+Candle Wick Trimmer,15447920,are wick trimmers necessary?,0,0.0,0.0,False,0,0,False,,46,5
+Candle Wick Trimmer,15447921,which candle trimming tool is best?,0,0.0,0.0,False,0,0,False,,46,5
+Candle Wick Trimmer,15447922,what’s the easiest wick cutter?,0,0.0,0.0,False,0,0,False,,46,5
+Candle Wick Trimmer,15447927,how to trim candle wicks?,20,4.0,4.0,False,0,0,False,,46,5
+Candle Wick Trimmer,517108,candle wick trimmer,12100,100.0,0.471661,False,253,215,False,,46,5
+Essential Oil Blend,15742519,what's the best way to diffuse scent?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742520,what are the benefits of citrus blends?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742521,do citrus oils improve focus?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742522,which citrus oil is strongest?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742523,which essential oils lift spirits?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742524,which oil helps boost mood?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,15742525,are all citrus oils similar?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,1810714,now essential oil blend,70,100.0,0.031503,False,21,7,False,,45,24
+Essential Oil Blend,1810742,now essential oils blends,10,100.0,0.0045,False,21,7,False,,45,24
+Essential Oil Blend,3807592,Are diffusers safe for children?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,3807594,Do diffusers really work for headaches?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,3807595,Which oils are best for stress relief?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,3807602,Can diffusers improve your mood?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,3807603,What is the best way to diffuse oils?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,395106,blend essential oil,2400,100.0,0.047525,True,499,205,True,,45,24
+Essential Oil Blend,618234,citrus blend essential oil,210,95.0,0.024579,False,88,59,False,,45,24
+Essential Oil Blend,6805480,Essential oil mix for stress relief,10,71.0,0.138889,False,0,0,False,,45,24
+Essential Oil Blend,8341872,Soothing oils for sleep,10,0.0,0.769231,False,12,11,False,,45,24
+Essential Oil Blend,8341874,Stress relief scents,210,97.0,0.044643,False,47,33,False,,45,24
+Essential Oil Blend,8341875,Are calming oils safe for kids?,0,0.0,0.0,False,0,0,False,,45,24
+Essential Oil Blend,914955,essential oil blend,1600,100.0,0.031683,True,499,205,True,,45,24
+Essential Oil Blend,914958,essential oil blends,1600,100.0,0.031683,True,499,205,True,,45,24
+Essential Oil Blend,915516,essential oil mixes,880,73.0,0.371622,False,31,24,False,,45,24
+Essential Oil Blend,915893,essential oils blends,0,100.0,0.0,True,499,205,True,,45,24
+Glass Hurricane Candle Holder,1103429,glass hurricane candle holder,9900,100.0,1.139765,False,85,49,False,,39,29
+Glass Hurricane Candle Holder,1103430,glass hurricane candle holders,9900,100.0,1.139765,False,85,49,False,,39,29
+Glass Hurricane Candle Holder,1276668,hurricane candle holder glass,8100,100.0,0.932535,False,85,49,False,,39,29
+Glass Hurricane Candle Holder,1276702,hurricane glass candle holder,1900,100.0,0.218743,False,85,49,False,,39,29
+Glass Hurricane Candle Holder,1276716,hurricane lamp candle holder,90,100.0,0.178218,False,4,3,False,,39,29
+Glass Hurricane Candle Holder,6100098,can you put fairy lights in candle holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100100,how to choose glass candle holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100102,are hurricane holders good for candles?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100103,do hurricane glass holders break easily?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100104,how do you clean glass candle holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100105,how tall should a hurricane candle be?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100106,large hurricane candle holders,720,100.0,0.648065,False,10,8,False,,39,29
+Glass Hurricane Candle Holder,6100107,are clear glass candle holders popular?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100108,can you reuse hurricane candle holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100109,glass candle holders for weddings,50,100.0,0.009341,False,52,20,False,,39,29
+Glass Hurricane Candle Holder,6100110,what décor goes well with hurricane holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100111,which candle holder is safest for outdoor?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100135,Are hurricane lanterns suitable for outdoors?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100136,What’s the difference between candle holders and vases?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100137,Are hurricane holders safe for candles?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100139,Which glass holders are most popular?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100140,Are these holders good for tea lights?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100143,Best hurricane glasses for candles?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100146,Do these hold pillar candles securely?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,6100147,What are the most durable glass holders?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,7114904,Which candle holder looks best on a table?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,7114907,Best glass candle holders for centerpieces?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,7114983,what’s the best glass candle holder?,0,0.0,0.0,False,0,0,False,,39,29
+Glass Hurricane Candle Holder,7114984,are glass candle holders safe near flames?,0,0.0,0.0,False,0,0,False,,39,29
 Pillar Candle,15449686,Candle holders for tall candles?,0,100.0,0.0,False,185,119,False,,37,19
 Pillar Candle,15449688,Are candle plates safe to use?,0,0.0,0.0,False,0,0,False,,37,19
 Pillar Candle,15449690,What’s the best material for candle bases?,0,0.0,0.0,False,0,0,False,,37,19
@@ -134,103 +84,113 @@ Pillar Candle,15449695,Are candle plates heat resistant?,0,0.0,0.0,False,0,0,Fal
 Pillar Candle,19456102,Unscented wedding candles,10,0.0,1.428571,False,6,5,False,,37,19
 Pillar Candle,19456105,Best value decorative candles?,0,0.0,0.0,False,0,0,False,,37,19
 Pillar Candle,19456107,Which pillar candle lasts longest?,0,0.0,0.0,False,0,0,False,,37,19
-Pillar Candle,1947737,pillar candle plate,210,100.0,0.115512,False,17,11,False,,37,19
 Pillar Candle,21968805,Do Yankee candles have harmful chemicals?,0,0.0,0.0,False,0,0,False,,37,19
 Pillar Candle,21968807,Are pillar candles safe for homes?,0,0.0,0.0,False,0,0,False,,37,19
 Pillar Candle,21968809,How to clean wax from furniture?,10,67.0,0.147059,False,0,0,False,,37,19
 Pillar Candle,21968810,Which candle smells the strongest?,10,0.0,10.0,False,0,0,False,,37,19
 Pillar Candle,24394181,what size candle is best for a table,0,0.0,0.0,False,0,0,False,,37,19
+Pillar Candle,24974506,do candle plates protect surfaces,0,0.0,0.0,False,0,0,False,,37,19
 Pillar Candle,2842779,yankee candle pillar,70,100.0,0.693069,False,0,0,False,,37,19
 Pillar Candle,63941797,Banana Pillar Candle,0,0.0,0.0,False,2,2,False,,37,19
 Pillar Candle,63948436,Acorn Pillar Candle,0,0.0,0.0,False,3,3,False,,37,19
-Reed Diffuser,1829362,oil for reed diffuser,4400,100.0,0.231725,False,187,91,False,,46,31
-Reed Diffuser,6973142,How long do reed diffusers last?,0,22.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973143,Which diffuser lasts longer?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973144,What scents are good for diffusers?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973145,How to make a DIY reed diffuser?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973146,Are reed diffusers good for allergies?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973147,How to clean diffuser reeds?,10,0.0,10.0,False,0,0,False,,46,31
-Reed Diffuser,6973148,Are reed diffusers safe for pets?,50,22.0,2.173913,False,0,0,False,,46,31
-Reed Diffuser,6973149,What’s the best way to fragrance rooms?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973150,How to replace diffuser reeds?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973153,Why does my reed diffuser smell weak?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973154,Which diffuser fills the room best?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,6973155,Best reed diffusers for home?,880,100.0,4.356435,False,1,1,False,,46,31
-Reed Diffuser,6973158,Best reed diffuser for relaxation?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,7526046,Which scent lasts the longest in a diffuser?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,7526047,What makes a diffuser high-quality?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,7526048,Best reed diffuser brands?,50,100.0,0.49505,False,0,0,False,,46,31
-Reed Diffuser,7526051,Aromatherapy diffuser types,90,61.0,0.725807,False,1,1,False,,46,31
-Reed Diffuser,7526054,What’s the most popular reed diffuser?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,7526055,Can I use synthetic oils in a reed diffuser?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,7526056,Do reed diffusers work well?,20,11.0,1.666667,False,0,0,False,,46,31
-Reed Diffuser,9479312,Reeds for reed diffusers,40500,100.0,0.800379,True,500,286,True,,46,31
-Reed Diffuser,9479314,What are the top diffuser reed brands?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9479315,Can I reuse diffuser reeds?,10,3.0,2.5,False,0,0,False,,46,31
-Reed Diffuser,9479318,Are there natural options for diffuser reeds?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9479319,Which diffuser reeds last the longest?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9479320,How do diffuser reeds improve scent spread?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9479322,Which reeds work best for diffusers?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9479323,Why are my diffuser reeds not working?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9481502,Are bamboo reeds better for diffusers?,0,0.0,0.0,False,0,0,False,,46,31
-Reed Diffuser,9481505,Do diffuser reeds need cleaning?,0,0.0,0.0,False,0,0,False,,46,31
-Soy Wax Candle,12076962,What’s the scent profile of lavender soy candles?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,12076966,Do soy candles really burn clean?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,12076968,Can lavender candles help with anxiety?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,2358414,soy based candles,480,100.0,0.084866,False,55,11,False,,33,20
-Soy Wax Candle,30183826,do soy candles really burn clean,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,34551138,what’s the scent profile of lavender soy candles,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,48487920,can lavender candles help with anxiety,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,517327,candles soy,18100,100.0,0.359855,True,497,227,True,,33,20
-Soy Wax Candle,63567295,Scandles Soy Wax Candles,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391570,Are soy candles clean burning?,10,19.0,0.5,False,0,0,False,,33,20
-Soy Wax Candle,6391571,How to choose good soy candles?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391573,Do soy candles help with stress?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391575,How to make soy candles at home?,260,100.0,2.574257,False,0,0,False,,33,20
-Soy Wax Candle,6391576,Best soy candles for aromatherapy?,0,0.0,0.0,False,3,2,False,,33,20
-Soy Wax Candle,6391579,Eco-friendly soy candles for me,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391580,Are soy candles safe for pets?,40,27.0,1.428571,False,0,0,False,,33,20
-Soy Wax Candle,6391581,Which soy candles last longer?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391583,What makes a soy candle better?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Candle,6391584,Best soy candles for home?,30,100.0,0.022848,False,12,7,False,,33,20
-Soy Wax Candle,6391586,Best soy candles for sleep?,0,0.0,0.0,False,0,0,False,,33,20
-Soy Wax Melts,20608496,Organic soy wax melts,10,100.0,0.012376,False,7,4,False,,44,16
-Soy Wax Melts,20608497,Are soy wax melts safe for pets?,10,43.0,0.227273,False,0,0,False,,44,16
-Soy Wax Melts,20608498,Do soy wax melts leave residue?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608499,How do I choose soy wax melts?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608500,What scents are best in soy wax melts?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608501,What are the best soy wax melts?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608502,Pure soy wax melts,10,60.0,0.027322,False,5,5,False,,44,16
-Soy Wax Melts,20608503,Can soy wax melts improve mood?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608507,How do I use soy wax melts safely?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608508,Which soy wax melts last longest?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608509,Are soy wax melts eco-friendly?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608510,Best soy wax melts for allergies?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,20608511,How to make soy wax melts?,140,92.0,1.505376,False,0,0,False,,44,16
-Soy Wax Melts,20608515,Best soy wax melts brands?,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,63854172,Afterglow Soy Wax Melt,0,0.0,0.0,False,0,0,False,,44,16
-Soy Wax Melts,63885528,Campfire Soy Wax Melt,0,0.0,0.0,False,6,6,False,,44,16
-Taper Candles,25025597,what are the best taper candles for emergencies,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,31355791,best scented taper candles for relaxation,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,517335,candles tapered,22200,100.0,0.439604,True,499,286,True,,44,21
-Taper Candles,63475726,Swirl Taper Candles,90,100.0,0.089109,False,9,7,False,,44,21
-Taper Candles,63558569,Pistachio Taper Candle,0,0.0,0.0,False,17,10,False,,44,21
-Taper Candles,63871319,Twist Taper Candle,590,100.0,0.030425,False,191,99,False,,44,21
-Taper Candles,64055656,Star Taper Candle,0,0.0,0.0,False,21,17,False,,44,21
-Taper Candles,7676358,How do you choose the right taper candle size?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676359,What makes a taper candle high quality?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676361,How do you clean wax drips from candles?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676362,Which taper candles give off the most light?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676363,How to light a tapered candle safely?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676364,Best taper candles for romantic dinners?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676366,What should I look for in taper candles?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676367,How do I store taper candles properly?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676368,What are the best taper candles for emergencies?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676369,Are tapered candles suitable for outdoor use?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676370,Are tapered candles safe for children?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676371,Can I use taper candles for meditation?,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676373,Top-rated taper candles for ambiance,0,0.0,0.0,False,0,0,False,,44,21
-Taper Candles,7676374,How to keep taper candles from dripping?,30,11.0,2.5,False,0,0,False,,44,21
+Reed Diffuser,1828956,oil diffuser reeds,0,100.0,0.0,False,187,91,False,,46,42
+Reed Diffuser,1829362,oil for reed diffuser,4400,100.0,0.231725,False,187,91,False,,46,42
+Reed Diffuser,1830204,oil reed diffuser,4400,100.0,0.231725,False,187,91,False,,46,42
+Reed Diffuser,2109777,reed diffuser oils,4400,100.0,0.231725,False,187,91,False,,46,42
+Reed Diffuser,2109872,reeds for diffuser,33100,100.0,0.654137,True,500,285,True,,46,42
+Reed Diffuser,6973142,How long do reed diffusers last?,0,22.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973143,Which diffuser lasts longer?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973144,What scents are good for diffusers?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973145,How to make a DIY reed diffuser?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973146,Are reed diffusers good for allergies?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973147,How to clean diffuser reeds?,10,0.0,10.0,False,0,0,False,,46,42
+Reed Diffuser,6973148,Are reed diffusers safe for pets?,50,22.0,2.173913,False,0,0,False,,46,42
+Reed Diffuser,6973149,What’s the best way to fragrance rooms?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973150,How to replace diffuser reeds?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973151,Which reed diffuser is most popular?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973152,Top rated reed diffuser brands,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973153,Why does my reed diffuser smell weak?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973154,Which diffuser fills the room best?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973155,Best reed diffusers for home?,880,100.0,4.356435,False,1,1,False,,46,42
+Reed Diffuser,6973157,Do diffuser reeds need replacing?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,6973158,Best reed diffuser for relaxation?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526045,What’s the best way to refresh a room using scent?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526046,Which scent lasts the longest in a diffuser?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526047,What makes a diffuser high-quality?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526048,Best reed diffuser brands?,50,100.0,0.49505,False,0,0,False,,46,42
+Reed Diffuser,7526052,Are reed diffusers messy to clean?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526054,What’s the most popular reed diffuser?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526055,Can I use synthetic oils in a reed diffuser?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,7526056,Do reed diffusers work well?,20,11.0,1.666667,False,0,0,False,,46,42
+Reed Diffuser,9479312,Reeds for reed diffusers,40500,100.0,0.800379,True,500,286,True,,46,42
+Reed Diffuser,9479313,What kind of reeds disperse scent well?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479314,What are the top diffuser reed brands?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479315,Can I reuse diffuser reeds?,10,3.0,2.5,False,0,0,False,,46,42
+Reed Diffuser,9479316,Are certain reeds better for scent diffusion?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479317,Best reeds for scent diffuser?,0,0.0,0.0,False,1,1,False,,46,42
+Reed Diffuser,9479318,Are there natural options for diffuser reeds?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479319,Which diffuser reeds last the longest?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479320,How do diffuser reeds improve scent spread?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479322,Which reeds work best for diffusers?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9479323,Why are my diffuser reeds not working?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9481502,Are bamboo reeds better for diffusers?,0,0.0,0.0,False,0,0,False,,46,42
+Reed Diffuser,9481505,Do diffuser reeds need cleaning?,0,0.0,0.0,False,0,0,False,,46,42
+Soy Wax Candle,12076962,What’s the scent profile of lavender soy candles?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,12076966,Do soy candles really burn clean?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,2358414,soy based candles,480,100.0,0.084866,False,55,11,False,,33,15
+Soy Wax Candle,517327,candles soy,18100,100.0,0.359855,True,497,227,True,,33,15
+Soy Wax Candle,63567295,Scandles Soy Wax Candles,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391570,Are soy candles clean burning?,10,19.0,0.5,False,0,0,False,,33,15
+Soy Wax Candle,6391571,How to choose good soy candles?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391573,Do soy candles help with stress?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391576,Best soy candles for aromatherapy?,0,0.0,0.0,False,3,2,False,,33,15
+Soy Wax Candle,6391579,Eco-friendly soy candles for me,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391580,Are soy candles safe for pets?,40,27.0,1.428571,False,0,0,False,,33,15
+Soy Wax Candle,6391581,Which soy candles last longer?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391583,What makes a soy candle better?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Candle,6391584,Best soy candles for home?,30,100.0,0.022848,False,12,7,False,,33,15
+Soy Wax Candle,6391586,Best soy candles for sleep?,0,0.0,0.0,False,0,0,False,,33,15
+Soy Wax Melts,20608496,Organic soy wax melts,10,100.0,0.012376,False,7,4,False,,44,18
+Soy Wax Melts,20608497,Are soy wax melts safe for pets?,10,43.0,0.227273,False,0,0,False,,44,18
+Soy Wax Melts,20608498,Do soy wax melts leave residue?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608499,How do I choose soy wax melts?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608500,What scents are best in soy wax melts?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608501,What are the best soy wax melts?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608502,Pure soy wax melts,10,60.0,0.027322,False,5,5,False,,44,18
+Soy Wax Melts,20608503,Can soy wax melts improve mood?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608507,How do I use soy wax melts safely?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608508,Which soy wax melts last longest?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608509,Are soy wax melts eco-friendly?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608510,Best soy wax melts for allergies?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,20608511,How to make soy wax melts?,140,92.0,1.505376,False,0,0,False,,44,18
+Soy Wax Melts,20608515,Best soy wax melts brands?,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,43092877,are soy wax melts eco-friendly,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,46378842,which soy wax melts last longest,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,63854172,Afterglow Soy Wax Melt,0,0.0,0.0,False,0,0,False,,44,18
+Soy Wax Melts,63885528,Campfire Soy Wax Melt,0,0.0,0.0,False,6,6,False,,44,18
+Taper Candles,24132721,what are popular styles of taper candles,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,25025597,what are the best taper candles for emergencies,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,517335,candles tapered,22200,100.0,0.439604,True,499,286,True,,44,23
+Taper Candles,63475726,Swirl Taper Candles,90,100.0,0.089109,False,9,7,False,,44,23
+Taper Candles,63558569,Pistachio Taper Candle,0,0.0,0.0,False,17,10,False,,44,23
+Taper Candles,63871319,Twist Taper Candle,590,100.0,0.030425,False,191,99,False,,44,23
+Taper Candles,64055656,Star Taper Candle,0,0.0,0.0,False,21,17,False,,44,23
+Taper Candles,7676358,How do you choose the right taper candle size?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676359,What makes a taper candle high quality?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676360,What are popular styles of taper candles?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676361,How do you clean wax drips from candles?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676362,Which taper candles give off the most light?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676363,How to light a tapered candle safely?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676364,Best taper candles for romantic dinners?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676365,Best scented taper candles for relaxation?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676366,What should I look for in taper candles?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676367,How do I store taper candles properly?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676368,What are the best taper candles for emergencies?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676369,Are tapered candles suitable for outdoor use?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676370,Are tapered candles safe for children?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676371,Can I use taper candles for meditation?,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676373,Top-rated taper candles for ambiance,0,0.0,0.0,False,0,0,False,,44,23
+Taper Candles,7676374,How to keep taper candles from dripping?,30,11.0,2.5,False,0,0,False,,44,23
 Travel Tin Candle,21309259,Are travel candles safe to use?,0,0.0,0.0,False,0,0,False,,30,13
 Travel Tin Candle,21309261,Best travel candles for ambiance?,0,0.0,0.0,False,0,0,False,,30,13
 Travel Tin Candle,21309262,Are tin candles travel friendly?,0,0.0,0.0,False,0,0,False,,30,13
@@ -244,18 +204,84 @@ Travel Tin Candle,21309273,Best travel candles for relaxing?,0,0.0,0.0,False,0,0
 Travel Tin Candle,21309275,Do travel candles leak in luggage?,0,0.0,0.0,False,0,0,False,,30,13
 Travel Tin Candle,21309276,Do travel candles need special holders?,0,0.0,0.0,False,0,0,False,,30,13
 Travel Tin Candle,63885904,Traveler Tin Candle,0,0.0,0.0,True,499,188,True,,30,13
-Wooden Wick Candle,27912683,what are the strongest wicks for candles,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,32531944,do wooden wicks need special containers,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,32531946,do wooden wicks produce more scent,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,37907341,best wood options for candles,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,45511741,can i make candles with wooden wicks,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,47881177,which wick gives the best crackle,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,47881367,which wicks last longer in candles,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,48467965,are wooden wicks safe for indoors,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,49843551,what kind of wick makes a tall flame,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,50372067,what makes a candle burn clean,0,0.0,0.0,False,0,0,False,,27,15
-Wooden Wick Candle,6538898,How do wooden wicks work?,20,9.0,2.0,False,0,0,False,,27,15
-Wooden Wick Candle,6538900,How to prevent candle tunneling?,260,15.0,16.25,False,0,0,False,,27,15
-Wooden Wick Candle,6538901,How to make a candle burn evenly?,590,20.0,28.095238,False,0,0,False,,27,15
-Wooden Wick Candle,6538908,Which wick is best for soy candles?,10,76.0,0.12987,False,0,0,False,,27,15
-Wooden Wick Candle,6538912,How to choose the right wick size?,10,71.0,0.138889,False,0,0,False,,27,15
+Ultrasonic Essential Oil Diffuser,1227346,high capacity essential oil diffuser,10,0.0,10.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,1828969,oil diffuser ultrasonic,8100,98.0,0.19527,False,418,189,False,,38,32
+Ultrasonic Essential Oil Diffuser,223624,aromatherapy ultrasonic diffuser,0,12.0,0.0,False,184,76,False,,38,32
+Ultrasonic Essential Oil Diffuser,2625399,ultrasonic aromatherapy essential oil diffuser,20,60.0,0.002851,False,114,47,False,,38,32
+Ultrasonic Essential Oil Diffuser,2625464,ultrasonic diffuser for essential oils,0,11.0,0.0,False,294,146,False,,38,32
+Ultrasonic Essential Oil Diffuser,2625466,ultrasonic diffusers for essential oils,18100,35.0,1.704331,False,294,146,False,,38,32
+Ultrasonic Essential Oil Diffuser,2625476,ultrasonic essential oil diffusers,0,14.0,0.0,False,294,146,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311156,Oil diffuser with changing lights,10,86.0,0.004789,False,23,14,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311157,Are there easy maintenance diffusers?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311158,How long do diffusers usually last?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311159,Do ultrasonic diffusers improve air quality?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311162,Best ultrasonic diffuser for large rooms?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311164,Best way to aromatize my living room?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311167,Can this diffuser help with headaches?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311169,Why do I need a diffusing device?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311170,Are ultrasonic diffusers safe for pets?,10,14.0,0.666667,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311502,Do diffusers help with sleep issues?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311504,Do diffusers help humidify the room?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311505,What’s the most silent diffuser?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,5311506,How do diffusers change the air?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257503,Can I use a large diffuser all night?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257506,Can I run a large diffuser continuously?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257507,How do I choose a large diffuser?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257508,Is a bigger diffuser better for wellness?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257511,Most powerful essential oil diffuser,50,93.0,0.531915,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257512,What’s the top-rated oil diffuser?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257513,Which is the best large diffuser?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257515,What’s the most effective scent diffuser?,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,7257516,Heavy-duty diffuser for large spaces,0,0.0,0.0,False,0,0,False,,38,32
+Ultrasonic Essential Oil Diffuser,915205,essential oil diffuser large capacity,10,100.0,0.0045,False,21,3,False,,38,32
+Ultrasonic Essential Oil Diffuser,915249,essential oil diffuser ultrasonic,0,11.0,0.0,False,294,146,False,,38,32
+Ultrasonic Essential Oil Diffuser,915786,essential oil ultrasonic diffuser,0,14.0,0.0,False,294,146,False,,38,32
+Wax Melt Warmer,1023072,fragrance wax warmer,0,100.0,0.0,False,104,33,False,,39,33
+Wax Melt Warmer,1100578,glade wax melts air freshener warmer,10,0.0,10.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681087,Best way to switch scents?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681092,Which wax cubes last longest?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681094,Best wax melts for warmers?,0,100.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681095,Are scented cubes safe to use?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681096,Do wax melts stain warmers?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,21681098,Candle warmer scents?,1900,100.0,0.990099,False,18,14,False,,39,33
+Wax Melt Warmer,2212171,scent wax warmer,1900,100.0,0.097471,False,192,31,False,,39,33
+Wax Melt Warmer,2212444,scented wax warmers,1900,100.0,0.097471,False,192,31,False,,39,33
+Wax Melt Warmer,2725312,wax melt electric warmer,2900,100.0,0.820368,False,34,23,False,,39,33
+Wax Melt Warmer,2725369,wax melts warmer electric,0,100.0,0.0,False,34,23,False,,39,33
+Wax Melt Warmer,2725722,wax warmer for scented wax,110,99.0,0.005699,False,192,31,False,,39,33
+Wax Melt Warmer,2725754,wax warmer scents,1900,100.0,0.097471,False,192,31,False,,39,33
+Wax Melt Warmer,2725766,wax warmers for scented wax,90,100.0,0.004617,False,192,31,False,,39,33
+Wax Melt Warmer,2725768,wax warmers for scents,10,100.0,0.000513,False,192,31,False,,39,33
+Wax Melt Warmer,32131858,do wax melts stain warmers,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,3912567,Which warmer melts scents evenly?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,3912572,Best wax warmers for candles?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,3912574,Why use a wax melt warmer?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,3912576,How to choose the right scent warmer?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,3912578,Do wax warmers use a lot of energy?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634450,What’s the safest wax warmer?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634451,Best wax warmers for fragrance?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634454,What’s the best way to melt wax?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634455,Top rated wax melt heaters,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634457,Best wax warmers for home use?,10,0.0,10.0,False,0,0,False,,39,33
+Wax Melt Warmer,4634460,How long do electric wax warmers last?,0,0.0,0.0,False,0,0,False,,39,33
+Wax Melt Warmer,517044,candle warmers electric wax warmer,14800,100.0,4.884488,False,29,20,False,,39,33
+Wax Melt Warmer,517086,candle wax warmer electric,14800,100.0,4.884488,False,29,20,False,,39,33
+Wax Melt Warmer,885039,electric candle warmer,27100,80.0,5.069211,False,65,42,False,,39,33
+Wax Melt Warmer,889371,electric wax melt warmer,0,100.0,0.0,False,34,23,False,,39,33
+Wax Melt Warmer,889374,electric wax melts warmer,0,100.0,0.0,False,34,23,False,,39,33
+Wooden Wick Candle,26425349,how do i get a good crackling sound,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,27912683,what are the strongest wicks for candles,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,32531944,do wooden wicks need special containers,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,32531946,do wooden wicks produce more scent,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,37907341,best wood options for candles,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,45511741,can i make candles with wooden wicks,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,47881177,which wick gives the best crackle,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,47881367,which wicks last longer in candles,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,48467965,are wooden wicks safe for indoors,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,49843551,what kind of wick makes a tall flame,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,50372067,what makes a candle burn clean,0,0.0,0.0,False,0,0,False,,27,16
+Wooden Wick Candle,6538898,How do wooden wicks work?,20,9.0,2.0,False,0,0,False,,27,16
+Wooden Wick Candle,6538900,How to prevent candle tunneling?,260,15.0,16.25,False,0,0,False,,27,16
+Wooden Wick Candle,6538901,How to make a candle burn evenly?,590,20.0,28.095238,False,0,0,False,,27,16
+Wooden Wick Candle,6538908,Which wick is best for soy candles?,10,76.0,0.12987,False,0,0,False,,27,16
+Wooden Wick Candle,6538912,How to choose the right wick size?,10,71.0,0.138889,False,0,0,False,,27,16

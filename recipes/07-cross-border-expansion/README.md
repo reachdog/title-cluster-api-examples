@@ -5,7 +5,7 @@ Get your listings ready for the UK and Germany, with Claude, Grok or Gemini. Rea
 ## What you need
 
 - Your catalog as a CSV
-- A Reach Dog account and API key: https://platform.reach.dog/keys
+- A Reach Dog account, signed in to the developer console: https://platform.reach.dog
 - The Cross-border expansion recipe in the developer console: https://platform.reach.dog/recipes/07
 - The groups from [recipe 01](../01-demand-space-lenses/README.md) (the recipe loads them as input)
 - Claude, Grok or Gemini (the chat app is enough)

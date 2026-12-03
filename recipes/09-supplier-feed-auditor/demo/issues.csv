@@ -1,94 +1,97 @@
 client_product_id,canonical_product_id,field,classification,observed_record_value,observed_api_value,policy_basis,evidence_path,review_status
 gen-0bd947d8,gen-0bd947d8,Fragrance duration,not_stated_in_title,,,suggested,gen-0bd947d8:missing_attributes,proposed
-gen-0bd947d8,gen-0bd947d8,Included reeds,not_stated_in_title,,,suggested,gen-0bd947d8:missing_attributes,proposed
+gen-0bd947d8,gen-0bd947d8,Reed count,not_stated_in_title,,,suggested,gen-0bd947d8:missing_attributes,proposed
+gen-0bd947d8,gen-0bd947d8,Refill availability,not_stated_in_title,,,suggested,gen-0bd947d8:missing_attributes,proposed
+gen-0bd947d8,gen-0bd947d8,Room coverage,not_stated_in_title,,,suggested,gen-0bd947d8:missing_attributes,proposed
 gen-0bd947d8,gen-0bd947d8,brand,not_stated_in_title,,,required,gen-0bd947d8:brand,proposed
 gen-0bd947d8,gen-0bd947d8,compatibility,not_stated_in_title,,[],suggested,gen-0bd947d8:compatibility,proposed
+gen-1b215703,gen-1b215703,Application instructions,not_stated_in_title,,,suggested,gen-1b215703:missing_attributes,proposed
 gen-1b215703,gen-1b215703,Ingredients,not_stated_in_title,,,suggested,gen-1b215703:missing_attributes,proposed
-gen-1b215703,gen-1b215703,Suitable surfaces,not_stated_in_title,,,suggested,gen-1b215703:missing_attributes,proposed
+gen-1b215703,gen-1b215703,Suitable fabrics and surfaces,not_stated_in_title,,,suggested,gen-1b215703:missing_attributes,proposed
 gen-1b215703,gen-1b215703,brand,not_stated_in_title,,,required,gen-1b215703:brand,proposed
 gen-1b215703,gen-1b215703,compatibility,not_stated_in_title,,[],suggested,gen-1b215703:compatibility,proposed
-gen-25ea74ce,gen-25ea74ce,Application method,not_stated_in_title,,,suggested,gen-25ea74ce:missing_attributes,proposed
+gen-25ea74ce,gen-25ea74ce,Application instructions,not_stated_in_title,,,suggested,gen-25ea74ce:missing_attributes,proposed
 gen-25ea74ce,gen-25ea74ce,Dilution guidance,not_stated_in_title,,,suggested,gen-25ea74ce:missing_attributes,proposed
 gen-25ea74ce,gen-25ea74ce,Ingredients,not_stated_in_title,,,suggested,gen-25ea74ce:missing_attributes,proposed
 gen-25ea74ce,gen-25ea74ce,brand,not_stated_in_title,,,required,gen-25ea74ce:brand,proposed
 gen-25ea74ce,gen-25ea74ce,compatibility,not_stated_in_title,,[],suggested,gen-25ea74ce:compatibility,proposed
 gen-281429eb,gen-281429eb,Burn time,not_stated_in_title,,,suggested,gen-281429eb:missing_attributes,proposed
-gen-281429eb,gen-281429eb,Candle dimensions,not_stated_in_title,,,suggested,gen-281429eb:missing_attributes,proposed
 gen-281429eb,gen-281429eb,Container material,not_stated_in_title,,,suggested,gen-281429eb:missing_attributes,proposed
 gen-281429eb,gen-281429eb,Wax type,not_stated_in_title,,,suggested,gen-281429eb:missing_attributes,proposed
 gen-281429eb,gen-281429eb,brand,not_stated_in_title,,,required,gen-281429eb:brand,proposed
 gen-281429eb,gen-281429eb,compatibility,not_stated_in_title,,[],suggested,gen-281429eb:compatibility,proposed
-gen-310dd0ea,gen-310dd0ea,Fragrance longevity,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
-gen-310dd0ea,gen-310dd0ea,Reed material,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
-gen-310dd0ea,gen-310dd0ea,Vessel material,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
+gen-310dd0ea,gen-310dd0ea,Fragrance duration,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
+gen-310dd0ea,gen-310dd0ea,Refill availability,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
+gen-310dd0ea,gen-310dd0ea,Room coverage,not_stated_in_title,,,suggested,gen-310dd0ea:missing_attributes,proposed
 gen-310dd0ea,gen-310dd0ea,brand,not_stated_in_title,,,required,gen-310dd0ea:brand,proposed
 gen-310dd0ea,gen-310dd0ea,compatibility,not_stated_in_title,,[],suggested,gen-310dd0ea:compatibility,proposed
 gen-38cb022d,gen-38cb022d,Burn time,not_stated_in_title,,,suggested,gen-38cb022d:missing_attributes,proposed
 gen-38cb022d,gen-38cb022d,Wax type,not_stated_in_title,,,suggested,gen-38cb022d:missing_attributes,proposed
 gen-38cb022d,gen-38cb022d,brand,not_stated_in_title,,,required,gen-38cb022d:brand,proposed
 gen-38cb022d,gen-38cb022d,compatibility,not_stated_in_title,,[],suggested,gen-38cb022d:compatibility,proposed
-gen-3ca03327,gen-3ca03327,Candle size or type supported,not_stated_in_title,,,suggested,gen-3ca03327:missing_attributes,proposed
-gen-3ca03327,gen-3ca03327,Holder dimensions,not_stated_in_title,,,suggested,gen-3ca03327:missing_attributes,proposed
+gen-3ca03327,gen-3ca03327,Base dimensions,not_stated_in_title,,,suggested,gen-3ca03327:missing_attributes,proposed
+gen-3ca03327,gen-3ca03327,Compatible candle size and type,not_stated_in_title,,,suggested,gen-3ca03327:missing_attributes,proposed
 gen-3ca03327,gen-3ca03327,brand,not_stated_in_title,,,required,gen-3ca03327:brand,proposed
 gen-3ca03327,gen-3ca03327,compatibility,not_stated_in_title,,[],suggested,gen-3ca03327:compatibility,proposed
-gen-475cbf53,gen-475cbf53,Mist output settings,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
-gen-475cbf53,gen-475cbf53,Operating time per fill,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
-gen-475cbf53,gen-475cbf53,Power source and connection,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
+gen-475cbf53,gen-475cbf53,Automatic shutoff,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
+gen-475cbf53,gen-475cbf53,Mist output,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
+gen-475cbf53,gen-475cbf53,Operating modes,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
+gen-475cbf53,gen-475cbf53,Power source,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
+gen-475cbf53,gen-475cbf53,Runtime,not_stated_in_title,,,suggested,gen-475cbf53:missing_attributes,proposed
 gen-475cbf53,gen-475cbf53,brand,not_stated_in_title,,,required,gen-475cbf53:brand,proposed
 gen-475cbf53,gen-475cbf53,compatibility,not_stated_in_title,,[],suggested,gen-475cbf53:compatibility,proposed
+gen-5a19f2ed,gen-5a19f2ed,Dimensions,not_stated_in_title,,,suggested,gen-5a19f2ed:missing_attributes,proposed
 gen-5a19f2ed,gen-5a19f2ed,Heat source,not_stated_in_title,,,suggested,gen-5a19f2ed:missing_attributes,proposed
-gen-5a19f2ed,gen-5a19f2ed,Warmer dimensions,not_stated_in_title,,,suggested,gen-5a19f2ed:missing_attributes,proposed
-gen-5a19f2ed,gen-5a19f2ed,Wax dish capacity,not_stated_in_title,,,suggested,gen-5a19f2ed:missing_attributes,proposed
 gen-5a19f2ed,gen-5a19f2ed,brand,not_stated_in_title,,,required,gen-5a19f2ed:brand,proposed
 gen-5a19f2ed,gen-5a19f2ed,compatibility,not_stated_in_title,,[],suggested,gen-5a19f2ed:compatibility,proposed
-gen-5a230feb,gen-5a230feb,Match length,not_stated_in_title,,,suggested,gen-5a230feb:missing_attributes,proposed
-gen-5a230feb,gen-5a230feb,Match type,not_stated_in_title,,,suggested,gen-5a230feb:missing_attributes,proposed
-gen-5a230feb,gen-5a230feb,Striker surface,not_stated_in_title,,,suggested,gen-5a230feb:missing_attributes,proposed
+gen-5a230feb,gen-5a230feb,Match composition,not_stated_in_title,,,suggested,gen-5a230feb:missing_attributes,proposed
+gen-5a230feb,gen-5a230feb,Match dimensions,not_stated_in_title,,,suggested,gen-5a230feb:missing_attributes,proposed
 gen-5a230feb,gen-5a230feb,brand,not_stated_in_title,,,required,gen-5a230feb:brand,proposed
 gen-5a230feb,gen-5a230feb,compatibility,not_stated_in_title,,[],suggested,gen-5a230feb:compatibility,proposed
+gen-5c0338d4,gen-5c0338d4,Base diameter for holder fit,not_stated_in_title,,,suggested,gen-5c0338d4:missing_attributes,proposed
 gen-5c0338d4,gen-5c0338d4,Burn time,not_stated_in_title,,,suggested,gen-5c0338d4:missing_attributes,proposed
-gen-5c0338d4,gen-5c0338d4,Candle height,not_stated_in_title,,,suggested,gen-5c0338d4:missing_attributes,proposed
-gen-5c0338d4,gen-5c0338d4,Taper diameter,not_stated_in_title,,,suggested,gen-5c0338d4:missing_attributes,proposed
+gen-5c0338d4,gen-5c0338d4,Candle length,not_stated_in_title,,,suggested,gen-5c0338d4:missing_attributes,proposed
 gen-5c0338d4,gen-5c0338d4,brand,not_stated_in_title,,,required,gen-5c0338d4:brand,proposed
 gen-5c0338d4,gen-5c0338d4,compatibility,not_stated_in_title,,[],suggested,gen-5c0338d4:compatibility,proposed
 gen-88c2a39a,gen-88c2a39a,Dimensions,not_stated_in_title,,,suggested,gen-88c2a39a:missing_attributes,proposed
 gen-88c2a39a,gen-88c2a39a,Material,not_stated_in_title,,,suggested,gen-88c2a39a:missing_attributes,proposed
 gen-88c2a39a,gen-88c2a39a,brand,not_stated_in_title,,,required,gen-88c2a39a:brand,proposed
 gen-88c2a39a,gen-88c2a39a,compatibility,not_stated_in_title,,[],suggested,gen-88c2a39a:compatibility,proposed
-gen-a87d09d5,gen-a87d09d5,Burn time,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
-gen-a87d09d5,gen-a87d09d5,Container type,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
-gen-a87d09d5,gen-a87d09d5,Wax type,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
 gen-a87d09d5,gen-a87d09d5,brand,not_stated_in_title,,,required,gen-a87d09d5:brand,proposed
+gen-a87d09d5,gen-a87d09d5,burn time,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
 gen-a87d09d5,gen-a87d09d5,compatibility,not_stated_in_title,,[],suggested,gen-a87d09d5:compatibility,proposed
-gen-ad40be41,gen-ad40be41,Fragrance notes,not_stated_in_title,,,suggested,gen-ad40be41:missing_attributes,proposed
-gen-ad40be41,gen-ad40be41,Total wax weight,not_stated_in_title,,,suggested,gen-ad40be41:missing_attributes,proposed
-gen-ad40be41,gen-ad40be41,Warmer compatibility,not_stated_in_title,,,suggested,gen-ad40be41:missing_attributes,proposed
+gen-a87d09d5,gen-a87d09d5,container material,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
+gen-a87d09d5,gen-a87d09d5,wax type,not_stated_in_title,,,suggested,gen-a87d09d5:missing_attributes,proposed
+gen-ad40be41,gen-ad40be41,Cube weight,not_stated_in_title,,,suggested,gen-ad40be41:missing_attributes,proposed
+gen-ad40be41,gen-ad40be41,Wax warmer compatibility,not_stated_in_title,,,suggested,gen-ad40be41:missing_attributes,proposed
 gen-ad40be41,gen-ad40be41,brand,not_stated_in_title,,,required,gen-ad40be41:brand,proposed
 gen-ad40be41,gen-ad40be41,compatibility,not_stated_in_title,,[],suggested,gen-ad40be41:compatibility,proposed
 gen-b6c27dc2,gen-b6c27dc2,Ingredients,not_stated_in_title,,,suggested,gen-b6c27dc2:missing_attributes,proposed
-gen-b6c27dc2,gen-b6c27dc2,Spray volume,not_stated_in_title,,,suggested,gen-b6c27dc2:missing_attributes,proposed
+gen-b6c27dc2,gen-b6c27dc2,Intended surfaces,not_stated_in_title,,,suggested,gen-b6c27dc2:missing_attributes,proposed
 gen-b6c27dc2,gen-b6c27dc2,brand,not_stated_in_title,,,required,gen-b6c27dc2:brand,proposed
 gen-b6c27dc2,gen-b6c27dc2,compatibility,not_stated_in_title,,[],suggested,gen-b6c27dc2:compatibility,proposed
 gen-d232a87f,gen-d232a87f,Burn time,not_stated_in_title,,,suggested,gen-d232a87f:missing_attributes,proposed
-gen-d232a87f,gen-d232a87f,Wax type,not_stated_in_title,,,suggested,gen-d232a87f:missing_attributes,proposed
+gen-d232a87f,gen-d232a87f,Candle-holder fit,not_stated_in_title,,,suggested,gen-d232a87f:missing_attributes,proposed
+gen-d232a87f,gen-d232a87f,Wax material,not_stated_in_title,,,suggested,gen-d232a87f:missing_attributes,proposed
 gen-d232a87f,gen-d232a87f,brand,not_stated_in_title,,,required,gen-d232a87f:brand,proposed
 gen-d232a87f,gen-d232a87f,compatibility,not_stated_in_title,,[],suggested,gen-d232a87f:compatibility,proposed
 gen-d557863b,gen-d557863b,Burn time,not_stated_in_title,,,suggested,gen-d557863b:missing_attributes,proposed
-gen-d557863b,gen-d557863b,Candle dimensions,not_stated_in_title,,,suggested,gen-d557863b:missing_attributes,proposed
+gen-d557863b,gen-d557863b,Fragrance notes,not_stated_in_title,,,suggested,gen-d557863b:missing_attributes,proposed
 gen-d557863b,gen-d557863b,Wick count,not_stated_in_title,,,suggested,gen-d557863b:missing_attributes,proposed
 gen-d557863b,gen-d557863b,brand,not_stated_in_title,,,required,gen-d557863b:brand,proposed
 gen-d557863b,gen-d557863b,compatibility,not_stated_in_title,,[],suggested,gen-d557863b:compatibility,proposed
 gen-d754f71f,gen-d754f71f,Burn time,not_stated_in_title,,,suggested,gen-d754f71f:missing_attributes,proposed
 gen-d754f71f,gen-d754f71f,Candle dimensions,not_stated_in_title,,,suggested,gen-d754f71f:missing_attributes,proposed
-gen-d754f71f,gen-d754f71f,Wick details,not_stated_in_title,,,suggested,gen-d754f71f:missing_attributes,proposed
+gen-d754f71f,gen-d754f71f,Wick count,not_stated_in_title,,,suggested,gen-d754f71f:missing_attributes,proposed
 gen-d754f71f,gen-d754f71f,brand,not_stated_in_title,,,required,gen-d754f71f:brand,proposed
 gen-d754f71f,gen-d754f71f,compatibility,not_stated_in_title,,[],suggested,gen-d754f71f:compatibility,proposed
 gen-e8ff33f9,gen-e8ff33f9,Burn time,not_stated_in_title,,,suggested,gen-e8ff33f9:missing_attributes,proposed
-gen-e8ff33f9,gen-e8ff33f9,Fragrance,not_stated_in_title,,,suggested,gen-e8ff33f9:missing_attributes,proposed
+gen-e8ff33f9,gen-e8ff33f9,Scent,not_stated_in_title,,,suggested,gen-e8ff33f9:missing_attributes,proposed
 gen-e8ff33f9,gen-e8ff33f9,Wax type,not_stated_in_title,,,suggested,gen-e8ff33f9:missing_attributes,proposed
 gen-e8ff33f9,gen-e8ff33f9,brand,not_stated_in_title,,,required,gen-e8ff33f9:brand,proposed
 gen-e8ff33f9,gen-e8ff33f9,compatibility,not_stated_in_title,,[],suggested,gen-e8ff33f9:compatibility,proposed
-gen-f6b88b19,gen-f6b88b19,Dimensions,not_stated_in_title,,,suggested,gen-f6b88b19:missing_attributes,proposed
-gen-f6b88b19,gen-f6b88b19,Wick cutting capacity,not_stated_in_title,,,suggested,gen-f6b88b19:missing_attributes,proposed
+gen-f6b88b19,gen-f6b88b19,Care instructions,not_stated_in_title,,,suggested,gen-f6b88b19:missing_attributes,proposed
+gen-f6b88b19,gen-f6b88b19,Cutting mechanism,not_stated_in_title,,,suggested,gen-f6b88b19:missing_attributes,proposed
+gen-f6b88b19,gen-f6b88b19,Length,not_stated_in_title,,,suggested,gen-f6b88b19:missing_attributes,proposed
 gen-f6b88b19,gen-f6b88b19,brand,not_stated_in_title,,,required,gen-f6b88b19:brand,proposed
 gen-f6b88b19,gen-f6b88b19,compatibility,not_stated_in_title,,[],suggested,gen-f6b88b19:compatibility,proposed
