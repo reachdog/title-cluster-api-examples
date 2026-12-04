@@ -142,6 +142,10 @@ Optional first step for any workflow: [audit the Reach Dog JSON](workflows/audit
 
 The [workflows/demo](workflows/demo) folder holds a made-up 20-product shop and its real Reach Dog results, so you can try a workflow before sending your own catalog.
 
+## Recipes: a console recipe + your AI model
+
+The [recipes](recipes/README.md) folder has one folder per recipe in the Reach Dog developer console (https://platform.reach.dog/recipes): a store menu, search ads, a content calendar, Shopify collection pages, a launch brief, a grounded shopping assistant, UK and German listings, bundles, supplier emails and a buying guide. Each has the prompt that hands the recipe's files to Claude, Grok or Gemini, the steps, a demo with real Reach Dog output for the made-up candle shop, and a video tutorial for each model.
+
 ## Suggested repository metadata (for maintainers)
 
 - Description: `Working examples for the Reach Dog Product Classification API: turn product titles into structured product data, keywords, and market research.`

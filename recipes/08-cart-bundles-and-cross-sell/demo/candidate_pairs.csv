@@ -1,0 +1,6 @@
+source_id,target_id,relationship,suggested_type,resolved_via,evidence_path,compatibility_state,inventory_state,inventory_observed_at,review_status
+gen-5a19f2ed,gen-ad40be41,complement,Wax melts,exact,gen-5a19f2ed:related_product_types[0],unknown,unknown,,proposed
+gen-d754f71f,gen-88c2a39a,complement,candle snuffer,exact,gen-d754f71f:related_product_types[1],unknown,unknown,,proposed
+gen-d754f71f,gen-f6b88b19,complement,candle wick trimmer,exact,gen-d754f71f:related_product_types[0],unknown,unknown,,proposed
+gen-e8ff33f9,gen-88c2a39a,complement,candle snuffer,exact,gen-e8ff33f9:related_product_types[1],unknown,unknown,,proposed
+gen-e8ff33f9,gen-f6b88b19,complement,candle wick trimmer,exact,gen-e8ff33f9:related_product_types[0],unknown,unknown,,proposed

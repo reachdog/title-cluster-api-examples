@@ -1,0 +1,130 @@
+client_product_id,fact,source,why
+gen-0bd947d8,Scent strength and diffusion duration,content:brief,the content answer could not state this fact
+gen-0bd947d8,Room-size suitability,content:brief,the content answer could not state this fact
+gen-0bd947d8,"Reed quantity, included contents, and care instructions",content:brief,the content answer could not state this fact
+gen-0bd947d8,Included reeds and care instructions,content:brief,the content answer could not state this fact
+gen-0bd947d8,Scent strength and diffusion duration,content:audience_fit,the content answer could not state this fact
+gen-0bd947d8,Room-size suitability,content:audience_fit,the content answer could not state this fact
+gen-0bd947d8,Reed quantity and care instructions,content:audience_fit,the content answer could not state this fact
+gen-0bd947d8,Included reeds and care instructions,content:audience_fit,the content answer could not state this fact
+gen-281429eb,"Burn time, candle dimensions, vessel material, and scent strength are not supplied; do not claim them.",content:brief,the content answer could not state this fact
+gen-281429eb,"Burn time, candle dimensions, vessel material, and scent strength are not supplied.",content:brief,the content answer could not state this fact
+gen-281429eb,Burn time,content:audience_fit,the content answer could not state this fact
+gen-281429eb,Candle dimensions and vessel material,content:audience_fit,the content answer could not state this fact
+gen-281429eb,Scent strength and room coverage,content:audience_fit,the content answer could not state this fact
+gen-281429eb,Scent strength,content:audience_fit,the content answer could not state this fact
+gen-310dd0ea,Scent strength and expected duration,content:brief,the content answer could not state this fact
+gen-310dd0ea,Bottle and reed dimensions,content:brief,the content answer could not state this fact
+gen-310dd0ea,Any additional care or use instructions,content:brief,the content answer could not state this fact
+gen-310dd0ea,Scent strength and how long the diffuser lasts,content:audience_fit,the content answer could not state this fact
+gen-310dd0ea,"Bottle and reed dimensions, and any care or use instructions beyond placement",content:audience_fit,the content answer could not state this fact
+gen-310dd0ea,Scent strength and expected duration,content:audience_fit,the content answer could not state this fact
+gen-310dd0ea,Bottle and reed dimensions,content:audience_fit,the content answer could not state this fact
+gen-38cb022d,"Burn time and tin dimensions, if the article will compare duration or packing space",content:brief,the content answer could not state this fact
+gen-38cb022d,"Wick and wax details, if the article will discuss their specific properties",content:brief,the content answer could not state this fact
+gen-38cb022d,"Burn time and tin dimensions, if the description is expected to answer duration or packing-fit questions",content:brief,the content answer could not state this fact
+gen-38cb022d,Burn time,content:audience_fit,the content answer could not state this fact
+gen-38cb022d,Tin dimensions and travel or transport restrictions,content:audience_fit,the content answer could not state this fact
+gen-38cb022d,Wick and wax details,content:audience_fit,the content answer could not state this fact
+gen-38cb022d,Tin dimensions,content:audience_fit,the content answer could not state this fact
+gen-3ca03327,"Holder opening, interior, base, and overall shape dimensions",content:brief,the content answer could not state this fact
+gen-3ca03327,Candle types or sizes specified as compatible,content:brief,the content answer could not state this fact
+gen-3ca03327,Care instructions beyond cleaning after cooling,content:brief,the content answer could not state this fact
+gen-3ca03327,Whether the product is intended for outdoor use,content:brief,the content answer could not state this fact
+gen-3ca03327,Holder opening and interior dimensions for verifying candle fit,content:brief,the content answer could not state this fact
+gen-3ca03327,Shape and base dimensions for placement planning,content:brief,the content answer could not state this fact
+gen-3ca03327,Holder opening and interior dimensions for candle fit,content:audience_fit,the content answer could not state this fact
+gen-3ca03327,Shape and base dimensions for placement planning,content:audience_fit,the content answer could not state this fact
+gen-475cbf53,Operating time and mist settings,content:brief,the content answer could not state this fact
+gen-475cbf53,Recommended room size and sound level,content:brief,the content answer could not state this fact
+gen-475cbf53,Timer and automatic shutoff features,content:brief,the content answer could not state this fact
+gen-475cbf53,Recommended room size,content:brief,the content answer could not state this fact
+gen-475cbf53,Operating time and mist settings,content:audience_fit,the content answer could not state this fact
+gen-475cbf53,Recommended room size and sound level,content:audience_fit,the content answer could not state this fact
+gen-475cbf53,Timer and automatic shutoff features,content:audience_fit,the content answer could not state this fact
+gen-475cbf53,Dimensions and recommended room size,content:audience_fit,the content answer could not state this fact
+gen-5a19f2ed,Warmer dimensions and dish capacity,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Heat source and operating controls,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Wax-melt size or format compatibility,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Whether candle use is supported,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Dimensions and dish capacity,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Wax-melt compatibility,content:brief,the content answer could not state this fact
+gen-5a19f2ed,Warmer dimensions and wax-melt dish capacity,content:audience_fit,the content answer could not state this fact
+gen-5a19f2ed,Heat source and operating controls,content:audience_fit,the content answer could not state this fact
+gen-5a19f2ed,Wax-melt size or format compatibility,content:audience_fit,the content answer could not state this fact
+gen-5a19f2ed,Dimensions and dish capacity,content:audience_fit,the content answer could not state this fact
+gen-5a19f2ed,Wax-melt compatibility,content:audience_fit,the content answer could not state this fact
+gen-5a230feb,Jar dimensions and closure details,content:brief,the content answer could not state this fact
+gen-5a230feb,Match length and composition,content:brief,the content answer could not state this fact
+gen-5a230feb,Whether the matches are suitable for outdoor conditions or moisture exposure,content:brief,the content answer could not state this fact
+gen-5a230feb,Outdoor suitability,content:brief,the content answer could not state this fact
+gen-5a230feb,Jar dimensions and closure details,content:audience_fit,the content answer could not state this fact
+gen-5a230feb,Whether the matches are suitable for the shopper’s intended outdoor conditions,content:audience_fit,the content answer could not state this fact
+gen-5a230feb,Match length and composition,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,"Candle dimensions, holder fit, burn time, scent, wick details, and any handmade or certification claims; omit item-specific claims unless verified.",content:brief,the content answer could not state this fact
+gen-5c0338d4,Candle dimensions and taper holder fit,content:brief,the content answer could not state this fact
+gen-5c0338d4,Burn time and scent,content:brief,the content answer could not state this fact
+gen-5c0338d4,Candle dimensions and burn time,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,Taper holder fit,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,Scent and wick details,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,Candle dimensions and holder fit,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,Burn time,content:audience_fit,the content answer could not state this fact
+gen-5c0338d4,Scent,content:audience_fit,the content answer could not state this fact
+gen-88c2a39a,Dimensions and handle reach,content:brief,the content answer could not state this fact
+gen-88c2a39a,Material and care instructions,content:brief,the content answer could not state this fact
+gen-88c2a39a,Dimensions and handle reach,content:audience_fit,the content answer could not state this fact
+gen-88c2a39a,Material and care instructions,content:audience_fit,the content answer could not state this fact
+gen-88c2a39a,"Dimensions and handle reach, to judge use with different candle sizes and holders",content:audience_fit,the content answer could not state this fact
+gen-a87d09d5,Scent strength and throw,content:brief,the content answer could not state this fact
+gen-a87d09d5,Burn time,content:brief,the content answer could not state this fact
+gen-a87d09d5,Wax type and ingredients,content:brief,the content answer could not state this fact
+gen-a87d09d5,Scent strength and throw,content:audience_fit,the content answer could not state this fact
+gen-a87d09d5,Burn time,content:audience_fit,the content answer could not state this fact
+gen-a87d09d5,Wax type and ingredients,content:audience_fit,the content answer could not state this fact
+gen-ad40be41,Additional fragrance notes or scent intensity,content:brief,the content answer could not state this fact
+gen-ad40be41,Warmer compatibility details and recommended quantity per use,content:brief,the content answer could not state this fact
+gen-ad40be41,Fragrance duration,content:brief,the content answer could not state this fact
+gen-ad40be41,Warmer compatibility details,content:brief,the content answer could not state this fact
+gen-ad40be41,Scent strength and fragrance duration,content:brief,the content answer could not state this fact
+gen-ad40be41,Scent strength and fragrance notes beyond Vanilla Bean,content:audience_fit,the content answer could not state this fact
+gen-ad40be41,Cube size and recommended amount for a warmer,content:audience_fit,the content answer could not state this fact
+gen-ad40be41,Burn or fragrance duration,content:audience_fit,the content answer could not state this fact
+gen-ad40be41,Warmer compatibility details,content:audience_fit,the content answer could not state this fact
+gen-ad40be41,Scent strength and fragrance duration,content:audience_fit,the content answer could not state this fact
+gen-b6c27dc2,Label directions and surface suitability,content:brief,the content answer could not state this fact
+gen-b6c27dc2,Scent intensity and duration,content:brief,the content answer could not state this fact
+gen-b6c27dc2,Specific label directions and surface suitability,content:brief,the content answer could not state this fact
+gen-b6c27dc2,Scent intensity and duration,content:audience_fit,the content answer could not state this fact
+gen-b6c27dc2,Directions and suitability for particular surfaces or fabrics,content:audience_fit,the content answer could not state this fact
+gen-b6c27dc2,Directions for use,content:audience_fit,the content answer could not state this fact
+gen-d232a87f,"Exact dimensions, wick and wax details, burn time, and holder compatibility",content:brief,the content answer could not state this fact
+gen-d232a87f,Exact dimensions and holder compatibility,content:brief,the content answer could not state this fact
+gen-d232a87f,"Wick and wax details, burn time, and holder compatibility",content:audience_fit,the content answer could not state this fact
+gen-d232a87f,Exact dimensions and holder compatibility,content:audience_fit,the content answer could not state this fact
+gen-d557863b,Burn time and candle dimensions,content:brief,the content answer could not state this fact
+gen-d557863b,Wick details and product-specific care instructions,content:brief,the content answer could not state this fact
+gen-d557863b,Whether the fragrance or candle has any substantiated odor-neutralizing or air-cleaning properties,content:brief,the content answer could not state this fact
+gen-d557863b,Burn time,content:brief,the content answer could not state this fact
+gen-d557863b,Candle dimensions,content:brief,the content answer could not state this fact
+gen-d557863b,Burn time,content:audience_fit,the content answer could not state this fact
+gen-d557863b,Candle dimensions and suitable room size,content:audience_fit,the content answer could not state this fact
+gen-d557863b,Wick details and care instructions,content:audience_fit,the content answer could not state this fact
+gen-d557863b,Candle dimensions,content:audience_fit,the content answer could not state this fact
+gen-d754f71f,Burn time,content:brief,the content answer could not state this fact
+gen-d754f71f,Fragrance strength or recommended room size,content:brief,the content answer could not state this fact
+gen-d754f71f,Wick and care details,content:brief,the content answer could not state this fact
+gen-d754f71f,Burn time,content:audience_fit,the content answer could not state this fact
+gen-d754f71f,Fragrance strength or recommended room size,content:audience_fit,the content answer could not state this fact
+gen-d754f71f,Wick and care details,content:audience_fit,the content answer could not state this fact
+gen-e8ff33f9,Fragrance options and scent descriptions,content:brief,the content answer could not state this fact
+gen-e8ff33f9,Burn time and candle ingredients,content:brief,the content answer could not state this fact
+gen-e8ff33f9,Packaging and whether the set is gift-ready,content:brief,the content answer could not state this fact
+gen-e8ff33f9,Fragrance options and scent descriptions,content:audience_fit,the content answer could not state this fact
+gen-e8ff33f9,Burn time and candle ingredients,content:audience_fit,the content answer could not state this fact
+gen-e8ff33f9,Packaging and whether the set is gift-ready,content:audience_fit,the content answer could not state this fact
+gen-f6b88b19,Trimmer dimensions and shape,content:brief,the content answer could not state this fact
+gen-f6b88b19,Handle or cutting-head design,content:brief,the content answer could not state this fact
+gen-f6b88b19,Care and cleaning guidance,content:brief,the content answer could not state this fact
+gen-f6b88b19,Trimmer dimensions and shape,content:audience_fit,the content answer could not state this fact
+gen-f6b88b19,Handle or cutting-head design,content:audience_fit,the content answer could not state this fact
+gen-f6b88b19,Care and cleaning guidance,content:audience_fit,the content answer could not state this fact
