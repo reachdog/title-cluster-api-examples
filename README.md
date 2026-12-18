@@ -6,9 +6,10 @@ This repository holds working, runnable examples for integrating the Reach Dog T
 
 - Live demo: https://huggingface.co/spaces/ReachDog/product-classification-api-demo
 - Get a key: https://platform.reach.dog/keys
+- Every example with its request and real response, as web pages: https://reach.dog/developers/examples
 - Developer reference: [docs/api-reference.md](docs/api-reference.md)
 - Changelog: [docs/changelog.md](docs/changelog.md)
-- API reference (OpenAPI): https://title-cluster-api-221381283627.us-east1.run.app/openapi.json
+- API reference (OpenAPI): https://api.reach.dog/openapi.json
 
 ## What can I build with this?
 

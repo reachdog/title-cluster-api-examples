@@ -27,7 +27,7 @@ export TITLE_API_KEY=your_key_here
 You send the title and the exact parameters you want back. For attribute extraction, ask for `product_type` and `attributes`:
 
 ```bash
-curl -s https://title-cluster-api-221381283627.us-east1.run.app/v1/title-matches \
+curl -s https://api.reach.dog/v1/title-matches \
   -H "Authorization: Bearer $TITLE_API_KEY" \
   -H "Content-Type: application/json" \
   -H "Idempotency-Key: $(uuidgen)" \

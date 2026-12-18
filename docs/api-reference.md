@@ -4,7 +4,7 @@ The API turns an e-commerce product title into structured product data. You send
 
 This page is the full reference. If you just want to make a first call, start with the [README](../README.md) and the [attribute walkthrough](extract-attributes-from-product-titles.md).
 
-- Base URL: `https://title-cluster-api-221381283627.us-east1.run.app`
+- Base URL: `https://api.reach.dog`
 - Current contract: OpenAPI `0.2.0`, schema `2026-09-30.4` (see [Versioning](#versioning))
 - Get a key: https://platform.reach.dog/keys
 
