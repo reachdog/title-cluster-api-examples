@@ -1,0 +1,81 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "search_phrases"
+        ]
+      },
+      "response": {
+        "search_phrases": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124064",
+            "text": "Diffuse essential oils easily",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "8640867",
+            "text": "How to use a wood diffuser effectively?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311159",
+            "text": "Do ultrasonic diffusers improve air quality?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ]
+      },
+      "first_10_of": {
+        "search_phrases": 13
+      }
+    }
+  ]
+}

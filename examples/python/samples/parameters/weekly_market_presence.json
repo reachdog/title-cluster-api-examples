@@ -1,0 +1,76 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "weekly_market_presence"
+        ]
+      },
+      "response": {
+        "weekly_market_presence": {
+          "points": [
+            {
+              "week": "2025-01-01",
+              "cluster_count": 4236,
+              "product_count": 180021
+            },
+            {
+              "week": "2025-01-08",
+              "cluster_count": 4236,
+              "product_count": 180021
+            },
+            {
+              "week": "2025-01-15",
+              "cluster_count": 4236,
+              "product_count": 180021
+            },
+            {
+              "week": "2025-01-22",
+              "cluster_count": 4234,
+              "product_count": 179993
+            },
+            {
+              "week": "2025-01-29",
+              "cluster_count": 4233,
+              "product_count": 179959
+            },
+            {
+              "week": "2025-02-05",
+              "cluster_count": 4230,
+              "product_count": 179884
+            },
+            {
+              "week": "2025-02-12",
+              "cluster_count": 4230,
+              "product_count": 179884
+            },
+            {
+              "week": "2025-02-19",
+              "cluster_count": 4229,
+              "product_count": 179877
+            },
+            {
+              "week": "2025-02-26",
+              "cluster_count": 4227,
+              "product_count": 179863
+            },
+            {
+              "week": "2025-03-05",
+              "cluster_count": 4227,
+              "product_count": 179863
+            }
+          ]
+        }
+      },
+      "first_10_of": {
+        "weekly_market_presence.points": 59
+      }
+    }
+  ]
+}

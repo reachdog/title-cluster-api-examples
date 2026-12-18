@@ -1,0 +1,44 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Soy Wax Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "aeee241d719c7069033bb8fa09c4f9613388960c3cf98e5ad9e49cf12e554ca1"
+          }
+        },
+        "parameters": [
+          "content_drafts"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "content_drafts": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "draft",
+            "text": "# Choosing a Candle for a Cozy Evening at Home\n\nAn evening gathering or a quiet hour at home can feel more inviting with a softly scented candle. The Soy Wax Candle Cedar and Smoke 8 oz Amber Jar pairs a woodsy-sounding scent name with an amber jar, making it a possible fit for shoppers considering fragrance and decor together. Think about where you’ll use it and the kind of scent profile you enjoy before choosing.\n\n## Consider the Scent for Your Space\n\nCedar and Smoke suggests a woody, smoky fragrance direction, which may appeal if you’re drawn to a more atmospheric scent rather than a clearly floral or fruity one. Fragrance preferences are personal, and the scent’s notes and intensity are not specified, so consider whether this profile suits the room and people who will share it. A living room or dining area may be a natural setting for a candle used during a gathering; a bedroom may suit a quieter evening routine.\n\n## Make the Jar Part of the Decision\n\nThe amber jar can complement a home decor scheme, while the candle’s stated size is 8 oz. Consider where you plan to place it and whether the jar’s look works with nearby decor. For a gift, the combination of a named scent and amber jar gives you a simple starting point: think about the recipient’s fragrance tastes and the style of their space.\n\n## What to Check Before Choosing\n\nBurn time, dimensions, wick details, and care instructions are not provided. If any of these matter to your placement or plans, confirm them before buying. Follow the candle’s supplied safety directions when using it.\n\n## FAQ\n\n### What kind of scent is Cedar and Smoke?\nThe name points toward a woody, smoky scent profile, but the specific fragrance notes are not listed. It may suit shoppers who enjoy that general direction.\n\n### Is this candle suitable for a living room?\nIt can be considered for room scenting in a living room. Choose a placement that works for your space and follow the supplied safety instructions.\n\n### Could it work as a gift?\nIt may be a thoughtful option for someone who enjoys candles and home fragrance. Consider whether they like woodsy, smoky scent profiles and whether the amber jar suits their decor.\n\n### How large is the candle?\nIts stated size is 8 oz. Jar dimensions and burn time are not provided."
+          }
+        ]
+      }
+    }
+  ]
+}

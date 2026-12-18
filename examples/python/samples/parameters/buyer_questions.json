@@ -1,0 +1,111 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "buyer_questions"
+        ]
+      },
+      "response": {
+        "buyer_questions": [
+          {
+            "id": "35538273",
+            "text": "recommend scent spreaders for unwind time",
+            "question": "Which scent diffusers are suitable for unwinding?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "3318210",
+            "parent_search_volume": 0,
+            "basis": "retrieved"
+          },
+          {
+            "id": "319822",
+            "text": "essential oil diffusers for home",
+            "question": "Which essential oil diffusers are suitable for home use?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 1356,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7234288",
+            "text": "best way to freshen air",
+            "question": "What is the best way to freshen the air?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "154498",
+            "parent_search_volume": 700,
+            "basis": "retrieved"
+          },
+          {
+            "id": "580667",
+            "text": "large essential oil diffuser",
+            "question": "Which large essential oil diffusers should I consider?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "6873909",
+            "parent_search_volume": 400,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7489296",
+            "text": "best wood diffuser for oils",
+            "question": "Which wood diffusers for oils are best?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 100,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7518341",
+            "text": "best-rated aromatherapy diffuser",
+            "question": "Which aromatherapy diffusers are best rated?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "307796",
+            "parent_search_volume": 0,
+            "basis": "retrieved"
+          },
+          {
+            "id": "609234",
+            "text": "humidifier and diffuser combo",
+            "question": "Which humidifier-and-diffuser combos should I consider?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "307796",
+            "parent_search_volume": 300,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7370957",
+            "text": "best way to use essential oils",
+            "question": "What is the best way to use essential oils?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "154498",
+            "parent_search_volume": 1700,
+            "basis": "retrieved"
+          },
+          {
+            "id": "28717344",
+            "text": "is a lightweight diffuser better for frequent relocation",
+            "question": "Is a lightweight diffuser better for frequent relocation?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 0,
+            "basis": "retrieved"
+          },
+          {
+            "id": "28848823",
+            "text": "is there a wood grain diffuser that blends well with home decor",
+            "question": "Is there a wood-grain diffuser that blends well with home decor?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 100,
+            "basis": "retrieved"
+          }
+        ]
+      },
+      "first_10_of": {
+        "buyer_questions": 11
+      }
+    }
+  ]
+}

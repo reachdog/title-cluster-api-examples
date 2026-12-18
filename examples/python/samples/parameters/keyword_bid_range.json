@@ -1,0 +1,206 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "keyword_bid_range"
+        ]
+      },
+      "response": {
+        "keyword_bid_range": [
+          {
+            "id": "2358630",
+            "text": "Soy Wax Candle",
+            "keyword_bid_range": {
+              "low": 0.42,
+              "high": 1.89
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2358633",
+            "text": "soy wax candles",
+            "keyword_bid_range": {
+              "low": 0.38,
+              "high": 2.0
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:46.591795+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2212222",
+            "text": "scented candles",
+            "keyword_bid_range": {
+              "low": 0.47,
+              "high": 2.44
+            },
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1349866",
+            "text": "jar candles",
+            "keyword_bid_range": {
+              "low": 0.47,
+              "high": 3.35
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:46.591795+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1242031",
+            "text": "home fragrance",
+            "keyword_bid_range": {
+              "low": 1.37,
+              "high": 5.51
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "58432341",
+            "text": "scented soy wax candles",
+            "keyword_bid_range": {
+              "low": 0.54,
+              "high": 2.7
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "16951030",
+            "text": "Soy wax scented candles",
+            "keyword_bid_range": {
+              "low": 0.453359,
+              "high": 2.810885
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "5021723",
+            "text": "Natural soy wax candles",
+            "keyword_bid_range": {
+              "low": 0.74,
+              "high": 2.352876
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22705701",
+            "text": "are soy wax candles safe",
+            "keyword_bid_range": {
+              "low": 0.030562,
+              "high": 0.936544
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "8877947",
+            "text": "Luxury soy wax candles",
+            "keyword_bid_range": {
+              "low": 0.0,
+              "high": 0.0
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          }
+        ]
+      },
+      "first_10_of": {
+        "keyword_bid_range": 17
+      }
+    }
+  ]
+}

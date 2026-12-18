@@ -1,0 +1,114 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "category_paths"
+        ]
+      },
+      "response": {
+        "category_paths": [
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:home relaxation",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "occasion",
+              "home relaxation",
+              "home fragrance"
+            ],
+            "co_count": 14926,
+            "product_clusters": 3
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "season",
+              "season:winter",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "season",
+              "winter",
+              "home fragrance"
+            ],
+            "co_count": 10679,
+            "product_clusters": 3
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "season",
+              "season:fall",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "season",
+              "fall",
+              "home fragrance"
+            ],
+            "co_count": 9129,
+            "product_clusters": 3
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "home fragrance"
+            ],
+            "co_count": 7810,
+            "product_clusters": 3
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "use_case",
+              "use_case:aromatherapy",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "use case",
+              "aromatherapy",
+              "home fragrance"
+            ],
+            "co_count": 12560,
+            "product_clusters": 2
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "use_case",
+              "use_case:room scenting",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "use case",
+              "room scenting",
+              "home fragrance"
+            ],
+            "co_count": 6921,
+            "product_clusters": 2
+          }
+        ]
+      }
+    }
+  ]
+}

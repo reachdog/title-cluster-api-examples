@@ -1,0 +1,50 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "related_product_types",
+          "alternative_product_types",
+          "compatibility"
+        ]
+      },
+      "response": {
+        "related_product_types": [
+          "candle snuffer",
+          "candle wick trimmer",
+          "long matches"
+        ],
+        "alternative_product_types": [
+          "8 oz beeswax candle",
+          "8 oz coconut wax candle"
+        ],
+        "compatibility": []
+      }
+    }
+  ],
+  "output": [
+    {
+      "placement": "offer as an add-on",
+      "product": "candle snuffer"
+    },
+    {
+      "placement": "offer as an add-on",
+      "product": "candle wick trimmer"
+    },
+    {
+      "placement": "offer as an add-on",
+      "product": "long matches"
+    },
+    {
+      "placement": "show in a comparison",
+      "product": "8 oz beeswax candle"
+    },
+    {
+      "placement": "show in a comparison",
+      "product": "8 oz coconut wax candle"
+    }
+  ]
+}

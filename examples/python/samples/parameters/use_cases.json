@@ -1,0 +1,21 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "use_cases"
+        ]
+      },
+      "response": {
+        "use_cases": [
+          "room scenting",
+          "creating ambiance",
+          "decor accent"
+        ]
+      }
+    }
+  ]
+}

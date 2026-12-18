@@ -1,0 +1,131 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "brand_presence"
+        ]
+      },
+      "response": {
+        "brand_presence": [
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "tyler",
+            "products": 216,
+            "product_share": 0.002685,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "voluspa",
+            "products": 119,
+            "product_share": 0.001479,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "lafco",
+            "products": 113,
+            "product_share": 0.001404,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "capri blue",
+            "products": 99,
+            "product_share": 0.00123,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "bridgewater",
+            "products": 86,
+            "product_share": 0.001069,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "paddywax",
+            "products": 84,
+            "product_share": 0.001044,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "nest",
+            "products": 83,
+            "product_share": 0.001032,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "balsam",
+            "products": 74,
+            "product_share": 0.00092,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "apotheke",
+            "products": 67,
+            "product_share": 0.000833,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "name": "glasshouse fragrances",
+            "products": 67,
+            "product_share": 0.000833,
+            "observed_at": "2026-07-16T22:05:27.929000"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "audiences",
+          "use_cases",
+          "occasions",
+          "seasons",
+          "where",
+          "why",
+          "how"
+        ]
+      },
+      "response": {
+        "use_cases": [
+          "room scenting",
+          "home ambiance",
+          "decor accent"
+        ],
+        "occasions": [
+          "relaxation",
+          "evening ambiance",
+          "gift giving"
+        ],
+        "audiences": [
+          "candle lovers",
+          "home decorators",
+          "gift buyers"
+        ],
+        "seasons": [
+          "fall",
+          "winter",
+          "year-round"
+        ],
+        "where": [
+          "living room",
+          "bedroom",
+          "bathroom"
+        ],
+        "why": [
+          "add fragrance to a room",
+          "create a relaxing atmosphere",
+          "decorate a space"
+        ],
+        "how": [
+          "light to fragrance a room",
+          "use as a decorative accent"
+        ]
+      }
+    }
+  ],
+  "output": [
+    {
+      "question": "Who buys it?",
+      "answer": "candle lovers; home decorators; gift buyers"
+    },
+    {
+      "question": "What do they use it for?",
+      "answer": "room scenting; home ambiance; decor accent"
+    },
+    {
+      "question": "For which occasions?",
+      "answer": "relaxation; evening ambiance; gift giving"
+    },
+    {
+      "question": "In which seasons?",
+      "answer": "fall; winter; year-round"
+    },
+    {
+      "question": "Where do they use it?",
+      "answer": "living room; bedroom; bathroom"
+    },
+    {
+      "question": "Why do they want it?",
+      "answer": "add fragrance to a room; create a relaxing atmosphere; decorate a space"
+    },
+    {
+      "question": "How do they use it?",
+      "answer": "light to fragrance a room; use as a decorative accent"
+    }
+  ]
+}

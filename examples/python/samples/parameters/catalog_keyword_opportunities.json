@@ -1,0 +1,197 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/batches",
+      "request": {
+        "workflow": "catalog_local_v1",
+        "records": [
+          {
+            "client_product_id": "product-1",
+            "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-2",
+            "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-3",
+            "title": "Three Wick Candle Pumpkin Chai 14 oz"
+          },
+          {
+            "client_product_id": "product-4",
+            "title": "Beeswax Taper Candles Set of 4 Natural"
+          },
+          {
+            "client_product_id": "product-5",
+            "title": "Unscented Pillar Candle 3x6 Ivory"
+          },
+          {
+            "client_product_id": "product-6",
+            "title": "Reed Diffuser Fig and Black Tea 100 ml"
+          },
+          {
+            "client_product_id": "product-7",
+            "title": "Reed Diffuser Eucalyptus Mint 100 ml"
+          },
+          {
+            "client_product_id": "product-8",
+            "title": "Ceramic Wax Melt Warmer Matte White"
+          },
+          {
+            "client_product_id": "product-9",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes"
+          },
+          {
+            "client_product_id": "product-10",
+            "title": "Room Spray Lavender and Sage 4 oz"
+          },
+          {
+            "client_product_id": "product-11",
+            "title": "Linen Spray Cotton Blossom 8 oz"
+          },
+          {
+            "client_product_id": "product-12",
+            "title": "Candle Wick Trimmer Brass"
+          },
+          {
+            "client_product_id": "product-13",
+            "title": "Candle Snuffer Matte Black"
+          },
+          {
+            "client_product_id": "product-14",
+            "title": "Glass Hurricane Candle Holder 10 inch"
+          },
+          {
+            "client_product_id": "product-15",
+            "title": "Wooden Wick Candle Sandalwood 10 oz"
+          },
+          {
+            "client_product_id": "product-16",
+            "title": "Travel Tin Candle Orange Clove 4 oz"
+          },
+          {
+            "client_product_id": "product-17",
+            "title": "Essential Oil Blend Calm 10 ml"
+          },
+          {
+            "client_product_id": "product-18",
+            "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
+          },
+          {
+            "client_product_id": "product-19",
+            "title": "Matches in Glass Jar with Striker 100 Count"
+          },
+          {
+            "client_product_id": "product-20",
+            "title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
+          }
+        ],
+        "parameters": [
+          "catalog_keyword_opportunities"
+        ]
+      },
+      "response": {
+        "catalog_keyword_opportunities": {
+          "keyword_all": [
+            {
+              "term": "luxury scented candles",
+              "sv": 9900,
+              "contested": 1,
+              "category": "scented candles",
+              "cpc": 2.5361664999999998,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "Cotton wick for candles",
+              "sv": 8100,
+              "contested": 2,
+              "category": "beeswax taper candles",
+              "cpc": 0.8549505000000001,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "candle warmer",
+              "sv": 110000,
+              "contested": 4,
+              "category": "three wick candles",
+              "cpc": 0.7,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "Soy wax flakes for candles",
+              "sv": 4400,
+              "contested": 1,
+              "category": "soy wax candles",
+              "cpc": 0.0,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "scented candles yankee",
+              "sv": 4400,
+              "contested": 2,
+              "category": "scented candles",
+              "cpc": 2.15372,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "candle warmers",
+              "sv": 110000,
+              "contested": 4,
+              "category": "three wick candles",
+              "cpc": 0.5,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "Premium scented candles",
+              "sv": 2900,
+              "contested": 1,
+              "category": "scented candles",
+              "cpc": 2.318057,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "soy wax flakes for candle making",
+              "sv": 2400,
+              "contested": 2,
+              "category": "soy wax candles",
+              "cpc": 0.84,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "lamp candle warmer",
+              "sv": 74000,
+              "contested": 4,
+              "category": "three wick candles",
+              "cpc": 0.43,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "how to use reed diffusers",
+              "sv": 2400,
+              "contested": 1,
+              "category": "reed diffusers",
+              "cpc": 0.149732,
+              "competition_level": "LOW"
+            }
+          ],
+          "low_competition_count": 51,
+          "low_competition_available": true,
+          "low_competition_slice": [],
+          "competition_breakdown": {
+            "low": 51,
+            "medium": 30,
+            "high": 949,
+            "unknown": 0
+          },
+          "availability": "available",
+          "relevance_screening": "partial",
+          "unscreened_keyword_count": 469
+        }
+      },
+      "first_10_of": {
+        "catalog_keyword_opportunities.keyword_all": 1030
+      }
+    }
+  ]
+}

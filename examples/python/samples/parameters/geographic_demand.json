@@ -1,0 +1,91 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "scented candle"
+        },
+        "parameters": [
+          "geographic_demand"
+        ],
+        "market": "GB"
+      },
+      "response": {
+        "geographic_demand": [
+          {
+            "query": "scented candle",
+            "keyword": "scented candle",
+            "close_variants": [],
+            "market": "GB",
+            "geographic_target": "geoTargetConstants/2826",
+            "geographic_name": "United Kingdom",
+            "language": "en",
+            "network": "GOOGLE_SEARCH",
+            "provider": "Google Ads",
+            "observed_at": "2026-12-18T13:44:25.758968+00:00",
+            "search_volume": 9900,
+            "monthly_demand": [
+              {
+                "year": 2025,
+                "month": 12,
+                "volume": 27100
+              },
+              {
+                "year": 2026,
+                "month": 1,
+                "volume": 9900
+              },
+              {
+                "year": 2026,
+                "month": 2,
+                "volume": 8100
+              },
+              {
+                "year": 2026,
+                "month": 3,
+                "volume": 8100
+              },
+              {
+                "year": 2026,
+                "month": 4,
+                "volume": 5400
+              },
+              {
+                "year": 2026,
+                "month": 5,
+                "volume": 6600
+              },
+              {
+                "year": 2026,
+                "month": 6,
+                "volume": 5400
+              },
+              {
+                "year": 2026,
+                "month": 7,
+                "volume": 4400
+              },
+              {
+                "year": 2026,
+                "month": 8,
+                "volume": 6600
+              },
+              {
+                "year": 2026,
+                "month": 9,
+                "volume": 8100
+              }
+            ],
+            "meaning": "Historical keyword search estimates for the requested country; close variants may be combined. Not total category demand."
+          }
+        ]
+      },
+      "first_10_of": {
+        "geographic_demand[].monthly_demand": 12
+      }
+    }
+  ]
+}

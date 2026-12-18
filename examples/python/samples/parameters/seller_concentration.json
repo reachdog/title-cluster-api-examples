@@ -1,0 +1,30 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "seller_concentration"
+        ]
+      },
+      "response": {
+        "seller_concentration": {
+          "segment": {
+            "requested": "candle",
+            "used": "candle",
+            "match": "exact"
+          },
+          "products_per_merchant": 7.419087,
+          "top_3_brand_product_share": 0.005568,
+          "top_5_brand_product_share": 0.007867,
+          "denominator_products": 80460
+        }
+      }
+    }
+  ]
+}

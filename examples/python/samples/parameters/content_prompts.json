@@ -1,0 +1,44 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Soy Wax Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "a1146ac6c4284d6293d813f159b811dd279d0687ccddd180c0d9be06c6fde31d"
+          }
+        },
+        "parameters": [
+          "content_prompts"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "content_prompts": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "prompt",
+            "text": "Write a 300–450-word SEO blog article about “Soy Wax Candle Cedar and Smoke 8 oz Amber Jar.” The audience is candle lovers and home decorators choosing a scented candle for evening unwinding, room ambiance, or a gift. Help readers decide whether its woody Cedar and Smoke scent and amber jar suit their space and the atmosphere they want; do not claim a specific scent strength, burn time, or room coverage.\n\nUse a short, useful introduction, focused H2 sections, and close with 3–4 distinct FAQs. Discuss how scent preference and intended placement can guide the choice, and how an amber jar can serve as a decor accent without making unsupported claims about its appearance or performance. Include a concise buying-check paragraph noting that burn time and candle dimensions are not provided, if relevant to the reader’s decision. Do not make the article revolve around missing details or add generic safety or performance disclaimers.\n\nUse these known facts accurately: product title “Soy Wax Candle Cedar and Smoke 8 oz Amber Jar”; scent is Cedar and Smoke; size is 8 oz; jar is amber; material is soy wax; product type is soy wax candle. Natural applications may include living rooms, bedrooms, or dining spaces, and gifting, but present these as possible uses rather than product specifications. No keywords or buyer questions were supplied, so do not invent keyword IDs or force search phrases into the copy. Use natural language, avoid invented prices, ingredients, certifications, guarantees, and measured performance, and keep the article usable with light editing."
+          }
+        ]
+      }
+    }
+  ]
+}

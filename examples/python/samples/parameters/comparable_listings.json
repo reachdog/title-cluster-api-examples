@@ -1,0 +1,94 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "comparable_listings"
+        ]
+      },
+      "response": {
+        "comparable_listings": [
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "DANI Naturals",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "Nina Owens",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "Ranger Station",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "Photogenics + Co",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "White Witch Parlour",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "HOUSE OF WIX",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "Sesstra",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "the Architect",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "GREENMARKET CANDLES",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          },
+          {
+            "id": "hidden",
+            "title": "hidden",
+            "brand": "JAHDE",
+            "merchant_id": "hidden",
+            "url": "hidden"
+          }
+        ]
+      },
+      "first_10_of": {
+        "comparable_listings": 49
+      }
+    }
+  ]
+}

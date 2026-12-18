@@ -1,0 +1,70 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "search_phrases"
+        ]
+      },
+      "response": {
+        "search_phrases": {
+          "items": [
+            {
+              "id": "20608496",
+              "text": "Organic soy wax melts"
+            },
+            {
+              "id": "1468918",
+              "text": "lavender scent diffuser"
+            },
+            {
+              "id": "12076962",
+              "text": "What’s the scent profile of lavender soy candles?"
+            },
+            {
+              "id": "14750223",
+              "text": "Top candles for home comfort"
+            },
+            {
+              "id": "516770",
+              "text": "candle melt"
+            },
+            {
+              "id": "152915",
+              "text": "air scent diffuser"
+            },
+            {
+              "id": "2076649",
+              "text": "rainbow candles"
+            },
+            {
+              "id": "204905",
+              "text": "apple candles"
+            },
+            {
+              "id": "2842779",
+              "text": "yankee candle pillar"
+            },
+            {
+              "id": "517309",
+              "text": "candles orange"
+            }
+          ],
+          "selection": {
+            "reviewed": 50,
+            "retained": 38
+          }
+        }
+      },
+      "first_10_of": {
+        "search_phrases.items": 38
+      }
+    }
+  ]
+}

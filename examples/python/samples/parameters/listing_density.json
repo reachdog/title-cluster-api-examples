@@ -1,0 +1,27 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "listing_density"
+        ]
+      },
+      "response": {
+        "listing_density": {
+          "query": "candle",
+          "hit_cap": 500,
+          "capped": true,
+          "observed_listings": 498,
+          "observed_merchants": 310,
+          "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+        }
+      }
+    }
+  ]
+}
