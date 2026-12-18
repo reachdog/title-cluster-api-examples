@@ -122,6 +122,10 @@ Repeating the same request with the same `Idempotency-Key` returns the saved ans
 
 You can request any mix of parameters in one call. A readable grouping of the parameters by job (product understanding, buyer language, keyword demand, merchandising, market research, occasion insights, content generation) is in the parameter packages guide. The full machine-readable list is in the OpenAPI document linked at the top.
 
+## Python script library
+
+[examples/python](examples/python/README.md) has small scripts you can copy: one per field, and one per group of fields that answer a business question. Each comes with the saved output of a real run.
+
 ## Tutorials
 
 - [Extract structured attributes from product titles](docs/extract-attributes-from-product-titles.md)
