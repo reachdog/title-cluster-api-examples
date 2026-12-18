@@ -158,3 +158,7 @@ The [recipes](recipes/README.md) folder has one folder per recipe in the Reach D
 ## Support
 
 Open an issue in this repository for example-code problems. For API access and billing, use the developer access page.
+
+## License
+
+The code in this repo is available under the [MIT License](LICENSE).
