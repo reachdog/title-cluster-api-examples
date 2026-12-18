@@ -1,0 +1,46 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Soy Wax Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "16bcea20d65e45a2dee761ab88d8a67d759cd81e944657e636599c7eeb97d626"
+          }
+        },
+        "parameters": [
+          "first_test"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "first_test": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "first_test",
+            "action": "Compare only the headline in two versions of the blog article. Variant A: \"Meet the Cedar and Smoke Soy Wax Candle\" Variant B: \"Choosing a candle for evening unwinding? Consider Cedar and Smoke.\" Keep all other creative elements and delivery settings consistent.",
+            "placement": "The headline of the blog article; retain the same format for both variants.",
+            "observable_result": "With measurement configured, compare engagement time and scroll depth between the two headline variants over comparable measurement windows. Treat organic comparisons as directional because audience and timing can differ. This does not promise improvement."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "monthly_demand"
+        ]
+      },
+      "response": {
+        "monthly_demand": [
+          {
+            "id": "2358630",
+            "text": "Soy Wax Candle",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1300
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 1900
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 1000
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 2400
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 1000
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 480
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 590
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 320
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 390
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 320
+                }
+              ],
+              "peak_months": [
+                2
+              ]
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2212222",
+            "text": "scented candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 49500
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 49500
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 18100
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 18100
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 12100
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 22200
+                }
+              ],
+              "peak_months": [
+                11,
+                12
+              ]
+            },
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1242031",
+            "text": "home fragrance",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 5400
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 8100
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 3600
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 2900
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 4400
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 6600
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 5400
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 3600
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 4400
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 5400
+                }
+              ],
+              "peak_months": [
+                12
+              ]
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "58432341",
+            "text": "scented soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 3600
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 2900
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 2400
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 2400
+                }
+              ],
+              "peak_months": [
+                8
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "5021723",
+            "text": "Natural soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 2900
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 1900
+                }
+              ],
+              "peak_months": [
+                8
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22705701",
+            "text": "are soy wax candles safe",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 320
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 590
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 720
+                }
+              ],
+              "peak_months": [
+                12
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "8877947",
+            "text": "Luxury soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 1000
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 20
+                }
+              ],
+              "peak_months": [
+                10
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "16056643",
+            "text": "Organic soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 110
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 390
+                }
+              ],
+              "peak_months": [
+                11
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "15446939",
+            "text": "Pure soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 320
+                }
+              ],
+              "peak_months": [
+                8,
+                9
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "54087018",
+            "text": "soy vs wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 90
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 110
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 90
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 90
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 90
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 320
+                }
+              ],
+              "peak_months": [
+                12
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          }
+        ]
+      },
+      "first_10_of": {
+        "monthly_demand": 24,
+        "monthly_demand[].monthly_demand.points": 12
+      }
+    }
+  ]
+}

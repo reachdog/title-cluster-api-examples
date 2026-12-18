@@ -1,0 +1,177 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "paid_search_competition"
+        ]
+      },
+      "response": {
+        "paid_search_competition": [
+          {
+            "id": "2358630",
+            "text": "Soy Wax Candle",
+            "paid_search_competition": "HIGH",
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2212222",
+            "text": "scented candles",
+            "paid_search_competition": "HIGH",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1242031",
+            "text": "home fragrance",
+            "paid_search_competition": "HIGH",
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1349866",
+            "text": "jar candles",
+            "paid_search_competition": "HIGH",
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:46.591795+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2358633",
+            "text": "soy wax candles",
+            "paid_search_competition": "HIGH",
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:46.591795+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "58432341",
+            "text": "scented soy wax candles",
+            "paid_search_competition": "HIGH",
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "5021723",
+            "text": "Natural soy wax candles",
+            "paid_search_competition": "HIGH",
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22705701",
+            "text": "are soy wax candles safe",
+            "paid_search_competition": "LOW",
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "8877947",
+            "text": "Luxury soy wax candles",
+            "paid_search_competition": "LOW",
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "16056643",
+            "text": "Organic soy wax candles",
+            "paid_search_competition": "HIGH",
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          }
+        ]
+      },
+      "first_10_of": {
+        "paid_search_competition": 18
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/batches",
+      "request": {
+        "workflow": "catalog_local_v1",
+        "records": [
+          {
+            "client_product_id": "product-1",
+            "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-2",
+            "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-3",
+            "title": "Three Wick Candle Pumpkin Chai 14 oz"
+          },
+          {
+            "client_product_id": "product-4",
+            "title": "Beeswax Taper Candles Set of 4 Natural"
+          },
+          {
+            "client_product_id": "product-5",
+            "title": "Unscented Pillar Candle 3x6 Ivory"
+          },
+          {
+            "client_product_id": "product-6",
+            "title": "Reed Diffuser Fig and Black Tea 100 ml"
+          },
+          {
+            "client_product_id": "product-7",
+            "title": "Reed Diffuser Eucalyptus Mint 100 ml"
+          },
+          {
+            "client_product_id": "product-8",
+            "title": "Ceramic Wax Melt Warmer Matte White"
+          },
+          {
+            "client_product_id": "product-9",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes"
+          },
+          {
+            "client_product_id": "product-10",
+            "title": "Room Spray Lavender and Sage 4 oz"
+          },
+          {
+            "client_product_id": "product-11",
+            "title": "Linen Spray Cotton Blossom 8 oz"
+          },
+          {
+            "client_product_id": "product-12",
+            "title": "Candle Wick Trimmer Brass"
+          },
+          {
+            "client_product_id": "product-13",
+            "title": "Candle Snuffer Matte Black"
+          },
+          {
+            "client_product_id": "product-14",
+            "title": "Glass Hurricane Candle Holder 10 inch"
+          },
+          {
+            "client_product_id": "product-15",
+            "title": "Wooden Wick Candle Sandalwood 10 oz"
+          },
+          {
+            "client_product_id": "product-16",
+            "title": "Travel Tin Candle Orange Clove 4 oz"
+          },
+          {
+            "client_product_id": "product-17",
+            "title": "Essential Oil Blend Calm 10 ml"
+          },
+          {
+            "client_product_id": "product-18",
+            "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
+          },
+          {
+            "client_product_id": "product-19",
+            "title": "Matches in Glass Jar with Striker 100 Count"
+          },
+          {
+            "client_product_id": "product-20",
+            "title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
+          }
+        ],
+        "parameters": [
+          "catalog_content_ideas"
+        ]
+      },
+      "response": {
+        "catalog_content_ideas": {
+          "content_ideas_count": 71,
+          "content_ideas_by_category": {
+            "reed diffusers": 8,
+            "candle accessories": 5,
+            "home fragrance": 6,
+            "scented candles": 13
+          },
+          "content_ideas_sample": {
+            "reed diffusers": [
+              "What do I need for constant fresh air indoors?",
+              "Recommend easy ways to scent my rooms.",
+              "What's best for calming guest areas?",
+              "Suggest therapy-like aromas for home."
+            ],
+            "candle accessories": [
+              "What gift for a candle lover perfecting evening glows?",
+              "Recommend something good for safer, even burns nightly.",
+              "What's better than scissors for precise trimming?",
+              "If I don't want plastic tools, what else keeps flames tidy?"
+            ],
+            "home fragrance": [
+              "What's cozy for unwinding at home with nice smells?",
+              "Suggest a setup for soft lighting and scents in evenings.",
+              "I need ambiance boosters for relaxation spots.",
+              "What's better than plugs for stylish scent spread?"
+            ],
+            "scented candles": [
+              "What scent for unwinding on cool nights?",
+              "Recommend warm glows for snug spaces.",
+              "What's a cozy gift for decor fans?",
+              "If singles fade fast, what's multi-flame strong?"
+            ]
+          },
+          "content_ideas_capped": false,
+          "availability": "available"
+        }
+      }
+    }
+  ]
+}

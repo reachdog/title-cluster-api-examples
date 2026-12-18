@@ -1,0 +1,1036 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/batches",
+      "request": {
+        "workflow": "catalog_local_v1",
+        "records": [
+          {
+            "client_product_id": "product-1",
+            "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-2",
+            "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-3",
+            "title": "Three Wick Candle Pumpkin Chai 14 oz"
+          },
+          {
+            "client_product_id": "product-4",
+            "title": "Beeswax Taper Candles Set of 4 Natural"
+          },
+          {
+            "client_product_id": "product-5",
+            "title": "Unscented Pillar Candle 3x6 Ivory"
+          },
+          {
+            "client_product_id": "product-6",
+            "title": "Reed Diffuser Fig and Black Tea 100 ml"
+          },
+          {
+            "client_product_id": "product-7",
+            "title": "Reed Diffuser Eucalyptus Mint 100 ml"
+          },
+          {
+            "client_product_id": "product-8",
+            "title": "Ceramic Wax Melt Warmer Matte White"
+          },
+          {
+            "client_product_id": "product-9",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes"
+          },
+          {
+            "client_product_id": "product-10",
+            "title": "Room Spray Lavender and Sage 4 oz"
+          },
+          {
+            "client_product_id": "product-11",
+            "title": "Linen Spray Cotton Blossom 8 oz"
+          },
+          {
+            "client_product_id": "product-12",
+            "title": "Candle Wick Trimmer Brass"
+          },
+          {
+            "client_product_id": "product-13",
+            "title": "Candle Snuffer Matte Black"
+          },
+          {
+            "client_product_id": "product-14",
+            "title": "Glass Hurricane Candle Holder 10 inch"
+          },
+          {
+            "client_product_id": "product-15",
+            "title": "Wooden Wick Candle Sandalwood 10 oz"
+          },
+          {
+            "client_product_id": "product-16",
+            "title": "Travel Tin Candle Orange Clove 4 oz"
+          },
+          {
+            "client_product_id": "product-17",
+            "title": "Essential Oil Blend Calm 10 ml"
+          },
+          {
+            "client_product_id": "product-18",
+            "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
+          },
+          {
+            "client_product_id": "product-19",
+            "title": "Matches in Glass Jar with Striker 100 Count"
+          },
+          {
+            "client_product_id": "product-20",
+            "title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
+          }
+        ],
+        "parameters": [
+          "catalog_summary",
+          "catalog_dimension_summary",
+          "catalog_groups",
+          "group_members",
+          "ungrouped_items",
+          "catalog_products",
+          "catalog_briefing",
+          "catalog_questions",
+          "catalog_ghost_opportunities",
+          "catalog_keyword_opportunities",
+          "catalog_content_ideas"
+        ]
+      },
+      "response": {
+        "catalog_summary": {
+          "products_found": 20,
+          "products_matched": 20,
+          "match_rate": 1.0,
+          "unique_clusters": 20,
+          "unique_clusters_total": 20,
+          "clusters_capped": false,
+          "top_categories": [
+            "home fragrance",
+            "reed diffusers",
+            "scented candles",
+            "aromatherapy products",
+            "candle accessories"
+          ],
+          "top_demographics": [
+            "homeowners",
+            "candle enthusiasts",
+            "home decorators",
+            "wellness seekers",
+            "gift buyers"
+          ],
+          "top_occasions": [
+            "home relaxation",
+            "cozy evenings",
+            "dinner ambiance",
+            "home decor",
+            "dinner parties"
+          ],
+          "top_use_cases": [
+            "aromatherapy",
+            "room fragrance",
+            "gift giving",
+            "decorative lighting",
+            "room scenting"
+          ],
+          "top_seasons": [
+            "Year-round",
+            "Winter",
+            "Fall",
+            "Spring"
+          ],
+          "coverage": {
+            "requested_clusters": 20,
+            "loaded_clusters": 20,
+            "availability": "available"
+          },
+          "seasonal_peak": "All Year",
+          "coverage_score": null,
+          "gap_density": null,
+          "season_label_map": {
+            "Year-round": [
+              "all year",
+              "year-round",
+              "all seasons"
+            ],
+            "Winter": [
+              "winter"
+            ],
+            "Fall": [
+              "fall"
+            ],
+            "Spring": [
+              "spring"
+            ]
+          }
+        },
+        "catalog_dimension_summary": [
+          {
+            "dimension": "season",
+            "value": "all year",
+            "products": 12,
+            "share": 0.6,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "all year"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "homeowners",
+            "products": 10,
+            "share": 0.5,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "homeowners"
+            }
+          },
+          {
+            "dimension": "use_case",
+            "value": "aromatherapy",
+            "products": 8,
+            "share": 0.4,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "use_case",
+              "value": "aromatherapy"
+            }
+          },
+          {
+            "dimension": "category",
+            "value": "home fragrance",
+            "products": 7,
+            "share": 0.35,
+            "research_subject": {
+              "type": "category",
+              "value": "home fragrance"
+            }
+          },
+          {
+            "dimension": "occasion",
+            "value": "home relaxation",
+            "products": 6,
+            "share": 0.3,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "occasion",
+              "value": "home relaxation"
+            }
+          },
+          {
+            "dimension": "season",
+            "value": "winter",
+            "products": 6,
+            "share": 0.3,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "winter"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "candle enthusiasts",
+            "products": 5,
+            "share": 0.25,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "candle enthusiasts"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "home decorators",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "home decorators"
+            }
+          },
+          {
+            "dimension": "occasion",
+            "value": "cozy evenings",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "occasion",
+              "value": "cozy evenings"
+            }
+          },
+          {
+            "dimension": "season",
+            "value": "fall",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "fall"
+            }
+          }
+        ],
+        "catalog_groups": [
+          {
+            "id": "season-all-season",
+            "family": "seasonal",
+            "label": "All-season",
+            "count": 11
+          },
+          {
+            "id": "season-winter",
+            "family": "seasonal",
+            "label": "Winter",
+            "count": 6
+          },
+          {
+            "id": "occ-home-relaxation",
+            "family": "occasions",
+            "label": "Home relaxation",
+            "count": 6
+          },
+          {
+            "id": "uses-aromatherapy",
+            "family": "uses",
+            "label": "Aromatherapy",
+            "count": 8
+          }
+        ],
+        "group_members": [
+          {
+            "id": "season-all-season",
+            "members": [
+              {
+                "client_product_id": "product-4",
+                "canonical_product_id": "product-4",
+                "original_title": "Beeswax Taper Candles Set of 4 Natural",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-5",
+                "canonical_product_id": "product-5",
+                "original_title": "Unscented Pillar Candle 3x6 Ivory",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-6",
+                "canonical_product_id": "product-6",
+                "original_title": "Reed Diffuser Fig and Black Tea 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-7",
+                "canonical_product_id": "product-7",
+                "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-8",
+                "canonical_product_id": "product-8",
+                "original_title": "Ceramic Wax Melt Warmer Matte White",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-10",
+                "canonical_product_id": "product-10",
+                "original_title": "Room Spray Lavender and Sage 4 oz",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-12",
+                "canonical_product_id": "product-12",
+                "original_title": "Candle Wick Trimmer Brass",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-13",
+                "canonical_product_id": "product-13",
+                "original_title": "Candle Snuffer Matte Black",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-14",
+                "canonical_product_id": "product-14",
+                "original_title": "Glass Hurricane Candle Holder 10 inch",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-17",
+                "canonical_product_id": "product-17",
+                "original_title": "Essential Oil Blend Calm 10 ml",
+                "disposition": "retained"
+              }
+            ]
+          },
+          {
+            "id": "season-winter",
+            "members": [
+              {
+                "client_product_id": "product-1",
+                "canonical_product_id": "product-1",
+                "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-2",
+                "canonical_product_id": "product-2",
+                "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-3",
+                "canonical_product_id": "product-3",
+                "original_title": "Three Wick Candle Pumpkin Chai 14 oz",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-4",
+                "canonical_product_id": "product-4",
+                "original_title": "Beeswax Taper Candles Set of 4 Natural",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-16",
+                "canonical_product_id": "product-16",
+                "original_title": "Travel Tin Candle Orange Clove 4 oz",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-20",
+                "canonical_product_id": "product-20",
+                "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins",
+                "disposition": "retained"
+              }
+            ]
+          },
+          {
+            "id": "occ-home-relaxation",
+            "members": [
+              {
+                "client_product_id": "product-1",
+                "canonical_product_id": "product-1",
+                "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-2",
+                "canonical_product_id": "product-2",
+                "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-6",
+                "canonical_product_id": "product-6",
+                "original_title": "Reed Diffuser Fig and Black Tea 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-7",
+                "canonical_product_id": "product-7",
+                "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-8",
+                "canonical_product_id": "product-8",
+                "original_title": "Ceramic Wax Melt Warmer Matte White",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-13",
+                "canonical_product_id": "product-13",
+                "original_title": "Candle Snuffer Matte Black",
+                "disposition": "retained"
+              }
+            ]
+          },
+          {
+            "id": "uses-aromatherapy",
+            "members": [
+              {
+                "client_product_id": "product-1",
+                "canonical_product_id": "product-1",
+                "original_title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-2",
+                "canonical_product_id": "product-2",
+                "original_title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-6",
+                "canonical_product_id": "product-6",
+                "original_title": "Reed Diffuser Fig and Black Tea 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-7",
+                "canonical_product_id": "product-7",
+                "original_title": "Reed Diffuser Eucalyptus Mint 100 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-16",
+                "canonical_product_id": "product-16",
+                "original_title": "Travel Tin Candle Orange Clove 4 oz",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-17",
+                "canonical_product_id": "product-17",
+                "original_title": "Essential Oil Blend Calm 10 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-18",
+                "canonical_product_id": "product-18",
+                "original_title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+                "disposition": "retained"
+              },
+              {
+                "client_product_id": "product-20",
+                "canonical_product_id": "product-20",
+                "original_title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins",
+                "disposition": "retained"
+              }
+            ]
+          }
+        ],
+        "ungrouped_items": [
+          {
+            "client_product_id": "product-9",
+            "canonical_product_id": "product-9",
+            "disposition": "retained",
+            "exclusion_reason": null,
+            "group_ids": [],
+            "ungrouped_reason": "no_surviving_membership",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes"
+          },
+          {
+            "client_product_id": "product-11",
+            "canonical_product_id": "product-11",
+            "disposition": "retained",
+            "exclusion_reason": null,
+            "group_ids": [],
+            "ungrouped_reason": "no_surviving_membership",
+            "title": "Linen Spray Cotton Blossom 8 oz"
+          },
+          {
+            "client_product_id": "product-15",
+            "canonical_product_id": "product-15",
+            "disposition": "retained",
+            "exclusion_reason": null,
+            "group_ids": [],
+            "ungrouped_reason": "no_surviving_membership",
+            "title": "Wooden Wick Candle Sandalwood 10 oz"
+          },
+          {
+            "client_product_id": "product-19",
+            "canonical_product_id": "product-19",
+            "disposition": "retained",
+            "exclusion_reason": null,
+            "group_ids": [],
+            "ungrouped_reason": "no_surviving_membership",
+            "title": "Matches in Glass Jar with Striker 100 Count"
+          }
+        ],
+        "catalog_products": [
+          {
+            "client_product_id": "product-1",
+            "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+            "canonical_product_id": "product-1",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 8905830,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-2",
+            "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
+            "canonical_product_id": "product-2",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 24181770,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-3",
+            "title": "Three Wick Candle Pumpkin Chai 14 oz",
+            "canonical_product_id": "product-3",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 3274385,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-4",
+            "title": "Beeswax Taper Candles Set of 4 Natural",
+            "canonical_product_id": "product-4",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 90629,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-5",
+            "title": "Unscented Pillar Candle 3x6 Ivory",
+            "canonical_product_id": "product-5",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 7055992,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-6",
+            "title": "Reed Diffuser Fig and Black Tea 100 ml",
+            "canonical_product_id": "product-6",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 7185687,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-7",
+            "title": "Reed Diffuser Eucalyptus Mint 100 ml",
+            "canonical_product_id": "product-7",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 242456,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-8",
+            "title": "Ceramic Wax Melt Warmer Matte White",
+            "canonical_product_id": "product-8",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 2121740,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-9",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes",
+            "canonical_product_id": "product-9",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 4857766,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          },
+          {
+            "client_product_id": "product-10",
+            "title": "Room Spray Lavender and Sage 4 oz",
+            "canonical_product_id": "product-10",
+            "disposition": "retained",
+            "brand": null,
+            "cluster": "",
+            "matched_cluster_id": 13234105,
+            "price": null,
+            "currency": null,
+            "health": "crit",
+            "availability": "available"
+          }
+        ],
+        "catalog_briefing": {
+          "welcome_briefing": "Explore keyword opportunities and 71 content ideas across your 5 categories. Pick a starting point or ask anything to put the agents to work."
+        },
+        "catalog_questions": {
+          "suggested_questions": [
+            {
+              "text": "Where are the gaps in your home fragrance catalog?",
+              "agent": "gap",
+              "reason": "Identify uncovered keywords in home fragrance",
+              "data_point": "20 matched clusters"
+            },
+            {
+              "text": "Most of your matched products are tagged All Year. Is your catalog ready for it?",
+              "agent": "demand",
+              "reason": "Most common season tag across your matched products",
+              "data_point": "Season tag: All Year"
+            },
+            {
+              "text": "What are consumers searching for that my home fragrance catalog does not match?",
+              "agent": "intent",
+              "reason": "Ghost product detection for home fragrance",
+              "data_point": "20 matched clusters / 20/20 products matched"
+            },
+            {
+              "text": "Build a campaign targeting the uncovered keywords in your home fragrance gaps",
+              "agent": "campaign",
+              "reason": "Draft ad strategy for uncovered keywords",
+              "data_point": "20 matched clusters"
+            }
+          ],
+          "context": {
+            "top_categories": [
+              "home fragrance",
+              "reed diffusers",
+              "scented candles",
+              "aromatherapy products",
+              "candle accessories"
+            ],
+            "coverage_score": null,
+            "seasonal_peak": "All Year"
+          }
+        },
+        "catalog_ghost_opportunities": {
+          "ghost_count": 8,
+          "ghost_slice": [
+            {
+              "title": "Beeswax Taper Candles Set of 4 Natural",
+              "product_index": 3,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "beeswax candles",
+              "missing_terms": [
+                "Beeswax candles benefits",
+                "Beeswax vs soy candles"
+              ],
+              "missed_sv": 1300,
+              "contested": null,
+              "client_product_id": "product-4"
+            },
+            {
+              "title": "Reed Diffuser Eucalyptus Mint 100 ml",
+              "product_index": 6,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "reed diffusers",
+              "missing_terms": [
+                "how to use reed diffusers",
+                "how do i use a reed diffuser"
+              ],
+              "missed_sv": 2400,
+              "contested": null,
+              "client_product_id": "product-7"
+            },
+            {
+              "title": "Three Wick Candle Pumpkin Chai 14 oz",
+              "product_index": 2,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "scented candles",
+              "missing_terms": [
+                "luxury scented candles",
+                "scented candles yankee"
+              ],
+              "missed_sv": 9900,
+              "contested": null,
+              "client_product_id": "product-3"
+            }
+          ],
+          "ghost_all": [
+            {
+              "title": "Three Wick Candle Pumpkin Chai 14 oz",
+              "product_index": 2,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "scented candles",
+              "missing_terms": [
+                "luxury scented candles",
+                "scented candles yankee"
+              ],
+              "missed_sv": 9900,
+              "contested": 1,
+              "client_product_id": "product-3"
+            },
+            {
+              "title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins",
+              "product_index": 19,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "scented candles",
+              "missing_terms": [
+                "luxury scented candles",
+                "scented candles yankee"
+              ],
+              "missed_sv": 9900,
+              "contested": 1,
+              "client_product_id": "product-20"
+            },
+            {
+              "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar",
+              "product_index": 1,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "soy wax candles",
+              "missing_terms": [
+                "Soy wax flakes for candles",
+                "soy wax flakes for candle making"
+              ],
+              "missed_sv": 4400,
+              "contested": 1,
+              "client_product_id": "product-2"
+            },
+            {
+              "title": "Reed Diffuser Eucalyptus Mint 100 ml",
+              "product_index": 6,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "reed diffusers",
+              "missing_terms": [
+                "how to use reed diffusers",
+                "how do i use a reed diffuser"
+              ],
+              "missed_sv": 2400,
+              "contested": 1,
+              "client_product_id": "product-7"
+            },
+            {
+              "title": "Reed Diffuser Fig and Black Tea 100 ml",
+              "product_index": 5,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "reed diffusers",
+              "missing_terms": [
+                "how to use reed diffusers",
+                "how do i use a reed diffuser"
+              ],
+              "missed_sv": 2400,
+              "contested": 1,
+              "client_product_id": "product-6"
+            },
+            {
+              "title": "Room Spray Lavender and Sage 4 oz",
+              "product_index": 9,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "reed diffusers",
+              "missing_terms": [
+                "how to use reed diffusers",
+                "how do i use a reed diffuser"
+              ],
+              "missed_sv": 2400,
+              "contested": 1,
+              "client_product_id": "product-10"
+            },
+            {
+              "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+              "product_index": 0,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "soy candles",
+              "missing_terms": [
+                "are soy candles non toxic",
+                "are soy candles safe"
+              ],
+              "missed_sv": 1900,
+              "contested": 1,
+              "client_product_id": "product-1"
+            },
+            {
+              "title": "Beeswax Taper Candles Set of 4 Natural",
+              "product_index": 3,
+              "suggested_title_tag": null,
+              "suggested_meta_description": null,
+              "category": "beeswax candles",
+              "missing_terms": [
+                "Beeswax candles benefits",
+                "Beeswax vs soy candles"
+              ],
+              "missed_sv": 1300,
+              "contested": 3,
+              "client_product_id": "product-4"
+            }
+          ],
+          "ghost_slice_available": true
+        },
+        "catalog_keyword_opportunities": {
+          "keyword_all": [
+            {
+              "term": "luxury scented candles",
+              "sv": 9900,
+              "contested": 1,
+              "category": "scented candles",
+              "cpc": 2.5361664999999998,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "scency wax melts",
+              "sv": 5400,
+              "contested": 2,
+              "category": "wax melts",
+              "cpc": 5.31,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "reeds for reed diffusers",
+              "sv": 40500,
+              "contested": 4,
+              "category": "reed diffusers",
+              "cpc": 1.1401575,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "Soy wax flakes for candles",
+              "sv": 4400,
+              "contested": 1,
+              "category": "soy wax candles",
+              "cpc": 0.0,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "scentsy wax melts",
+              "sv": 5400,
+              "contested": 2,
+              "category": "wax melts",
+              "cpc": 5.31,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "scent candles",
+              "sv": 40500,
+              "contested": 4,
+              "category": "scented candles",
+              "cpc": 1.6067505,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "Premium scented candles",
+              "sv": 2900,
+              "contested": 1,
+              "category": "scented candles",
+              "cpc": 2.318057,
+              "competition_level": "LOW"
+            },
+            {
+              "term": "sensi wax melts",
+              "sv": 5400,
+              "contested": 2,
+              "category": "wax melts",
+              "cpc": 5.31,
+              "competition_level": "MEDIUM"
+            },
+            {
+              "term": "reed diffuser",
+              "sv": 33100,
+              "contested": 4,
+              "category": "reed diffusers",
+              "cpc": 1.32,
+              "competition_level": "HIGH"
+            },
+            {
+              "term": "how to use reed diffusers",
+              "sv": 2400,
+              "contested": 1,
+              "category": "reed diffusers",
+              "cpc": 0.149732,
+              "competition_level": "LOW"
+            }
+          ],
+          "low_competition_count": 56,
+          "low_competition_available": true,
+          "low_competition_slice": [],
+          "competition_breakdown": {
+            "low": 56,
+            "medium": 33,
+            "high": 1411,
+            "unknown": 0
+          },
+          "availability": "available",
+          "relevance_screening": "partial",
+          "unscreened_keyword_count": 956
+        },
+        "catalog_content_ideas": {
+          "content_ideas_count": 71,
+          "content_ideas_by_category": {
+            "reed diffusers": 8,
+            "candle accessories": 5,
+            "home fragrance": 6,
+            "scented candles": 13
+          },
+          "content_ideas_sample": {
+            "reed diffusers": [
+              "What do I need for constant fresh air indoors?",
+              "Recommend easy ways to scent my rooms.",
+              "What's best for calming guest areas?",
+              "Suggest therapy-like aromas for home."
+            ],
+            "candle accessories": [
+              "What gift for a candle lover perfecting evening glows?",
+              "Recommend something good for safer, even burns nightly.",
+              "What's better than scissors for precise trimming?",
+              "If I don't want plastic tools, what else keeps flames tidy?"
+            ],
+            "home fragrance": [
+              "What's cozy for unwinding at home with nice smells?",
+              "Suggest a setup for soft lighting and scents in evenings.",
+              "I need ambiance boosters for relaxation spots.",
+              "What's better than plugs for stylish scent spread?"
+            ],
+            "scented candles": [
+              "What scent for unwinding on cool nights?",
+              "Recommend warm glows for snug spaces.",
+              "What's a cozy gift for decor fans?",
+              "If singles fade fast, what's multi-flame strong?"
+            ]
+          },
+          "content_ideas_capped": false,
+          "availability": "available"
+        }
+      },
+      "first_10_of": {
+        "catalog_dimension_summary": 175,
+        "group_members[].members": 11,
+        "catalog_products": 20,
+        "catalog_keyword_opportunities.keyword_all": 1500
+      }
+    }
+  ],
+  "output": [
+    "Products matched: 20 of 20",
+    "Season tag on most products: All Year",
+    "Attributes found: 175",
+    "Groups: All-season (11), Winter (6), Home relaxation (6), Aromatherapy (8)",
+    "Products in no group: 4",
+    "Keywords found: 1500, low competition: 56",
+    "Products that may be missing searches: 8",
+    "Content ideas: 71"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "dimension_cooccurrence"
+        ]
+      },
+      "response": {
+        "dimension_cooccurrence": [
+          {
+            "dimension": "occasions",
+            "value": "home relaxation",
+            "shared_clusters": 14926
+          },
+          {
+            "dimension": "occasions",
+            "value": "gift giving",
+            "shared_clusters": 7810
+          },
+          {
+            "dimension": "occasions",
+            "value": "cozy evenings",
+            "shared_clusters": 3244
+          },
+          {
+            "dimension": "occasions",
+            "value": "dinner parties",
+            "shared_clusters": 2916
+          },
+          {
+            "dimension": "occasions",
+            "value": "dinner ambiance",
+            "shared_clusters": 2425
+          },
+          {
+            "dimension": "occasions",
+            "value": "home ambiance",
+            "shared_clusters": 2413
+          },
+          {
+            "dimension": "occasions",
+            "value": "relaxation evenings",
+            "shared_clusters": 2294
+          },
+          {
+            "dimension": "occasions",
+            "value": "home fragrance",
+            "shared_clusters": 2248
+          },
+          {
+            "dimension": "occasions",
+            "value": "evening ambiance",
+            "shared_clusters": 1865
+          },
+          {
+            "dimension": "occasions",
+            "value": "evening unwind",
+            "shared_clusters": 1758
+          }
+        ]
+      },
+      "first_10_of": {
+        "dimension_cooccurrence": 50
+      }
+    }
+  ]
+}

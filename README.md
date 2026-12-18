@@ -94,7 +94,7 @@ Good integrations handle the boundaries, not just the happy path. These are all 
 
 An empty result is a successful, billable answer. It means the API looked and there was nothing to return, which is useful information.
 
-**Some parameters depend on data sources that are not available yet.** They return a clear error instead of a guess. For example, localized terms are not supported today:
+**A request the API cannot answer returns a clear error, not a guess.** For example, title requests take a `locale` but no `market`:
 
 ```json
 { "code": "unsupported_market", "message": "Title taxonomy sources do not support a market filter.", "retryable": false }
@@ -121,6 +121,10 @@ Repeating the same request with the same `Idempotency-Key` returns the saved ans
 ## Parameters
 
 You can request any mix of parameters in one call. A readable grouping of the parameters by job (product understanding, buyer language, keyword demand, merchandising, market research, occasion insights, content generation) is in the parameter packages guide. The full machine-readable list is in the OpenAPI document linked at the top.
+
+## Python script library
+
+[examples/python](examples/python/README.md) has 86 small scripts you can copy: 74 that ask for one field, and 12 that combine fields to answer a business question. Each comes with the saved output of a real run.
 
 ## Tutorials
 

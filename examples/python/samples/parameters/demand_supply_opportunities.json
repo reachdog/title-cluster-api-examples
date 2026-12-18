@@ -1,0 +1,256 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "demand_supply_opportunities"
+        ]
+      },
+      "response": {
+        "demand_supply_opportunities": {
+          "items": [
+            {
+              "keyword_id": "1447176",
+              "keyword": "lamp candle warmer",
+              "search_volume": 74000,
+              "competition_index": 100.0,
+              "score": 2.723692,
+              "supply": {
+                "query": "lamp candle warmer",
+                "hit_cap": 500,
+                "capped": false,
+                "observed_listings": 268,
+                "observed_merchants": 152,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": false,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T21:13:11.850423+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "517028",
+              "keyword": "candle warmer lamp",
+              "search_volume": 74000,
+              "competition_index": 100.0,
+              "score": 2.723692,
+              "supply": {
+                "query": "candle warmer lamp",
+                "hit_cap": 500,
+                "capped": false,
+                "observed_listings": 268,
+                "observed_merchants": 152,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": false,
+              "context": null
+            },
+            {
+              "keyword_id": "2842779",
+              "keyword": "yankee candle pillar",
+              "search_volume": 70,
+              "competition_index": 100.0,
+              "score": 0.693069,
+              "supply": {
+                "query": "yankee candle pillar",
+                "hit_cap": 500,
+                "capped": false,
+                "observed_listings": 0,
+                "observed_merchants": 0,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": false,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T21:39:04.272837+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "1293126",
+              "keyword": "incense stick",
+              "search_volume": 33100,
+              "competition_index": 100.0,
+              "score": 0.655446,
+              "supply": {
+                "query": "incense stick",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 499,
+                "observed_merchants": 234,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": null
+            },
+            {
+              "keyword_id": "517135",
+              "keyword": "candle wood wick",
+              "search_volume": 27100,
+              "competition_index": 100.0,
+              "score": 0.536634,
+              "supply": {
+                "query": "candle wood wick",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 499,
+                "observed_merchants": 155,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T20:55:16.249735+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "516770",
+              "keyword": "candle melt",
+              "search_volume": 8100,
+              "competition_index": 64.0,
+              "score": 0.251241,
+              "supply": {
+                "query": "candle melt",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 495,
+                "observed_merchants": 159,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T20:55:16.249735+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "516774",
+              "keyword": "candle melts",
+              "search_volume": 8100,
+              "competition_index": 64.0,
+              "score": 0.251241,
+              "supply": {
+                "query": "candle melts",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 495,
+                "observed_merchants": 159,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-16T22:47:08.559126+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "790749",
+              "keyword": "diffuser scent",
+              "search_volume": 12100,
+              "competition_index": 100.0,
+              "score": 0.24105,
+              "supply": {
+                "query": "diffuser scent",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 496,
+                "observed_merchants": 203,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-16T22:47:08.559126+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "20608497",
+              "keyword": "Are soy wax melts safe for pets?",
+              "search_volume": 10,
+              "competition_index": 43.0,
+              "score": 0.227273,
+              "supply": {
+                "query": "Are soy wax melts safe for pets?",
+                "hit_cap": 500,
+                "capped": false,
+                "observed_listings": 0,
+                "observed_merchants": 0,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": false,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-13T01:20:04.518427+00:00",
+                "provider": "Google Ads"
+              }
+            },
+            {
+              "keyword_id": "401167",
+              "keyword": "blue capri candle",
+              "search_volume": 8100,
+              "competition_index": 100.0,
+              "score": 0.160076,
+              "supply": {
+                "query": "blue capri candle",
+                "hit_cap": 500,
+                "capped": true,
+                "observed_listings": 500,
+                "observed_merchants": 103,
+                "population": "all-query-word Atlas matches from clean stores; lexical supply, not identical products"
+              },
+              "score_is_upper_bound": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T20:53:19.354252+00:00",
+                "provider": "Google Ads"
+              }
+            }
+          ],
+          "selection": {
+            "reviewed": 42,
+            "retained": 36
+          }
+        }
+      },
+      "first_10_of": {
+        "demand_supply_opportunities.items": 36
+      }
+    }
+  ]
+}

@@ -1,0 +1,1151 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "monthly_demand",
+          "demand_trend",
+          "taxonomy_mappings"
+        ]
+      },
+      "response": {
+        "taxonomy_mappings": [
+          {
+            "cluster_count": 1495,
+            "total_products": 18163,
+            "related": {
+              "occasions": [
+                {
+                  "value": "cozy evenings",
+                  "co_count": 246
+                },
+                {
+                  "value": "gift giving",
+                  "co_count": 455
+                }
+              ],
+              "demographics": [
+                {
+                  "value": "home decorators",
+                  "co_count": 637
+                },
+                {
+                  "value": "candle lovers",
+                  "co_count": 413
+                }
+              ],
+              "seasons": [
+                {
+                  "value": "year-round",
+                  "co_count": 138
+                }
+              ],
+              "use_cases": [
+                {
+                  "value": "aromatherapy",
+                  "co_count": 773
+                },
+                {
+                  "value": "room scenting",
+                  "co_count": 352
+                },
+                {
+                  "value": "soy wax burning",
+                  "co_count": 166
+                },
+                {
+                  "value": "ambiance lighting",
+                  "co_count": 136
+                },
+                {
+                  "value": "gift giving",
+                  "co_count": 389
+                }
+              ]
+            },
+            "basis": "suggested",
+            "system": "reachdog_semantic",
+            "category_id": "soy wax candles",
+            "label": "soy wax candles",
+            "version": "registry-2026-07-21"
+          }
+        ],
+        "demand_trend": [
+          {
+            "id": "2358630",
+            "text": "Soy Wax Candle",
+            "demand_trend": {
+              "change_percent": 0.0,
+              "baseline_period": "2026-09",
+              "current_period": "2026-10"
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1242031",
+            "text": "home fragrance",
+            "demand_trend": {
+              "change_percent": 0.0,
+              "baseline_period": "2026-09",
+              "current_period": "2026-10"
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2212222",
+            "text": "scented candles",
+            "demand_trend": {
+              "change_percent": 22.0721,
+              "baseline_period": "2026-09",
+              "current_period": "2026-10"
+            },
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "58432341",
+            "text": "scented soy wax candles",
+            "demand_trend": {
+              "change_percent": 30.0,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "5021723",
+            "text": "Natural soy wax candles",
+            "demand_trend": {
+              "change_percent": -52.0,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22705701",
+            "text": "are soy wax candles safe",
+            "demand_trend": {
+              "change_percent": -33.3333,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "8877947",
+            "text": "Luxury soy wax candles",
+            "demand_trend": {
+              "change_percent": -84.7222,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "16056643",
+            "text": "Organic soy wax candles",
+            "demand_trend": {
+              "change_percent": -46.1538,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "15446939",
+            "text": "Pure soy wax candles",
+            "demand_trend": {
+              "change_percent": -57.6923,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22784070",
+            "text": "best soy wax candles",
+            "demand_trend": {
+              "change_percent": -17.6471,
+              "baseline_period": "2026-01",
+              "current_period": "2026-02"
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          }
+        ],
+        "monthly_demand": [
+          {
+            "id": "2358630",
+            "text": "Soy Wax Candle",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1300
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 1900
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 1000
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 2400
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 1000
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 480
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 590
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 320
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 390
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 320
+                }
+              ],
+              "peak_months": [
+                2
+              ]
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "1242031",
+            "text": "home fragrance",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 5400
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 8100
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 3600
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 2900
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 4400
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 6600
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 5400
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 3600
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 4400
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 5400
+                }
+              ],
+              "peak_months": [
+                12
+              ]
+            },
+            "graph_coverage": true,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "2212222",
+            "text": "scented candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 49500
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 49500
+                },
+                {
+                  "year": 2026,
+                  "month": 1,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 2,
+                  "volume": 18100
+                },
+                {
+                  "year": 2026,
+                  "month": 3,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 4,
+                  "volume": 18100
+                },
+                {
+                  "year": 2026,
+                  "month": 5,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 6,
+                  "volume": 12100
+                },
+                {
+                  "year": 2026,
+                  "month": 7,
+                  "volume": 22200
+                },
+                {
+                  "year": 2026,
+                  "month": 8,
+                  "volume": 22200
+                }
+              ],
+              "peak_months": [
+                11,
+                12
+              ]
+            },
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-12-02T00:41:18.928725+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stored"
+          },
+          {
+            "id": "58432341",
+            "text": "scented soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 720
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 3600
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 2900
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 2400
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 2400
+                }
+              ],
+              "peak_months": [
+                8
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": "US",
+              "language": "en",
+              "currency": "USD",
+              "measurement_period": "average of the last 12 months",
+              "observed_at": "2026-03-16T22:47:08.559126+00:00",
+              "provider": "Google Ads"
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "5021723",
+            "text": "Natural soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 2900
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 1900
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 1900
+                }
+              ],
+              "peak_months": [
+                8
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22705701",
+            "text": "are soy wax candles safe",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 320
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 480
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 590
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 720
+                }
+              ],
+              "peak_months": [
+                12
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "8877947",
+            "text": "Luxury soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 1000
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 1600
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 10
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 20
+                }
+              ],
+              "peak_months": [
+                10
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "16056643",
+            "text": "Organic soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 110
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 880
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 390
+                }
+              ],
+              "peak_months": [
+                11
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "15446939",
+            "text": "Pure soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 390
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 320
+                }
+              ],
+              "peak_months": [
+                8,
+                9
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": true,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          },
+          {
+            "id": "22784070",
+            "text": "best soy wax candles",
+            "monthly_demand": {
+              "points": [
+                {
+                  "year": 2025,
+                  "month": 3,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 4,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 5,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 6,
+                  "volume": 140
+                },
+                {
+                  "year": 2025,
+                  "month": 7,
+                  "volume": 110
+                },
+                {
+                  "year": 2025,
+                  "month": 8,
+                  "volume": 210
+                },
+                {
+                  "year": 2025,
+                  "month": 9,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 10,
+                  "volume": 170
+                },
+                {
+                  "year": 2025,
+                  "month": 11,
+                  "volume": 260
+                },
+                {
+                  "year": 2025,
+                  "month": 12,
+                  "volume": 260
+                }
+              ],
+              "peak_months": [
+                11,
+                12
+              ]
+            },
+            "retrieval": "keyword_search",
+            "graph_coverage": false,
+            "context": {
+              "market": null,
+              "language": null,
+              "currency": null,
+              "measurement_period": null,
+              "observed_at": null,
+              "provider": null
+            },
+            "metrics_status": "stale"
+          }
+        ]
+      },
+      "first_10_of": {
+        "demand_trend": 19,
+        "monthly_demand": 19,
+        "monthly_demand[].monthly_demand.points": 12
+      }
+    },
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "soy wax candles"
+        },
+        "parameters": [
+          "weekly_market_presence"
+        ]
+      },
+      "response": {
+        "weekly_market_presence": {
+          "points": [
+            {
+              "week": "2025-01-01",
+              "cluster_count": 287,
+              "product_count": 11770
+            },
+            {
+              "week": "2025-01-08",
+              "cluster_count": 287,
+              "product_count": 11770
+            },
+            {
+              "week": "2025-01-15",
+              "cluster_count": 287,
+              "product_count": 11770
+            },
+            {
+              "week": "2025-01-22",
+              "cluster_count": 287,
+              "product_count": 11770
+            },
+            {
+              "week": "2025-01-29",
+              "cluster_count": 286,
+              "product_count": 11760
+            },
+            {
+              "week": "2025-02-05",
+              "cluster_count": 286,
+              "product_count": 11760
+            },
+            {
+              "week": "2025-02-12",
+              "cluster_count": 286,
+              "product_count": 11760
+            },
+            {
+              "week": "2025-02-19",
+              "cluster_count": 285,
+              "product_count": 11753
+            },
+            {
+              "week": "2025-02-26",
+              "cluster_count": 285,
+              "product_count": 11753
+            },
+            {
+              "week": "2025-03-05",
+              "cluster_count": 285,
+              "product_count": 11753
+            }
+          ]
+        }
+      },
+      "first_10_of": {
+        "weekly_market_presence.points": 59
+      }
+    }
+  ],
+  "output": [
+    {
+      "subject": "scented candles",
+      "measure": "searches",
+      "busiest_month": "2025-11",
+      "amount_then": 49500,
+      "recent_change_percent": 22.0721
+    },
+    {
+      "subject": "home fragrance",
+      "measure": "searches",
+      "busiest_month": "2025-12",
+      "amount_then": 8100,
+      "recent_change_percent": 0.0
+    },
+    {
+      "subject": "scented soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-08",
+      "amount_then": 3600,
+      "recent_change_percent": 30.0
+    },
+    {
+      "subject": "Natural soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-08",
+      "amount_then": 2900,
+      "recent_change_percent": -52.0
+    },
+    {
+      "subject": "Soy Wax Candle",
+      "measure": "searches",
+      "busiest_month": "2026-02",
+      "amount_then": 2400,
+      "recent_change_percent": 0.0
+    },
+    {
+      "subject": "Luxury soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-10",
+      "amount_then": 1600,
+      "recent_change_percent": -84.7222
+    },
+    {
+      "subject": "Organic soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-11",
+      "amount_then": 880,
+      "recent_change_percent": -46.1538
+    },
+    {
+      "subject": "are soy wax candles safe",
+      "measure": "searches",
+      "busiest_month": "2025-12",
+      "amount_then": 720,
+      "recent_change_percent": -33.3333
+    },
+    {
+      "subject": "Pure soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-08",
+      "amount_then": 390,
+      "recent_change_percent": -57.6923
+    },
+    {
+      "subject": "best soy wax candles",
+      "measure": "searches",
+      "busiest_month": "2025-11",
+      "amount_then": 260,
+      "recent_change_percent": -17.6471
+    }
+  ],
+  "first_10_of": {
+    "output": 20
+  }
+}

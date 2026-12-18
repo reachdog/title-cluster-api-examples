@@ -1,0 +1,46 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "a3741fe25008349550ac43eee0b9323cadf874f2d25dcc092abd13d3cab2048c"
+          }
+        },
+        "parameters": [
+          "blog_topics"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "blog_topics": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "Choosing a Room for Cedar-and-Smoke Candlelight: Scent and Setting Ideas",
+            "angle": "Create a practical room-by-room guide for shoppers considering the Soy Wax Candle Cedar and Smoke 8 oz Amber Jar. Explain how a cedar-and-smoke scent and the amber jar can suit a home-fragrance or evening-ambiance choice, then help readers think through placement in living, dining, bedroom, or bathroom settings based on the mood they want. Keep product-specific claims to the supplied facts; discuss candle placement and use as general guidance, and avoid claims about burn time, scent throw, wax performance, or safety features. End with a short buying check noting that burn time and care instructions are not provided.",
+            "keyword_ids": []
+          }
+        ]
+      }
+    }
+  ]
+}

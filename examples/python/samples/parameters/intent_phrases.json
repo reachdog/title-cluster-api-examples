@@ -1,0 +1,30 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "intent_phrases"
+        ]
+      },
+      "response": {
+        "intent_phrases": [
+          {
+            "text": "Find a soy wax candle with a cedar and smoke scent",
+            "basis": "suggested"
+          },
+          {
+            "text": "Add an amber jar candle to a room",
+            "basis": "suggested"
+          },
+          {
+            "text": "Choose a candle for home fragrance",
+            "basis": "suggested"
+          }
+        ]
+      }
+    }
+  ]
+}

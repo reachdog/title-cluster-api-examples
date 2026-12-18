@@ -1,0 +1,175 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "dimension",
+          "value": "gift giving",
+          "dimension": "occasion"
+        },
+        "parameters": [
+          "category_paths"
+        ]
+      },
+      "response": {
+        "category_paths": [
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:home accent"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "home accents"
+            ],
+            "co_count": 10701
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:wall decor"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "wall decor"
+            ],
+            "co_count": 10419
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:scented candle"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "scented candles"
+            ],
+            "co_count": 8729
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:home decor"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "home decor"
+            ],
+            "co_count": 8264
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:wall art"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "wall art"
+            ],
+            "co_count": 7964
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:home fragrance"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "home fragrance"
+            ],
+            "co_count": 7810
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:coffee mug"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "coffee mugs"
+            ],
+            "co_count": 6106
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:art print"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "art prints"
+            ],
+            "co_count": 5515
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:plush toy"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "plush toys"
+            ],
+            "co_count": 4108
+          },
+          {
+            "system": "reachdog_intent",
+            "basis": "suggested",
+            "ids": [
+              "occasion",
+              "occasion:gift giving",
+              "category:ceramic mug"
+            ],
+            "labels": [
+              "occasion",
+              "gift giving",
+              "ceramic mugs"
+            ],
+            "co_count": 3821
+          }
+        ]
+      },
+      "first_10_of": {
+        "category_paths": 30
+      }
+    }
+  ]
+}

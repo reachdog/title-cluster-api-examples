@@ -1,0 +1,89 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "merchant_type_assortment"
+        ]
+      },
+      "response": {
+        "merchant_type_assortment": {
+          "sample": [
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": "self_branded",
+              "whole_store_published_products": 242
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": "self_branded",
+              "whole_store_published_products": 13076
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 723
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 75
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 1766
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 1641
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 339
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 1383
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 4723
+            },
+            {
+              "id": "hidden",
+              "domain": "hidden",
+              "merchant_type": null,
+              "whole_store_published_products": 216
+            }
+          ],
+          "sample_size": 50,
+          "cap": 50,
+          "capped": true
+        }
+      },
+      "first_10_of": {
+        "merchant_type_assortment.sample": 50
+      }
+    }
+  ]
+}

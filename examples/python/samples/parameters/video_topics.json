@@ -1,0 +1,55 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Soy Wax Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "0202fd73161f2be21ecec0e6c6af558f17f0d583a5fbf72260983b10bbcfda6d"
+          }
+        },
+        "parameters": [
+          "video_topics"
+        ],
+        "channels": [
+          "tiktok",
+          "youtube"
+        ]
+      },
+      "response": {
+        "video_topics": [
+          {
+            "channel": "tiktok",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "Set an Evening Mood with Cedar and Smoke",
+            "angle": "A short, sensory-led introduction to the Soy Wax Candle Cedar and Smoke 8 oz Amber Jar. Show the supplied candle in a home setting and frame it as an option for evening ambiance or room fragrance, without claiming burn time or scent strength.",
+            "keyword_ids": []
+          },
+          {
+            "channel": "youtube",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "Choosing a Scented Candle for a Relaxing Evening at Home",
+            "angle": "Use the Soy Wax Candle Cedar and Smoke 8 oz Amber Jar as a concrete example while guiding viewers through choosing a candle for home ambiance: consider the scent profile, the room where they plan to use it, and whether an amber jar suits their decor. Keep product-specific statements to its soy wax, Cedar and Smoke scent, 8 oz size, and amber jar; do not claim burn time or fragrance performance.",
+            "keyword_ids": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -3,8 +3,8 @@
 A robust integration handles three cases beyond the happy path:
   1. A field with no value for this title: returned empty (null or []), not fabricated.
      This is a successful, billable answer.
-  2. A parameter whose data source is not available yet: returned as an error with a
-     clear code (for example unsupported_market), not a guess.
+  2. A request the API cannot answer, such as a title request with a market: returned
+     as an error with a clear code (unsupported_market), not a guess.
   3. A route your key is not scoped for (batch and catalog grouping): insufficient_scope.
 
 Always branch on the error `code`, not on the HTTP status alone.
@@ -70,8 +70,8 @@ if __name__ == "__main__":
     describe("compatibility (none stated)", *post("/v1/title-matches",
              {"title": "4 person camping tent waterproof", "parameters": ["compatibility"]}))
 
-    # 2. A parameter whose source is not available yet
-    describe("localized_terms (unavailable source)", *post("/v1/title-matches",
+    # 2. An option this endpoint does not support
+    describe("localized_terms (market not supported)", *post("/v1/title-matches",
              {"title": "4 person camping tent waterproof", "parameters": ["localized_terms"],
               "locale": "es-ES", "market": "ES"}))
 

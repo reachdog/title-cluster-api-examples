@@ -1,0 +1,212 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/batches",
+      "request": {
+        "workflow": "catalog_local_v1",
+        "records": [
+          {
+            "client_product_id": "product-1",
+            "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-2",
+            "title": "Soy Wax Candle Fresh Linen 8 oz Amber Jar"
+          },
+          {
+            "client_product_id": "product-3",
+            "title": "Three Wick Candle Pumpkin Chai 14 oz"
+          },
+          {
+            "client_product_id": "product-4",
+            "title": "Beeswax Taper Candles Set of 4 Natural"
+          },
+          {
+            "client_product_id": "product-5",
+            "title": "Unscented Pillar Candle 3x6 Ivory"
+          },
+          {
+            "client_product_id": "product-6",
+            "title": "Reed Diffuser Fig and Black Tea 100 ml"
+          },
+          {
+            "client_product_id": "product-7",
+            "title": "Reed Diffuser Eucalyptus Mint 100 ml"
+          },
+          {
+            "client_product_id": "product-8",
+            "title": "Ceramic Wax Melt Warmer Matte White"
+          },
+          {
+            "client_product_id": "product-9",
+            "title": "Soy Wax Melts Vanilla Bean 6 Cubes"
+          },
+          {
+            "client_product_id": "product-10",
+            "title": "Room Spray Lavender and Sage 4 oz"
+          },
+          {
+            "client_product_id": "product-11",
+            "title": "Linen Spray Cotton Blossom 8 oz"
+          },
+          {
+            "client_product_id": "product-12",
+            "title": "Candle Wick Trimmer Brass"
+          },
+          {
+            "client_product_id": "product-13",
+            "title": "Candle Snuffer Matte Black"
+          },
+          {
+            "client_product_id": "product-14",
+            "title": "Glass Hurricane Candle Holder 10 inch"
+          },
+          {
+            "client_product_id": "product-15",
+            "title": "Wooden Wick Candle Sandalwood 10 oz"
+          },
+          {
+            "client_product_id": "product-16",
+            "title": "Travel Tin Candle Orange Clove 4 oz"
+          },
+          {
+            "client_product_id": "product-17",
+            "title": "Essential Oil Blend Calm 10 ml"
+          },
+          {
+            "client_product_id": "product-18",
+            "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml"
+          },
+          {
+            "client_product_id": "product-19",
+            "title": "Matches in Glass Jar with Striker 100 Count"
+          },
+          {
+            "client_product_id": "product-20",
+            "title": "Candle Gift Set Holiday Trio 3 x 4 oz Tins"
+          }
+        ],
+        "parameters": [
+          "catalog_dimension_summary"
+        ]
+      },
+      "response": {
+        "catalog_dimension_summary": [
+          {
+            "dimension": "season",
+            "value": "all year",
+            "products": 12,
+            "share": 0.6,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "all year"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "homeowners",
+            "products": 10,
+            "share": 0.5,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "homeowners"
+            }
+          },
+          {
+            "dimension": "use_case",
+            "value": "aromatherapy",
+            "products": 8,
+            "share": 0.4,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "use_case",
+              "value": "aromatherapy"
+            }
+          },
+          {
+            "dimension": "category",
+            "value": "home fragrance",
+            "products": 7,
+            "share": 0.35,
+            "research_subject": {
+              "type": "category",
+              "value": "home fragrance"
+            }
+          },
+          {
+            "dimension": "occasion",
+            "value": "home relaxation",
+            "products": 6,
+            "share": 0.3,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "occasion",
+              "value": "home relaxation"
+            }
+          },
+          {
+            "dimension": "season",
+            "value": "winter",
+            "products": 6,
+            "share": 0.3,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "winter"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "candle enthusiasts",
+            "products": 5,
+            "share": 0.25,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "candle enthusiasts"
+            }
+          },
+          {
+            "dimension": "demographic",
+            "value": "home decorators",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "demographic",
+              "value": "home decorators"
+            }
+          },
+          {
+            "dimension": "occasion",
+            "value": "cozy evenings",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "occasion",
+              "value": "cozy evenings"
+            }
+          },
+          {
+            "dimension": "season",
+            "value": "fall",
+            "products": 4,
+            "share": 0.2,
+            "research_subject": {
+              "type": "dimension",
+              "dimension": "season",
+              "value": "fall"
+            }
+          }
+        ]
+      },
+      "first_10_of": {
+        "catalog_dimension_summary": 175
+      }
+    }
+  ]
+}

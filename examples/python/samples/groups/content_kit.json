@@ -1,0 +1,278 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "product_type",
+          "search_phrases"
+        ]
+      },
+      "response": {
+        "product_type": "Ultrasonic Essential Oil Diffuser",
+        "search_phrases": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311161",
+            "text": "How does an ultrasonic diffuser work?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311162",
+            "text": "Best ultrasonic diffuser for large rooms?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "16246893",
+            "text": "Best wood grain diffuser for bedroom?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "56dd4a15cb7181b090cc2496f63fffbb8996e2ce8b5dd71422bcf52a6096853f"
+          }
+        },
+        "parameters": [
+          "ad_topics",
+          "blog_topics",
+          "video_topics"
+        ],
+        "channels": [
+          "sem",
+          "blog",
+          "youtube"
+        ]
+      },
+      "response": {
+        "ad_topics": [
+          {
+            "channel": "sem",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml for Room Scenting",
+            "angle": "Create an SEM landing-page topic for shoppers comparing an ultrasonic diffuser for home fragrance. Center the page on the named product, its ultrasonic technology, wood-grain finish, and 300 ml capacity. Keep benefits to grounded product details and ordinary use cases such as room scenting at home. Use a clear hero, a short benefits list, and a specific CTA to compare the 300 ml capacity and wood-grain finish with the shopper’s needs. Do not claim coverage, runtime, changing lights, or included accessories; no product URL or promotion is supplied.",
+            "keyword_ids": [
+              "915266",
+              "1828969"
+            ]
+          }
+        ],
+        "blog_topics": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "Choosing a 300 ml Ultrasonic Diffuser for Your Room and Routine",
+            "angle": "Help home users decide whether the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml suits their scenting routine. Explain ultrasonic diffusion in general, how a 300 ml capacity can factor into choosing a diffuser size without claiming runtime or room coverage, and how to compare the wood-grain finish with a room’s décor. Include practical filling and operation guidance: follow the manufacturer’s instructions. Add a concise buying check for unprovided runtime, coverage, light features, and cleaning instructions; do not imply these features are known. Close with three useful FAQs on ultrasonic diffusion, choosing capacity, and placing a diffuser in a living space or bedroom. Write a focused article with a short introduction, H2 sections, and 3–4 FAQs.",
+            "keyword_ids": [
+              "915266",
+              "1828969",
+              "5153724",
+              "16246893"
+            ]
+          }
+        ],
+        "video_topics": [
+          {
+            "channel": "youtube",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "How to Choose a 300 ml Ultrasonic Diffuser for a Bedroom or Living Space",
+            "angle": "Plan a coherent 3–5 minute video for home users considering an ultrasonic diffuser. Introduce the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml, explain ultrasonic diffusion as general category knowledge, and show how shoppers can weigh stated 300 ml capacity and wood-grain finish against room and décor preferences. Include practical setup guidance to follow the manufacturer’s filling and operating instructions. Use 3–5 relevant segments, such as how ultrasonic diffusion works, what capacity does and does not tell you, and choosing a placement. Avoid claims about runtime, coverage, lighting, or performance; briefly note that these specifications are not supplied only where they affect a choice.",
+            "keyword_ids": [
+              "1828969",
+              "5153724",
+              "16246893"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "56dd4a15cb7181b090cc2496f63fffbb8996e2ce8b5dd71422bcf52a6096853f"
+          }
+        },
+        "parameters": [
+          "content_prompts",
+          "keyword_content_groups",
+          "buyer_journey_questions",
+          "audience_fit",
+          "content_brief",
+          "content_drafts",
+          "first_test"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "content_prompts": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "prompt",
+            "text": "Write a 300–450 word blog article titled “Choosing a Diffuser for Your Room: What 300 ml and Ultrasonic Mean” about the product Ultrasonic Essential Oil Diffuser Wood Grain 300 ml. Known facts: Technology: Ultrasonic; Finish: Wood Grain; Capacity: 300 ml; product type: Ultrasonic Essential Oil Diffuser. Explain ultrasonic diffusion as category knowledge, and help bedroom, living-space, and home-office shoppers consider capacity, room coverage, placement, and refill routines. Clarify that capacity alone does not establish runtime or coverage. Include focused Markdown H2 sections, a single concise buying-check paragraph noting that coverage, runtime, modes, dimensions, power requirements, and care instructions are not supplied, and finish with 3–4 distinct useful FAQs. Answer general questions with ordinary category knowledge without inventing item-specific performance or care instructions. Weave in only natural relevant phrases such as “essential oil diffuser wood grain” and “ultrasonic oil diffuser”; do not force query wording."
+          }
+        ],
+        "keyword_content_groups": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "keyword_group",
+            "title": "Ultrasonic diffuser type, wood grain style, and capacity decisions",
+            "keyword_ids": [
+              "915266",
+              "1828969",
+              "5311161",
+              "5153724",
+              "16246893"
+            ]
+          }
+        ],
+        "buyer_journey_questions": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "questions",
+            "items": [
+              {
+                "stage": "discovery",
+                "question": "What does an ultrasonic diffuser do, and where might it fit into a home scenting routine?"
+              },
+              {
+                "stage": "evaluation",
+                "question": "How should I compare a 300 ml capacity with my room size and preferred refill frequency?"
+              },
+              {
+                "stage": "friction",
+                "question": "What room coverage, runtime, and care details should I confirm before choosing this diffuser?"
+              }
+            ]
+          }
+        ],
+        "audience_fit": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "audience_fit",
+            "audience": "Home users considering an ultrasonic essential oil diffuser for a bedroom, living space, or home office.",
+            "need": "Understand whether a 300 ml diffuser suits their room and scenting routine, and how its wood grain finish fits their home. They should check the intended room coverage and operating details before choosing.",
+            "known_product_facts": [
+              "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+              "Technology: Ultrasonic",
+              "Finish: Wood Grain",
+              "Capacity: 300 ml",
+              "product_type: Ultrasonic Essential Oil Diffuser"
+            ],
+            "missing_facts": [
+              "Recommended room coverage",
+              "Run time and operating modes",
+              "Dimensions and power requirements",
+              "Oil-use and cleaning instructions"
+            ]
+          }
+        ],
+        "content_brief": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "brief",
+            "objective": "Write a practical buying guide to choosing a diffuser for a bedroom or other home space, using the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml as a concrete example. Explain what ultrasonic means, how to think about a 300 ml capacity, and which product details shoppers should confirm for their intended use.",
+            "audience": "Home users comparing ultrasonic diffusers for room scenting and essential oil use, especially those deciding whether a 300 ml capacity is appropriate for their space and routine.",
+            "key_points": [
+              "Introduce the product accurately: ultrasonic technology, wood grain finish, and 300 ml capacity.",
+              "Explain ultrasonic diffusion as a category concept without claiming specific output or performance for this model.",
+              "Help readers consider room size, placement, refill frequency, and intended usage when comparing diffuser capacities; do not imply capacity alone establishes room coverage or runtime.",
+              "Discuss the wood grain finish as a style consideration without assuming color, material, or how it looks in a particular room.",
+              "Include one concise buying-check section directing shoppers to confirm coverage, run time, operating modes, dimensions, power requirements, and maintenance instructions before choosing.",
+              "Close with three or four useful FAQs covering how ultrasonic diffusers work, how to choose capacity, room suitability, and routine care; answer general questions with category knowledge and avoid product-specific unsupported claims.",
+              "Use relevant search language naturally, such as “essential oil diffuser wood grain” and “ultrasonic oil diffuser.”"
+            ],
+            "missing_facts": [
+              "Recommended room coverage, run time, and operating modes",
+              "Dimensions and power requirements",
+              "Oil-use, filling, and cleaning instructions"
+            ]
+          }
+        ],
+        "content_drafts": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "draft",
+            "text": "# Choosing a Diffuser for Your Room: What 300 ml and Ultrasonic Mean\n\nThe Ultrasonic Essential Oil Diffuser Wood Grain 300 ml combines ultrasonic technology, a wood grain finish, and a 300 ml capacity. If you are choosing a diffuser for a bedroom, living space, or home office, compare those known details with how and where you plan to use it—not just with the number on the reservoir.\n\n## What does ultrasonic diffusion mean?\n\nAn ultrasonic diffuser uses rapid vibration to disperse a fine mist from water and essential oil. This describes the diffuser type, not how strongly or widely this particular model will scent a room. Follow the product’s instructions for filling and operation, and check that its oil-use guidance suits the oils you plan to use.\n\n## Is a 300 ml diffuser the right size?\n\nCapacity tells you how much liquid the reservoir can hold; it does not, by itself, determine room coverage or how long a diffuser runs. Think about the space where you will use it, how often you want to refill it, and whether you prefer shorter or longer sessions. Compare the manufacturer's stated coverage and runtime with your room and routine before deciding.\n\nA wood grain finish may also suit shoppers looking for a diffuser that fits a particular interior style. Since appearance can vary, check the product images and dimensions to see whether it works for your space.\n\n## What should you check before choosing?\n\nConfirm the diffuser’s recommended room coverage, runtime and operating modes, dimensions, power requirements, and care instructions. These details help you judge placement and day-to-day use; the stated 300 ml capacity alone cannot answer those questions.\n\n## FAQs\n\n### How does an ultrasonic diffuser work?\nIt uses vibration to disperse a mist from water and essential oil. Use the specific filling and operating directions provided with the diffuser.\n\n### Does 300 ml mean it will run all day?\nNo. Capacity is not the same as runtime. Runtime depends on the product’s settings and operation, so check the stated runtime before buying.\n\n### How do I choose a diffuser size for my room?\nConsider your room, preferred refill frequency, and usage routine. Compare the diffuser’s stated coverage with the space rather than relying on reservoir capacity alone.\n\n### How should I clean this diffuser?\nFollow its care instructions, including guidance on emptying and cleaning the reservoir. Cleaning directions can vary by model."
+          }
+        ],
+        "first_test": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "first_test",
+            "action": "Compare only the headline in two versions of the blog article. Variant A: \"Meet the 300 ml ultrasonic essential oil diffuser.\" Variant B: \"Choosing a diffuser for your room? Start with 300 ml capacity.\" Keep all other creative elements and delivery settings consistent.",
+            "placement": "The headline of the blog article; retain the same format for both variants.",
+            "observable_result": "With measurement configured, compare engagement time and scroll depth between the two headline variants over comparable measurement windows. Treat organic comparisons as directional because audience and timing can differ. This does not promise improvement."
+          }
+        ]
+      }
+    }
+  ],
+  "output": "# Content kit: Ultrasonic Essential Oil Diffuser Wood Grain 300 ml\n\n## Ad ideas\n\n- **Ultrasonic Essential Oil Diffuser Wood Grain 300 ml for Room Scenting** (sem): Create an SEM landing-page topic for shoppers comparing an ultrasonic diffuser for home fragrance. Center the page on the named product, its ultrasonic technology, wood-grain finish, and 300 ml capacity. Keep benefits to grounded product details and ordinary use cases such as room scenting at home. Use a clear hero, a short benefits list, and a specific CTA to compare the 300 ml capacity and wood-grain finish with the shopper’s needs. Do not claim coverage, runtime, changing lights, or included accessories; no product URL or promotion is supplied.\n\n## Blog ideas\n\n- **Choosing a 300 ml Ultrasonic Diffuser for Your Room and Routine** (blog): Help home users decide whether the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml suits their scenting routine. Explain ultrasonic diffusion in general, how a 300 ml capacity can factor into choosing a diffuser size without claiming runtime or room coverage, and how to compare the wood-grain finish with a room’s décor. Include practical filling and operation guidance: follow the manufacturer’s instructions. Add a concise buying check for unprovided runtime, coverage, light features, and cleaning instructions; do not imply these features are known. Close with three useful FAQs on ultrasonic diffusion, choosing capacity, and placing a diffuser in a living space or bedroom. Write a focused article with a short introduction, H2 sections, and 3–4 FAQs.\n\n## Video ideas\n\n- **How to Choose a 300 ml Ultrasonic Diffuser for a Bedroom or Living Space** (youtube): Plan a coherent 3–5 minute video for home users considering an ultrasonic diffuser. Introduce the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml, explain ultrasonic diffusion as general category knowledge, and show how shoppers can weigh stated 300 ml capacity and wood-grain finish against room and décor preferences. Include practical setup guidance to follow the manufacturer’s filling and operating instructions. Use 3–5 relevant segments, such as how ultrasonic diffusion works, what capacity does and does not tell you, and choosing a placement. Avoid claims about runtime, coverage, lighting, or performance; briefly note that these specifications are not supplied only where they affect a choice.\n\n## Who it is for\n\n- **Home users considering an ultrasonic essential oil diffuser for a bedroom, living space, or home office.**: Understand whether a 300 ml diffuser suits their room and scenting routine, and how its wood grain finish fits their home. They should check the intended room coverage and operating details before choosing.\n\n## Brief\n\nObjective: Write a practical buying guide to choosing a diffuser for a bedroom or other home space, using the Ultrasonic Essential Oil Diffuser Wood Grain 300 ml as a concrete example. Explain what ultrasonic means, how to think about a 300 ml capacity, and which product details shoppers should confirm for their intended use.\n\nAudience: Home users comparing ultrasonic diffusers for room scenting and essential oil use, especially those deciding whether a 300 ml capacity is appropriate for their space and routine.\n\n- Introduce the product accurately: ultrasonic technology, wood grain finish, and 300 ml capacity.\n- Explain ultrasonic diffusion as a category concept without claiming specific output or performance for this model.\n- Help readers consider room size, placement, refill frequency, and intended usage when comparing diffuser capacities; do not imply capacity alone establishes room coverage or runtime.\n- Discuss the wood grain finish as a style consideration without assuming color, material, or how it looks in a particular room.\n- Include one concise buying-check section directing shoppers to confirm coverage, run time, operating modes, dimensions, power requirements, and maintenance instructions before choosing.\n- Close with three or four useful FAQs covering how ultrasonic diffusers work, how to choose capacity, room suitability, and routine care; answer general questions with category knowledge and avoid product-specific unsupported claims.\n- Use relevant search language naturally, such as “essential oil diffuser wood grain” and “ultrasonic oil diffuser.”\n\nFacts to add: Recommended room coverage, run time, and operating modes, Dimensions and power requirements, Oil-use, filling, and cleaning instructions\n\n## Questions to answer\n\n- What does an ultrasonic diffuser do, and where might it fit into a home scenting routine? (discovery)\n- How should I compare a 300 ml capacity with my room size and preferred refill frequency? (evaluation)\n- What room coverage, runtime, and care details should I confirm before choosing this diffuser? (friction)\n\n## Keyword themes\n\n- Ultrasonic diffuser type, wood grain style, and capacity decisions\n\n## Draft\n\n# Choosing a Diffuser for Your Room: What 300 ml and Ultrasonic Mean\n\nThe Ultrasonic Essential Oil Diffuser Wood Grain 300 ml combines ultrasonic technology, a wood grain finish, and a 300 ml capacity. If you are choosing a diffuser for a bedroom, living space, or home office, compare those known details with how and where you plan to use it—not just with the number on the reservoir.\n\n## What does ultrasonic diffusion mean?\n\nAn ultrasonic diffuser uses rapid vibration to disperse a fine mist from water and essential oil. This describes the diffuser type, not how strongly or widely this particular model will scent a room. Follow the product’s instructions for filling and operation, and check that its oil-use guidance suits the oils you plan to use.\n\n## Is a 300 ml diffuser the right size?\n\nCapacity tells you how much liquid the reservoir can hold; it does not, by itself, determine room coverage or how long a diffuser runs. Think about the space where you will use it, how often you want to refill it, and whether you prefer shorter or longer sessions. Compare the manufacturer's stated coverage and runtime with your room and routine before deciding.\n\nA wood grain finish may also suit shoppers looking for a diffuser that fits a particular interior style. Since appearance can vary, check the product images and dimensions to see whether it works for your space.\n\n## What should you check before choosing?\n\nConfirm the diffuser’s recommended room coverage, runtime and operating modes, dimensions, power requirements, and care instructions. These details help you judge placement and day-to-day use; the stated 300 ml capacity alone cannot answer those questions.\n\n## FAQs\n\n### How does an ultrasonic diffuser work?\nIt uses vibration to disperse a mist from water and essential oil. Use the specific filling and operating directions provided with the diffuser.\n\n### Does 300 ml mean it will run all day?\nNo. Capacity is not the same as runtime. Runtime depends on the product’s settings and operation, so check the stated runtime before buying.\n\n### How do I choose a diffuser size for my room?\nConsider your room, preferred refill frequency, and usage routine. Compare the diffuser’s stated coverage with the space rather than relying on reservoir capacity alone.\n\n### How should I clean this diffuser?\nFollow its care instructions, including guidance on emptying and cleaning the reservoir. Cleaning directions can vary by model.\n\n## Prompt for your AI model\n\nWrite a 300–450 word blog article titled “Choosing a Diffuser for Your Room: What 300 ml and Ultrasonic Mean” about the product Ultrasonic Essential Oil Diffuser Wood Grain 300 ml. Known facts: Technology: Ultrasonic; Finish: Wood Grain; Capacity: 300 ml; product type: Ultrasonic Essential Oil Diffuser. Explain ultrasonic diffusion as category knowledge, and help bedroom, living-space, and home-office shoppers consider capacity, room coverage, placement, and refill routines. Clarify that capacity alone does not establish runtime or coverage. Include focused Markdown H2 sections, a single concise buying-check paragraph noting that coverage, runtime, modes, dimensions, power requirements, and care instructions are not supplied, and finish with 3–4 distinct useful FAQs. Answer general questions with ordinary category knowledge without inventing item-specific performance or care instructions. Weave in only natural relevant phrases such as “essential oil diffuser wood grain” and “ultrasonic oil diffuser”; do not force query wording.\n\n## First test\n\nCompare only the headline in two versions of the blog article. Variant A: \"Meet the 300 ml ultrasonic essential oil diffuser.\" Variant B: \"Choosing a diffuser for your room? Start with 300 ml capacity.\" Keep all other creative elements and delivery settings consistent. The headline of the blog article; retain the same format for both variants. With measurement configured, compare engagement time and scroll depth between the two headline variants over comparable measurement windows. Treat organic comparisons as directional because audience and timing can differ. This does not promise improvement.\n"
+}

@@ -88,7 +88,7 @@ Body fields:
 | `client_product_id` | string | no | Your own id for the product. Needed by `keyword_product_matches`. |
 | `description` | string | no | Up to 10000 characters. |
 | `attributes` | object | no | Known attribute values you already have. |
-| `locale`, `market` | string | no | Reserved. The title taxonomy is English only today, so `market` is rejected for `localized_terms`. |
+| `locale`, `market` | string | no | `localized_terms` needs `locale`, for example `de-DE`. `market` is not supported here. |
 
 Request:
 
@@ -120,7 +120,7 @@ Body fields:
 |---|---|---|---|
 | `subject` | object | yes | A typed subject (below). |
 | `parameters` | array | yes | Research parameters only. |
-| `market`, `locale` | string | no | Reserved. |
+| `market`, `locale` | string | no | `geographic_demand` needs `market`, for example `GB`. Otherwise reserved. |
 
 The `subject` object has a `type` from `product_type`, `category`, `brand`, `dimension`, `title_result`, `catalog_group`, with the matching field: `value` for product_type, category and brand; `dimension` plus `value` for a dimension; `id` for an owned `title_result`; `grouping_id` or `group_id` for an owned grouping. A valid subject shape does not guarantee every parameter supports it; unsupported combinations return `422 unsupported_subject_selection`.
 
@@ -197,7 +197,7 @@ Content is never published, and it does not invent prices, specifications or per
 
 ## Parameters
 
-Request parameters supported by the endpoint and subject. The table marks availability: **live** is supported, while **source pending** indicates an unavailable source. Catalog outputs use the separate workflow described below; their access is not a blanket developer-key restriction.
+Request parameters supported by the endpoint and subject. Catalog outputs use the separate workflow described below; their access is not a blanket developer-key restriction.
 
 ### Title: product understanding
 
@@ -233,8 +233,8 @@ Request parameters supported by the endpoint and subject. The table marks availa
 
 | id | name | availability |
 |---:|---|---|
-| 19 | `category_paths` | source pending |
-| 20 | `taxonomy_mappings` | source pending |
+| 19 | `category_paths` | live |
+| 20 | `taxonomy_mappings` | live (at most one category) |
 | 21 | `collection_suggestions` | live |
 | 22 | `facets` | live |
 | 23 | `related_product_types` | live |
@@ -242,7 +242,7 @@ Request parameters supported by the endpoint and subject. The table marks availa
 | 25 | `compatibility` | live (empty when the title states none) |
 | 26 | `variant_dimensions` | live |
 | 27 | `missing_attributes` | live |
-| 28 | `localized_terms` | source pending (English only today; `market` returns `422 unsupported_market`) |
+| 28 | `localized_terms` | live (needs `locale`; suggested wording, not measured demand) |
 
 ### Title: keyword metrics
 
@@ -263,7 +263,7 @@ Observed metrics attached to keyword records. Numbers are search metrics, not sa
 
 | id | name | availability |
 |---:|---|---|
-| 34 | `geographic_demand` | source pending |
+| 34 | `geographic_demand` | live (needs `market`, English searches only, must be requested on its own) |
 | 35 | `market_coverage` | live |
 | 36 | `demand_supply_opportunities` | live |
 | 60 | `segment_attribute_distribution` | live |
@@ -293,11 +293,11 @@ Observed metrics attached to keyword records. Numbers are search metrics, not sa
 
 ### Catalog workflow outputs
 
-For `catalog_local_v1`, register IDs 52 (`catalog_summary`), 54 (`catalog_groups`),
-55 (`group_members`) and 56 (`ungrouped_items`) are selectable. It also supports
+For `catalog_local_v1`, register IDs 52 (`catalog_summary`),
+53 (`catalog_dimension_summary`), 54 (`catalog_groups`), 55 (`group_members`) and 56 (`ungrouped_items`) are selectable. It also supports
 the named outputs `catalog_products`, `catalog_briefing`, `catalog_questions`,
 `catalog_ghost_opportunities`, `catalog_keyword_opportunities` and
-`catalog_content_ideas`, which have no IDs in 52-59. IDs 53, 57, 58 and 59 are
+`catalog_content_ideas`, which have no IDs in 52-59. IDs 57, 58 and 59 are
 not selectable in this workflow. Use the catalog guide's supported output names;
 do not infer access to legacy group routes from a registered parameter.
 

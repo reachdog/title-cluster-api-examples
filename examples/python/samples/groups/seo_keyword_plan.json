@@ -1,0 +1,572 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "search_phrases",
+          "long_tail_keywords",
+          "intent_phrases",
+          "buyer_questions",
+          "keyword_intent_stages",
+          "keyword_graph_coverage",
+          "keyword_product_matches"
+        ],
+        "client_product_id": "product-1"
+      },
+      "response": {
+        "intent_phrases": [
+          {
+            "text": "Choosing an essential oil diffuser for a room",
+            "basis": "suggested"
+          },
+          {
+            "text": "Comparing ultrasonic diffuser features and maintenance",
+            "basis": "suggested"
+          },
+          {
+            "text": "Finding a diffuser that suits a bedroom or living space",
+            "basis": "suggested"
+          },
+          {
+            "text": "Learning how to use and care for an essential oil diffuser",
+            "basis": "suggested"
+          }
+        ],
+        "long_tail_keywords": [
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311159",
+            "text": "Do ultrasonic diffusers improve air quality?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311161",
+            "text": "How does an ultrasonic diffuser work?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "16246893",
+            "text": "Best wood grain diffuser for bedroom?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311162",
+            "text": "Best ultrasonic diffuser for large rooms?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ],
+        "buyer_questions": [
+          {
+            "id": "319822",
+            "text": "essential oil diffusers for home",
+            "question": "Which essential oil diffusers are suitable for home use?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 1356,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7234288",
+            "text": "best way to freshen air",
+            "question": "What is the best way to freshen the air?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "154498",
+            "parent_search_volume": 700,
+            "basis": "retrieved"
+          },
+          {
+            "id": "580667",
+            "text": "large essential oil diffuser",
+            "question": "Which large essential oil diffusers are available?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "6873909",
+            "parent_search_volume": 400,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7175763",
+            "text": "best way to aromatize my living room",
+            "question": "What is the best way to scent my living room?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "3452086",
+            "parent_search_volume": 0,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7489296",
+            "text": "best wood diffuser for oils",
+            "question": "Which wood diffusers are best for oils?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 100,
+            "basis": "retrieved"
+          },
+          {
+            "id": "605045",
+            "text": "diffusers for aromatherapy",
+            "question": "Which diffusers are suitable for aromatherapy?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "6873909",
+            "parent_search_volume": 400,
+            "basis": "retrieved"
+          },
+          {
+            "id": "7490316",
+            "text": "best wood grain diffuser for bedroom",
+            "question": "Which wood-grain diffusers are best for a bedroom?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "284",
+            "parent_search_volume": 50,
+            "basis": "retrieved"
+          },
+          {
+            "id": "609234",
+            "text": "humidifier and diffuser combo",
+            "question": "Which products combine a humidifier and a diffuser?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "307796",
+            "parent_search_volume": 300,
+            "basis": "retrieved"
+          },
+          {
+            "id": "768323",
+            "text": "diffusers for large rooms",
+            "question": "Which diffusers are suitable for large rooms?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "6873909",
+            "parent_search_volume": 900,
+            "basis": "retrieved"
+          },
+          {
+            "id": "28755090",
+            "text": "is an ultrasonic diffuser good for breathing",
+            "question": "Are ultrasonic diffusers good for breathing?",
+            "question_basis": "rephrased",
+            "parent_cluster_id": "3452086",
+            "parent_search_volume": 0,
+            "basis": "retrieved"
+          }
+        ],
+        "search_phrases": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "223450",
+            "text": "aromatherapy diffuser wood",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311159",
+            "text": "Do ultrasonic diffusers improve air quality?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311161",
+            "text": "How does an ultrasonic diffuser work?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ],
+        "keyword_intent_stages": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "keyword_intent_stages": {
+              "stage": "transactional",
+              "reason": "Names the diffuser type and wood-grain style sought."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "keyword_intent_stages": {
+              "stage": "transactional",
+              "reason": "Searches for an ultrasonic oil diffuser."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "223450",
+            "text": "aromatherapy diffuser wood",
+            "keyword_intent_stages": {
+              "stage": "transactional",
+              "reason": "Searches for a wood-style aromatherapy diffuser."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "keyword_intent_stages": {
+              "stage": "transactional",
+              "reason": "Seeks a diffuser with changing lights."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "keyword_intent_stages": {
+              "stage": "informational",
+              "reason": "Asks about diffuser maintenance."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "keyword_intent_stages": {
+              "stage": "commercial",
+              "reason": "Seeks a top ultrasonic oil diffuser."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "keyword_intent_stages": {
+              "stage": "informational",
+              "reason": "Asks about typical diffuser lifespan."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311159",
+            "text": "Do ultrasonic diffusers improve air quality?",
+            "keyword_intent_stages": {
+              "stage": "informational",
+              "reason": "Asks whether ultrasonic diffusers affect air quality."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "keyword_intent_stages": {
+              "stage": "informational",
+              "reason": "Seeks guidance choosing diffuser size."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311161",
+            "text": "How does an ultrasonic diffuser work?",
+            "keyword_intent_stages": {
+              "stage": "informational",
+              "reason": "Asks how ultrasonic diffusers work."
+            },
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ],
+        "keyword_graph_coverage": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "223450",
+            "text": "aromatherapy diffuser wood",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311159",
+            "text": "Do ultrasonic diffusers improve air quality?",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5153724",
+            "text": "What’s the best size for a diffuser?",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311161",
+            "text": "How does an ultrasonic diffuser work?",
+            "keyword_graph_coverage": true,
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ],
+        "keyword_product_matches": [
+          {
+            "keyword_id": "915266",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "1828969",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "223450",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311156",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "19124065",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311159",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5153724",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311161",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "16246893",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311162",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          }
+        ]
+      },
+      "first_10_of": {
+        "buyer_questions": 17,
+        "search_phrases": 12,
+        "keyword_intent_stages": 12,
+        "keyword_graph_coverage": 12
+      }
+    }
+  ],
+  "output": [
+    {
+      "type": "long-tail keyword",
+      "text": "Top ultrasonic oil diffuser",
+      "stage": "commercial",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "long-tail keyword",
+      "text": "Best wood grain diffuser for bedroom?",
+      "stage": "commercial",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "long-tail keyword",
+      "text": "Best ultrasonic diffuser for large rooms?",
+      "stage": "commercial",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "long-tail keyword",
+      "text": "Do ultrasonic diffusers improve air quality?",
+      "stage": "informational",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "long-tail keyword",
+      "text": "What’s the best size for a diffuser?",
+      "stage": "informational",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "long-tail keyword",
+      "text": "How does an ultrasonic diffuser work?",
+      "stage": "informational",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "keyword",
+      "text": "essential oil diffuser wood grain",
+      "stage": "transactional",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "keyword",
+      "text": "oil diffuser ultrasonic",
+      "stage": "transactional",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "keyword",
+      "text": "aromatherapy diffuser wood",
+      "stage": "transactional",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    },
+    {
+      "type": "keyword",
+      "text": "Oil diffuser with changing lights",
+      "stage": "transactional",
+      "shares_words_with_title": "yes",
+      "linked_to_products": true
+    }
+  ],
+  "first_10_of": {
+    "output": 33
+  }
+}

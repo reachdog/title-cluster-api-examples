@@ -1,0 +1,324 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "segment_attribute_distribution"
+        ]
+      },
+      "response": {
+        "segment_attribute_distribution": [
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "modifier",
+            "values": [
+              {
+                "value": "mini",
+                "count": 771
+              },
+              {
+                "value": "scented",
+                "count": 343
+              },
+              {
+                "value": "petite",
+                "count": 243
+              },
+              {
+                "value": "floral",
+                "count": 200
+              },
+              {
+                "value": "frosted",
+                "count": 105
+              },
+              {
+                "value": "square",
+                "count": 85
+              },
+              {
+                "value": "round",
+                "count": 74
+              },
+              {
+                "value": "unscented",
+                "count": 70
+              },
+              {
+                "value": "refillable",
+                "count": 66
+              },
+              {
+                "value": "tall",
+                "count": 63
+              }
+            ]
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "color",
+            "values": [
+              {
+                "value": "Lavender",
+                "count": 1023
+              },
+              {
+                "value": "Black",
+                "count": 960
+              },
+              {
+                "value": "White",
+                "count": 919
+              },
+              {
+                "value": "Amber",
+                "count": 614
+              },
+              {
+                "value": "Blue",
+                "count": 405
+              },
+              {
+                "value": "Orange",
+                "count": 364
+              },
+              {
+                "value": "Green",
+                "count": 340
+              },
+              {
+                "value": "Gold",
+                "count": 331
+              },
+              {
+                "value": "Red",
+                "count": 324
+              },
+              {
+                "value": "Pink",
+                "count": 323
+              }
+            ]
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "material",
+            "values": [
+              {
+                "value": "Soy",
+                "count": 7626
+              },
+              {
+                "value": "Soy Wax",
+                "count": 2004
+              },
+              {
+                "value": "Beeswax",
+                "count": 1466
+              },
+              {
+                "value": "Glass",
+                "count": 1301
+              },
+              {
+                "value": "Tin",
+                "count": 717
+              },
+              {
+                "value": "Ceramic",
+                "count": 477
+              },
+              {
+                "value": "Crystal",
+                "count": 411
+              },
+              {
+                "value": "soy",
+                "count": 402
+              },
+              {
+                "value": "Wood",
+                "count": 368
+              },
+              {
+                "value": "Sandalwood",
+                "count": 350
+              }
+            ]
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "season",
+            "values": [
+              {
+                "value": "all-season",
+                "count": 22494
+              },
+              {
+                "value": "winter",
+                "count": 14344
+              },
+              {
+                "value": "fall",
+                "count": 11879
+              },
+              {
+                "value": "summer",
+                "count": 3447
+              },
+              {
+                "value": "spring",
+                "count": 1977
+              },
+              {
+                "value": "holidays",
+                "count": 1786
+              },
+              {
+                "value": "fall winter",
+                "count": 1019
+              },
+              {
+                "value": "christmas",
+                "count": 518
+              },
+              {
+                "value": "halloween",
+                "count": 158
+              },
+              {
+                "value": "holiday",
+                "count": 152
+              }
+            ]
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "use_case",
+            "values": [
+              {
+                "value": "aromatherapy",
+                "count": 20059
+              },
+              {
+                "value": "gift giving",
+                "count": 11346
+              },
+              {
+                "value": "room scenting",
+                "count": 8795
+              },
+              {
+                "value": "scent diffusion",
+                "count": 6164
+              },
+              {
+                "value": "room fragrance",
+                "count": 4000
+              },
+              {
+                "value": "aroma therapy",
+                "count": 3734
+              },
+              {
+                "value": "ambiance lighting",
+                "count": 3683
+              },
+              {
+                "value": "ambiance setting",
+                "count": 3589
+              },
+              {
+                "value": "home fragrance",
+                "count": 3516
+              },
+              {
+                "value": "decorative lighting",
+                "count": 3217
+              }
+            ]
+          },
+          {
+            "segment": {
+              "requested": "candle",
+              "used": "candle",
+              "match": "exact"
+            },
+            "dimension": "occasion",
+            "values": [
+              {
+                "value": "home relaxation",
+                "count": 17850
+              },
+              {
+                "value": "gift giving",
+                "count": 11134
+              },
+              {
+                "value": "cozy evenings",
+                "count": 4339
+              },
+              {
+                "value": "dinner ambiance",
+                "count": 4243
+              },
+              {
+                "value": "home ambiance",
+                "count": 4230
+              },
+              {
+                "value": "dinner parties",
+                "count": 3848
+              },
+              {
+                "value": "relaxation evenings",
+                "count": 3845
+              },
+              {
+                "value": "home decor",
+                "count": 3688
+              },
+              {
+                "value": "evening ambiance",
+                "count": 2841
+              },
+              {
+                "value": "gifts",
+                "count": 2426
+              }
+            ]
+          }
+        ]
+      },
+      "first_10_of": {
+        "segment_attribute_distribution[].values": 15
+      }
+    }
+  ]
+}

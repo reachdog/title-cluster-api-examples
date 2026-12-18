@@ -1,0 +1,147 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "area rugs"
+        },
+        "parameters": [
+          "intent_dimension_profile"
+        ]
+      },
+      "response": {
+        "intent_dimension_profile": {
+          "sample_validation": "Luna relevance selection; cluster_count describes the unfiltered source population.",
+          "value": "area rugs",
+          "cluster_count": 35725,
+          "top_clusters": [
+            {
+              "id": "1783723",
+              "label": "hidden",
+              "count": 18681
+            },
+            {
+              "id": "17598102",
+              "label": "hidden",
+              "count": 10488
+            },
+            {
+              "id": "1783879",
+              "label": "hidden",
+              "count": 2773
+            },
+            {
+              "id": "1993634",
+              "label": "hidden",
+              "count": 2528
+            },
+            {
+              "id": "10976365",
+              "label": "hidden",
+              "count": 1580
+            },
+            {
+              "id": "20102165",
+              "label": "hidden",
+              "count": 1326
+            },
+            {
+              "id": "224137",
+              "label": "hidden",
+              "count": 1128
+            },
+            {
+              "id": "14556993",
+              "label": "hidden",
+              "count": 1026
+            },
+            {
+              "id": "449787",
+              "label": "hidden",
+              "count": 1026
+            },
+            {
+              "id": "419988",
+              "label": "hidden",
+              "count": 967
+            }
+          ],
+          "top_questions": [
+            "What's better than bare floors for comfort?",
+            "What's better than bare floors for warmth?",
+            "What's better than bare floors for style?",
+            "What covers floors nicely in living spaces?",
+            "What softens floors in cozy living spaces?",
+            "What gift for homeowners refreshing their floors?",
+            "Recommend accents for bedroom floors.",
+            "What's better than bare floors for texture?",
+            "What's plusher than thin mats?",
+            "What should I get to freshen up my living room floor?"
+          ],
+          "top_keywords": [
+            {
+              "id": null,
+              "text": "floor and decor",
+              "search_volume": 1000000
+            },
+            {
+              "id": null,
+              "text": "floor & decor",
+              "search_volume": 823000
+            },
+            {
+              "id": null,
+              "text": "rugs",
+              "search_volume": 301000
+            },
+            {
+              "id": null,
+              "text": "rug",
+              "search_volume": 301000
+            },
+            {
+              "id": null,
+              "text": "area rugs",
+              "search_volume": 165000
+            },
+            {
+              "id": null,
+              "text": "area rug",
+              "search_volume": 165000
+            },
+            {
+              "id": null,
+              "text": "area carpet",
+              "search_volume": 165000
+            },
+            {
+              "id": null,
+              "text": "area carpets",
+              "search_volume": 165000
+            },
+            {
+              "id": null,
+              "text": "rugs usa",
+              "search_volume": 165000
+            },
+            {
+              "id": null,
+              "text": "are plush rugs comfortable?",
+              "search_volume": 139000
+            }
+          ],
+          "observed_at": null,
+          "cap": 50,
+          "capped": false
+        }
+      },
+      "first_10_of": {
+        "intent_dimension_profile.top_clusters": 49,
+        "intent_dimension_profile.top_keywords": 18
+      }
+    }
+  ]
+}

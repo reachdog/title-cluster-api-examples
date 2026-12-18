@@ -1,0 +1,29 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "product_type",
+          "value": "candle"
+        },
+        "parameters": [
+          "market_coverage"
+        ]
+      },
+      "response": {
+        "market_coverage": {
+          "segment": {
+            "requested": "candle",
+            "used": "candle",
+            "match": "exact"
+          },
+          "products": 80460,
+          "merchants": 10845,
+          "brands": 7144
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "a1c7ada1512a10b8830fdd1bbf882fe0d80cda478620ff17c2b04f768c112aff"
+          }
+        },
+        "parameters": [
+          "ad_topics"
+        ],
+        "channels": [
+          "sem"
+        ]
+      },
+      "response": {
+        "ad_topics": [
+          {
+            "channel": "sem",
+            "basis": "suggested",
+            "kind": "topic",
+            "title": "A Cedar-and-Smoke Soy Wax Candle for Evening Ambiance",
+            "angle": "Create a benefit-led SEM landing page for shoppers choosing a scented jar candle for a living room, bedroom, or dinner setting. Introduce the candle with its supplied scent, soy wax, 8 oz size, and amber jar; connect it to room scenting and an evening unwind without promising scent strength or burn time. Include a short grounded benefits list and a clear call to action to explore the candle. No promotion or product URL is supplied.",
+            "keyword_ids": []
+          }
+        ]
+      }
+    }
+  ]
+}

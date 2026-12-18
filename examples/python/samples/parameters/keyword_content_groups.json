@@ -1,0 +1,118 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "search_phrases"
+        ]
+      },
+      "response": {
+        "search_phrases": [
+          {
+            "id": "915266",
+            "text": "essential oil diffuser wood grain",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "1828969",
+            "text": "oil diffuser ultrasonic",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "223450",
+            "text": "aromatherapy diffuser wood",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311156",
+            "text": "Oil diffuser with changing lights",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124064",
+            "text": "Diffuse essential oils easily",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311157",
+            "text": "Are there easy maintenance diffusers?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "19124065",
+            "text": "Top ultrasonic oil diffuser",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "8640867",
+            "text": "How to use a wood diffuser effectively?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "5311158",
+            "text": "How long do diffusers usually last?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          },
+          {
+            "id": "16246890",
+            "text": "What’s the most popular wood diffuser?",
+            "retrieval": "cluster",
+            "graph_coverage": true
+          }
+        ]
+      },
+      "first_10_of": {
+        "search_phrases": 16
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "fb000b45606fa7f1b91f243cf62358f2f2f1002a478710a9cfd91912c2558869"
+          }
+        },
+        "parameters": [
+          "keyword_content_groups"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "keyword_content_groups": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "keyword_group",
+            "title": "Choosing and Using a 300 ml Ultrasonic Wood-Grain Diffuser",
+            "keyword_ids": [
+              "915266",
+              "1828969",
+              "223450",
+              "19124064",
+              "8640867",
+              "5153724",
+              "5311161",
+              "16246893"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

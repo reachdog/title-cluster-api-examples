@@ -1,0 +1,75 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Ultrasonic Essential Oil Diffuser Wood Grain 300 ml",
+        "parameters": [
+          "keyword_product_matches"
+        ],
+        "client_product_id": "product-1"
+      },
+      "response": {
+        "keyword_product_matches": [
+          {
+            "keyword_id": "915266",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "1828969",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311156",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "19124065",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "16246892",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5153724",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "5311161",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          },
+          {
+            "keyword_id": "16246893",
+            "product_ids": [
+              "product-1"
+            ],
+            "basis": "suggested_token_overlap"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "HEPA Filter for Robot Vacuum 3 Pack",
+        "parameters": [
+          "compatibility"
+        ]
+      },
+      "response": {
+        "compatibility": [
+          "Robot Vacuum"
+        ]
+      }
+    }
+  ]
+}

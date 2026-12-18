@@ -1,0 +1,60 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type"
+        ]
+      },
+      "response": {
+        "product_type": "Candle"
+      }
+    },
+    {
+      "path": "/v1/content-generations",
+      "request": {
+        "source": {
+          "subject": {
+            "type": "title_result",
+            "id": "992dbcbe4e3c3a8f113d204a2bad328eba985216f570b37dd11b56b54461edcd"
+          }
+        },
+        "parameters": [
+          "content_brief"
+        ],
+        "channels": [
+          "blog"
+        ]
+      },
+      "response": {
+        "content_brief": [
+          {
+            "channel": "blog",
+            "basis": "suggested",
+            "kind": "brief",
+            "objective": "Create a practical, shopper-focused article about choosing and using the Soy Wax Candle Cedar and Smoke 8 oz Amber Jar to add fragrance and ambient light to a room. Help readers decide whether its scent profile and jar format suit their space or a gift, without making unsupported claims about fragrance strength or burn performance.",
+            "audience": "Candle shoppers, home decorators, and gift buyers considering a cedar-and-smoke scented candle for a living room, bedroom, dining area, or evening gathering.",
+            "key_points": [
+              "Open with a short introduction that identifies the candle by its supplied scent, soy wax, 8 oz size, and amber jar.",
+              "Explain how to assess whether a cedar-and-smoke scent fits the mood and room where a shopper plans to use it; frame scent preference as personal rather than a guaranteed effect.",
+              "Offer useful placement considerations for room fragrance and ambient light, such as choosing a spot suited to the intended use and keeping a lit candle in view.",
+              "Discuss the amber jar as a decorative container without inferring its color beyond the product title or claiming it changes candle performance.",
+              "Include a concise buying check: burn time, dimensions, wick count, and care or safety instructions are not provided, so do not claim them.",
+              "Close with three or four FAQs on scent choice, room placement, gifting, and what to check before buying. Keep answers grounded and do not invent product specifications.",
+              "Use a short introduction, focused Markdown H2 sections, and an FAQ; target 300–450 words and make the article usable with light editing."
+            ],
+            "missing_facts": [
+              "Burn time",
+              "Candle dimensions",
+              "Wick count",
+              "Care and safety instructions"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

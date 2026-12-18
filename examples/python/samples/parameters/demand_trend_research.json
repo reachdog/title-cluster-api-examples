@@ -1,0 +1,222 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "category",
+          "value": "home fragrance"
+        },
+        "parameters": [
+          "demand_trend"
+        ]
+      },
+      "response": {
+        "demand_trend": {
+          "items": [
+            {
+              "id": "20608496",
+              "text": "Organic soy wax melts",
+              "demand_trend": {
+                "change_percent": 0.0,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-13T01:20:04.518427+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "1468918",
+              "text": "lavender scent diffuser",
+              "demand_trend": {
+                "change_percent": -28.5714,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": null,
+                "language": null,
+                "currency": null,
+                "measurement_period": null,
+                "observed_at": null,
+                "provider": null
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "12076962",
+              "text": "What’s the scent profile of lavender soy candles?",
+              "demand_trend": null,
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-25T19:03:40.959740+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "14750223",
+              "text": "Top candles for home comfort",
+              "demand_trend": null,
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-02-27T14:07:25.431138+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "516770",
+              "text": "candle melt",
+              "demand_trend": {
+                "change_percent": -18.5185,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T20:55:16.249735+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "152915",
+              "text": "air scent diffuser",
+              "demand_trend": {
+                "change_percent": -23.0769,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-16T22:47:08.559126+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "2076649",
+              "text": "rainbow candles",
+              "demand_trend": {
+                "change_percent": 0.0,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-16T22:47:08.559126+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "204905",
+              "text": "apple candles",
+              "demand_trend": {
+                "change_percent": 0.0,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-16T22:47:08.559126+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "2842779",
+              "text": "yankee candle pillar",
+              "demand_trend": {
+                "change_percent": 40.0,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T21:39:04.272837+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            },
+            {
+              "id": "517309",
+              "text": "candles orange",
+              "demand_trend": {
+                "change_percent": 23.0769,
+                "baseline_period": "2026-01",
+                "current_period": "2026-02"
+              },
+              "retrieval": "cluster",
+              "graph_coverage": true,
+              "context": {
+                "market": "US",
+                "language": "en",
+                "currency": "USD",
+                "measurement_period": "average of the last 12 months",
+                "observed_at": "2026-03-12T20:55:16.249735+00:00",
+                "provider": "Google Ads"
+              },
+              "metrics_status": null
+            }
+          ],
+          "selection": {
+            "reviewed": 50,
+            "retained": 38
+          }
+        }
+      },
+      "first_10_of": {
+        "demand_trend.items": 38
+      }
+    }
+  ]
+}

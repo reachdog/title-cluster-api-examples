@@ -1,0 +1,174 @@
+{
+  "recorded_on": "2026-12-18",
+  "calls": [
+    {
+      "path": "/v1/title-matches",
+      "request": {
+        "title": "Soy Wax Candle Cedar and Smoke 8 oz Amber Jar",
+        "parameters": [
+          "product_type",
+          "localized_terms"
+        ],
+        "locale": "en-GB"
+      },
+      "response": {
+        "product_type": "Soy Wax Candle",
+        "localized_terms": [
+          {
+            "text": "soya wax candle",
+            "basis": "suggested",
+            "locale": "en-GB"
+          },
+          {
+            "text": "cedar and smoke scented candle",
+            "basis": "suggested",
+            "locale": "en-GB"
+          }
+        ]
+      }
+    },
+    {
+      "path": "/v1/market-research",
+      "request": {
+        "subject": {
+          "type": "title_result",
+          "id": "c3f9471e4e549288bd6d1cb330b7af2dca48fcd587ede95cdb2fb80c2015d2b7"
+        },
+        "parameters": [
+          "geographic_demand"
+        ],
+        "market": "GB"
+      },
+      "response": {
+        "geographic_demand": [
+          {
+            "query": "Soy Wax Candle",
+            "keyword": "soy wax candle",
+            "close_variants": [
+              "Soy Wax Candle"
+            ],
+            "market": "GB",
+            "geographic_target": "geoTargetConstants/2826",
+            "geographic_name": "United Kingdom",
+            "language": "en",
+            "network": "GOOGLE_SEARCH",
+            "provider": "Google Ads",
+            "observed_at": "2026-12-18T13:51:56.965455+00:00",
+            "search_volume": 390,
+            "monthly_demand": [
+              {
+                "year": 2025,
+                "month": 12,
+                "volume": 720
+              },
+              {
+                "year": 2026,
+                "month": 1,
+                "volume": 390
+              },
+              {
+                "year": 2026,
+                "month": 2,
+                "volume": 320
+              },
+              {
+                "year": 2026,
+                "month": 3,
+                "volume": 320
+              },
+              {
+                "year": 2026,
+                "month": 4,
+                "volume": 210
+              },
+              {
+                "year": 2026,
+                "month": 5,
+                "volume": 210
+              },
+              {
+                "year": 2026,
+                "month": 6,
+                "volume": 170
+              },
+              {
+                "year": 2026,
+                "month": 7,
+                "volume": 140
+              },
+              {
+                "year": 2026,
+                "month": 8,
+                "volume": 260
+              },
+              {
+                "year": 2026,
+                "month": 9,
+                "volume": 320
+              }
+            ],
+            "meaning": "Historical keyword search estimates for the requested country; close variants may be combined. Not total category demand."
+          }
+        ]
+      },
+      "first_10_of": {
+        "geographic_demand[].monthly_demand": 12
+      }
+    }
+  ],
+  "output": [
+    {
+      "finding": "suggested wording",
+      "value": "soya wax candle",
+      "detail": "en-GB"
+    },
+    {
+      "finding": "suggested wording",
+      "value": "cedar and smoke scented candle",
+      "detail": "en-GB"
+    },
+    {
+      "finding": "searches a month in United Kingdom",
+      "value": 390,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2025-12",
+      "value": 720,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-01",
+      "value": 390,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-02",
+      "value": 320,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-03",
+      "value": 320,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-04",
+      "value": 210,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-05",
+      "value": 210,
+      "detail": "soy wax candle"
+    },
+    {
+      "finding": "searches in 2026-06",
+      "value": 170,
+      "detail": "soy wax candle"
+    }
+  ],
+  "first_10_of": {
+    "output": 15
+  }
+}
