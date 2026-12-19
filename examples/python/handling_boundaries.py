@@ -20,7 +20,7 @@ from pathlib import Path
 import requests
 
 BASE_URL = os.environ.get(
-    "TITLE_API_URL", "https://title-cluster-api-221381283627.us-east1.run.app"
+    "TITLE_API_URL", "https://api.reach.dog"
 ).rstrip("/")
 
 

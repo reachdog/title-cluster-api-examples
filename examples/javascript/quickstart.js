@@ -21,7 +21,7 @@ function loadKey() {
 }
 
 const BASE_URL = (
-  process.env.TITLE_API_URL || "https://title-cluster-api-221381283627.us-east1.run.app"
+  process.env.TITLE_API_URL || "https://api.reach.dog"
 ).replace(/\/$/, "");
 
 const KEY = loadKey();

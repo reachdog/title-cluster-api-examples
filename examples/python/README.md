@@ -8,6 +8,8 @@ Small scripts for the Reach Dog API. Each one asks for one field, or for a group
 - [Catalog outputs](#catalog-outputs)
 - [Groups of fields](#groups-of-fields)
 
+Every script here also has a page on reach.dog with the request it sends and the response it got back: https://reach.dog/developers/examples
+
 ## Set up
 
 ```
@@ -28,7 +30,7 @@ Add `--help` to see the options of a script.
 
 ## Title fields
 
-Send one product title.
+Send one product title. Saved requests and responses on reach.dog: [what the product is](https://reach.dog/developers/examples/fields-what-the-product-is), [who buys it and why](https://reach.dog/developers/examples/fields-who-buys-it-and-why), [how shoppers search](https://reach.dog/developers/examples/fields-how-shoppers-search).
 
 | Script | What you get | Sample |
 |---|---|---|
@@ -73,7 +75,7 @@ Send one product title.
 
 ## Market research fields
 
-Ask about a product type, category, brand or shopping occasion.
+Ask about a product type, category, brand or shopping occasion. Saved requests and responses on reach.dog: [market research field examples](https://reach.dog/developers/examples/fields-market-research).
 
 | Script | What you get | Sample |
 |---|---|---|
@@ -95,7 +97,7 @@ Ask about a product type, category, brand or shopping occasion.
 
 ## Content fields
 
-Each script reads the title first, then writes from that saved result.
+Each script reads the title first, then writes from that saved result. Saved requests and responses on reach.dog: [content field examples](https://reach.dog/developers/examples/fields-content).
 
 | Script | What you get | Sample |
 |---|---|---|
@@ -112,7 +114,7 @@ Each script reads the title first, then writes from that saved result.
 
 ## Catalog outputs
 
-Send a CSV with a `title` column, up to 500 products. The script shows a quote and waits for your yes before it runs.
+Send a CSV with a `title` column, up to 500 products. The script shows a quote and waits for your yes before it runs. Saved requests and responses on reach.dog: [catalog output examples](https://reach.dog/developers/examples/fields-catalog-outputs).
 
 | Script | What you get | Sample |
 |---|---|---|
@@ -132,20 +134,20 @@ Send a CSV with a `title` column, up to 500 products. The script shows a quote a
 
 Some scripts chain requests: they read a title, then use the saved result for market research or content.
 
-| Script | What you get | Fields | Sample |
-|---|---|---|---|
-| [catalog_cleanup.py](groups/catalog_cleanup.py) | A to-do list for your catalog team | `title`, `product_type`, `brand`, `attributes`, `variant_dimensions`, `missing_attributes`, `cluster_ids` | [sample](samples/groups/catalog_cleanup.json) |
-| [store_navigation.py](groups/store_navigation.py) | Breadcrumbs, filters, collections and search synonyms | `categories`, `category_paths`, `facets`, `collection_suggestions`, `synonyms`, `taxonomy_mappings` | [sample](samples/groups/store_navigation.json) |
-| [buyer_profile.py](groups/buyer_profile.py) | Who buys it, when, where, what for and why | `audiences`, `use_cases`, `occasions`, `seasons`, `where`, `why`, `how` | [sample](samples/groups/buyer_profile.json) |
-| [seo_keyword_plan.py](groups/seo_keyword_plan.py) | Keywords by buying stage, with questions to answer | `search_phrases`, `long_tail_keywords`, `intent_phrases`, `buyer_questions`, `keyword_intent_stages`, `keyword_graph_coverage`, `keyword_product_matches` | [sample](samples/groups/seo_keyword_plan.json) |
-| [paid_search_plan.py](groups/paid_search_plan.py) | Keywords with volume, cost and competition | `search_volume`, `cpc`, `keyword_bid_range`, `paid_search_competition`, `competition_index` | [sample](samples/groups/paid_search_plan.json) |
-| [demand_calendar.py](groups/demand_calendar.py) | Busiest months, the recent trend and category supply | `monthly_demand`, `demand_trend`, `weekly_market_presence`, `taxonomy_mappings` | [sample](samples/groups/demand_calendar.json) |
-| [cross_sell.py](groups/cross_sell.py) | Add-ons, alternatives and what the product works with | `related_product_types`, `alternative_product_types`, `compatibility` | [sample](samples/groups/cross_sell.json) |
-| [market_entry_check.py](groups/market_entry_check.py) | How big and how crowded a market is | `market_coverage`, `brand_presence`, `seller_concentration`, `segment_attribute_distribution`, `listing_density`, `comparable_listings`, `demand_supply_opportunities`, `product_type` | [sample](samples/groups/market_entry_check.json) |
-| [category_planning.py](groups/category_planning.py) | What shoppers want from a category and who sells it | `intent_dimension_profile`, `dimension_cooccurrence`, `merchant_type_assortment` | [sample](samples/groups/category_planning.json) |
-| [new_country_check.py](groups/new_country_check.py) | Local wording and searches in one country | `localized_terms`, `geographic_demand`, `product_type` | [sample](samples/groups/new_country_check.json) |
-| [content_kit.py](groups/content_kit.py) | Ad, blog and video ideas, a brief and a draft | All 10 content fields | [sample](samples/groups/content_kit.json) |
-| [whole_catalog_review.py](groups/whole_catalog_review.py) | Every catalog output for a store in one run | All 11 catalog outputs | [sample](samples/groups/whole_catalog_review.json) |
+| Script | What you get | Fields | Sample | On reach.dog |
+|---|---|---|---|---|
+| [catalog_cleanup.py](groups/catalog_cleanup.py) | A to-do list for your catalog team | `title`, `product_type`, `brand`, `attributes`, `variant_dimensions`, `missing_attributes`, `cluster_ids` | [sample](samples/groups/catalog_cleanup.json) | [page](https://reach.dog/developers/examples/catalog-cleanup) |
+| [store_navigation.py](groups/store_navigation.py) | Breadcrumbs, filters, collections and search synonyms | `categories`, `category_paths`, `facets`, `collection_suggestions`, `synonyms`, `taxonomy_mappings` | [sample](samples/groups/store_navigation.json) | [page](https://reach.dog/developers/examples/store-navigation) |
+| [buyer_profile.py](groups/buyer_profile.py) | Who buys it, when, where, what for and why | `audiences`, `use_cases`, `occasions`, `seasons`, `where`, `why`, `how` | [sample](samples/groups/buyer_profile.json) | [page](https://reach.dog/developers/examples/buyer-profile) |
+| [seo_keyword_plan.py](groups/seo_keyword_plan.py) | Keywords by buying stage, with questions to answer | `search_phrases`, `long_tail_keywords`, `intent_phrases`, `buyer_questions`, `keyword_intent_stages`, `keyword_graph_coverage`, `keyword_product_matches` | [sample](samples/groups/seo_keyword_plan.json) | [page](https://reach.dog/developers/examples/seo-keyword-plan) |
+| [paid_search_plan.py](groups/paid_search_plan.py) | Keywords with volume, cost and competition | `search_volume`, `cpc`, `keyword_bid_range`, `paid_search_competition`, `competition_index` | [sample](samples/groups/paid_search_plan.json) | [page](https://reach.dog/developers/examples/paid-search-plan) |
+| [demand_calendar.py](groups/demand_calendar.py) | Busiest months, the recent trend and category supply | `monthly_demand`, `demand_trend`, `weekly_market_presence`, `taxonomy_mappings` | [sample](samples/groups/demand_calendar.json) | [page](https://reach.dog/developers/examples/demand-calendar) |
+| [cross_sell.py](groups/cross_sell.py) | Add-ons, alternatives and what the product works with | `related_product_types`, `alternative_product_types`, `compatibility` | [sample](samples/groups/cross_sell.json) | [page](https://reach.dog/developers/examples/cross-sell-and-bundles) |
+| [market_entry_check.py](groups/market_entry_check.py) | How big and how crowded a market is | `market_coverage`, `brand_presence`, `seller_concentration`, `segment_attribute_distribution`, `listing_density`, `comparable_listings`, `demand_supply_opportunities`, `product_type` | [sample](samples/groups/market_entry_check.json) | [page](https://reach.dog/developers/examples/market-entry-check) |
+| [category_planning.py](groups/category_planning.py) | What shoppers want from a category and who sells it | `intent_dimension_profile`, `dimension_cooccurrence`, `merchant_type_assortment` | [sample](samples/groups/category_planning.json) | [page](https://reach.dog/developers/examples/category-planning) |
+| [new_country_check.py](groups/new_country_check.py) | Local wording and searches in one country | `localized_terms`, `geographic_demand`, `product_type` | [sample](samples/groups/new_country_check.json) | [page](https://reach.dog/developers/examples/new-country-check) |
+| [content_kit.py](groups/content_kit.py) | Ad, blog and video ideas, a brief and a draft | All 10 content fields | [sample](samples/groups/content_kit.json) | [page](https://reach.dog/developers/examples/content-kit) |
+| [whole_catalog_review.py](groups/whole_catalog_review.py) | Every catalog output for a store in one run | All 11 catalog outputs | [sample](samples/groups/whole_catalog_review.json) | [page](https://reach.dog/developers/examples/whole-catalog-review) |
 
 ## About the samples
 
