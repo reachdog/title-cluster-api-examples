@@ -5,6 +5,7 @@ Turn a product title into structured product data: product type, attributes, cat
 This repository holds working, runnable examples for integrating the Reach Dog Title and Cluster API. The service implementation is private; everything here is client-side example code you can run against the live API with your own key.
 
 - Live demo: https://huggingface.co/spaces/ReachDog/product-classification-api-demo
+- Free sample dataset: 10,000 real product titles with the API's answers, at https://huggingface.co/datasets/ReachDog/product-titles-sample
 - Get a key: https://platform.reach.dog/keys
 - Every example with its request and real response, as web pages: https://reach.dog/developers/examples
 - Developer reference: [docs/api-reference.md](docs/api-reference.md)
